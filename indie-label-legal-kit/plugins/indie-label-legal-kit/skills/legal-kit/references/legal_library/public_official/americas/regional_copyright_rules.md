@@ -172,8 +172,10 @@
 - **EN:** Moral rights are provided under the LFDA. `[LFDA, Arts. 18, 21]`
 - **PT:** Direitos patrimoniais incluem autorizar/proibir usos previstos em lei. `[LFDA, Art. 27]`
 - **EN:** Economic rights include authorizing/prohibiting statutory uses. `[LFDA, Art. 27]`
-- **PT:** Vigência patrimonial e demais detalhes (cessão, obra por encomenda, conexos) requerem confirmação no texto bruto. `[pending — confirmar Art. 29 e dispositivos correlatos no texto bruto]`
-- **EN:** Economic term and other details (assignment, commissioned work, related rights) require confirmation in the raw text. `[pending — confirm Art. 29 and related provisions in raw text]`
+- **PT:** Vigência patrimonial: vida do autor e, a partir de sua morte, 100 anos. `[LFDA, Art. 29]` `[confirmar exceções no texto bruto]`
+- **EN:** Economic term: life of the author plus 100 years after death. `[LFDA, Art. 29]` `[confirm exceptions in raw text]`
+- **PT:** Sem estipulação expressa, transmissão patrimonial considerada por 5 anos. `[LFDA, Art. 33]`
+- **EN:** Absent express stipulation, economic transfer is considered for 5 years. `[LFDA, Art. 33]`
 
 ---
 
@@ -196,8 +198,8 @@
 |---|---|---|---|---|---|
 | Titular inicial | Autor pessoa física `[Art. 11]` | Autor; empregador em work for hire `[§ 201(b)]` | Autor; empregador no emprego `[s. 13(3)]` | `[pending — confirmar]` | `[pending — confirmar]` |
 | Direitos morais | Inalienáveis `[Art. 27]` | Só artes visuais `[§ 106A]` | Paternidade e integridade `[s. 14.1]` | Previstos `[LFDA, Arts. 18, 21]` | Previstos `[Ley 23/1982, Art. 30]` |
-| Cessão | Escrita para total/definitiva; sem escrito, 5 anos `[Art. 49]` | Instrumento escrito assinado `[§ 204(a)]` | Verificar forma exigida | `[pending — confirmar]` | `[pending — confirmar]` |
-| Prazo | vida + 70 `[Art. 41]` | vida + 70 `[§ 302(a)]` | vida + 70 `[s. 6]` | `[pending — confirmar Art. 29]` | `[pending — confirmar]` |
+| Cessão | Escrita para total/definitiva; sem escrito, 5 anos `[Art. 49]` | Instrumento escrito assinado `[§ 204(a)]` | Verificar forma exigida | Sem estipulação expressa, 5 anos `[LFDA, Art. 33]` | `[pending — confirmar]` |
+| Prazo | vida + 70 `[Art. 41]` | vida + 70 `[§ 302(a)]` | vida + 70 `[s. 6]` | Vida + 100 anos `[LFDA, Art. 29]` | Vida + 80 anos `[Ley 23/1982, Art. 21]` |
 | Fonograma | Produtor protegido `[Art. 93]` | Direitos limitados `[§ 114]` | Produtor protegido `[s. 18]` | `[pending — confirmar]` | `[pending — confirmar]` |
 
 ---

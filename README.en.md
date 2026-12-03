@@ -7,7 +7,7 @@
 Contracts • Clauses • AI Agents • Verified legal knowledge base • Automated validation
 
 [![Validate Plugin](https://github.com/uaigoiano-max/indie-label-legal-kit/actions/workflows/validate-plugin.yml/badge.svg)](https://github.com/uaigoiano-max/indie-label-legal-kit/actions/workflows/validate-plugin.yml)
-![Version](https://img.shields.io/badge/version-2.2.1-111827)
+![Version](https://img.shields.io/badge/version-2.3.0-111827)
 ![PT-BR](https://img.shields.io/badge/lang-PT--BR-009c3b)
 ![EN](https://img.shields.io/badge/language-EN-0A7EA4)
 ![License](https://img.shields.io/badge/license-MIT-2E7D32)
@@ -67,9 +67,15 @@ Review this mutual NDA for a negotiation between a label and a distributor. Iden
 Compare 3 publishing deal models: partial assignment, administration, and co-publishing. Show trade-offs for the party representing the artist.
 ```
 
-### Validate locally
+### Validate locally / CLI MVP
 ```bash
+# Full validation (Python)
 python scripts/validate_plugin.py
+
+# CLI MVP (Node.js, no dependencies)
+node scripts/kit_cli.mjs list
+node scripts/kit_cli.mjs validate
+node scripts/kit_cli.mjs check-sources
 ```
 
 ## Who it's for
@@ -97,6 +103,10 @@ python scripts/validate_plugin.py
 | Rights management | ✅ | ✅ | mandate, accounting, audit | Canonical |
 | Beatmaker / Producer | ✅ | ✅ | scope, fee/splits, samples, AI, credits | Canonical |
 | Featuring / Collaboration | ✅ | ✅ | master/composition split, credit, image/voice, approvals | Canonical |
+| Sample clearance | ✅ | ✅ | master/composition, scope, fee/royalty, credit, AI | Canonical |
+| Merchandising license | ✅ | ✅ | assets, approval, royalties, audit, sell-off | Canonical |
+| Live performance / tour | ✅ | ✅ | fee, rider, public performance, image/broadcast | Canonical |
+| Work for hire / session musician | ✅ | ✅ | deliverables, assignment/licence, moral rights, AI | Canonical |
 
 ## Jurisdiction status (manifest summary)
 
@@ -132,7 +142,10 @@ python scripts/validate_plugin.py
 ├── .github/workflows/validate-plugin.yml
 ├── schema/contract_schema.json
 ├── scripts/validate_plugin.py
+├── scripts/kit_cli.mjs
+├── docs/
 ├── examples/
+├── tests/
 ├── CONTRIBUTING.md
 ├── SECURITY.md
 ├── CHANGELOG.md
@@ -160,11 +173,28 @@ In `references/legal_library/own_contracts/` (gitignored by default). Anonymize 
 **Can I use it for AI/voice/likeness?**  
 Yes, but the kit requires specific, written, remunerated, revocable authorization — never a generic clause.
 
+## What exists / Next steps
+
+**Exists now**
+- Decoupled base: `raw_sources/` (proof, gitignored), `sources_manifest.json` (status), `public_official/` (citable summaries).
+- 18 bilingual PT/EN templates with canonical frontmatter.
+- 25 verified jurisdictions (0 pending / 0 blocked) in manifest, with summaries and matrix.
+- Python validator + automated tests + CI.
+- Node.js dependency-free CLI MVP (`scripts/kit_cli.mjs`: `list`, `validate`, `check-sources`).
+- Documentation, examples, product vision, and adoption governance.
+
+**Next steps**
+- Deep legal detail for the 6 newly verified jurisdictions (exceptions, related rights, detailed assignment, consolidations/amendments).
+- Clause-by-jurisdiction matrix (what can be stated per country/source).
+- Evolve CLI to TypeScript with npm packaging/publishing.
+- Static docs site + search.
+- Form panel + generation/validation/signature with LGPD/audit (later phase).
+
 ## Product vision
 
 The kit evolves in three layers, sharing the same canonical base (templates/clauses/schema/manifest):
 
-1. **Skill/agent + CLI** — draft, review, validate, automate.
+1. **Skill/agent + CLI MVP** — draft, review, validate, automate. *(CLI MVP delivered in `scripts/kit_cli.mjs`)*
 2. **Docs/site** — browsable catalog, search, previews.
 3. **Label panel** — form -> draft -> validation -> human review -> signature.
 

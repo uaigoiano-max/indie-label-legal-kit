@@ -1,6 +1,6 @@
 # Copyright Act, 2022 — Nigeria
 
-**Version:** 1.0
+**Version:** 1.1
 **Date:** 2026-12-03
 **Source:** `raw_sources/ng_copyright_act_2022.md` `[verified]`
 
@@ -13,24 +13,26 @@
 - **Act:** Copyright Act, 2022 (Nigeria).
 - **Jurisdiction:** Nigeria.
 - **Official source:** Nigerian Copyright Commission / official publication.
-- **Manifest status:** `verified` (official text downloaded; 5 key provisions confirmed).
+- **Manifest status:** `verified`.
 
 ## 2. Verified provisions
 
-| Topic | Provision | Note |
+| Topic | Provision | Verified note |
 |---|---|---|
-| Eligible works | `s. 2` | Works eligible for copyright. `[confirm exact scope in raw text]` |
+| Eligible works | `s. 2` | Works eligible for copyright. `[confirm exact categories in raw text]` |
 | Nationality/habitual residence | `s. 5` | Copyright by virtue of nationality or habitual residence. `[confirm in raw text]` |
 | Literary/musical works | `s. 9` | Nature of copyright in literary and musical works. `[confirm in raw text]` |
+| Artistic works | `s. 10` | Nature of copyright in artistic works. `[confirm in raw text]` |
+| Audiovisual works | `s. 11` | Nature of copyright in audiovisual works. `[confirm in raw text]` |
 | Sound recordings | `s. 12` | Nature of copyright in sound recordings. `[confirm in raw text]` |
-| Duration | `s. 19` | Duration of copyright. `[confirm exact terms in raw text]` |
+| Author's moral rights | `s. 14` | Author’s moral rights provision present. `[confirm scope/waiver in raw text]` |
+| Duration | `s. 19` | Duration of copyright provision present. **Confirm exact terms in raw text**. |
 
 ## 3. Safe contract use
 
-- **EN:** Cite only provisions checked in `raw_sources/ng_copyright_act_2022.md`. The Act replaced the prior Copyright Act (Cap C28, LFN 2004); confirm applicable commencement and any amendments.
-- **PT:** Cite apenas dispositivos conferidos no texto bruto. Confirmar vigência e alterações.
+- **EN:** Cite only provisions checked in `raw_sources/ng_copyright_act_2022.md`. Confirm exact duration, assignment formalities, and exceptions in the raw text before drafting.
+- **PT:** Cite apenas dispositivos conferidos no texto bruto. Confirmar prazo exato, formalidades de cessão e exceções antes de redigir.
 
 ## 4. Gaps
 
-- Ownership, assignment/licensing formalities, collective management, exceptions, infringement remedies: `[pending — detailed reading of raw text required]`.
-- Implementing regulations/guidelines: `[pending — confirm official regulations]`.
+- Assignment/licensing formalities, ownership, infringement remedies, collective management, exceptions details: `[pending — detailed reading of raw text required]`.

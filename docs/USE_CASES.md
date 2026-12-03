@@ -26,6 +26,26 @@
 - **Template:** `featuring_agreement`.
 - **Atenção:** crédito, split master/composição, aprovação de imagem/voz/publicidade.
 
+## 4c. Sample clearance
+- **Objetivo:** liberar uso de trecho de obra/fonograma de terceiros.
+- **Template:** `sample_clearance`.
+- **Atenção:** identificar sample com precisão; tratar master e composição separadamente; vedar IA sem autorização específica.
+
+## 4d. Merch / licensing
+- **Objetivo:** licenciar marca, nome, arte ou imagem para produtos.
+- **Template:** `merch_licensing`.
+- **Atenção:** aprovação prévia, controle de qualidade, royalties, auditoria, sell-off.
+
+## 4e. Show ao vivo / turnê
+- **Objetivo:** contratar apresentação com cachê, rider e responsabilidades claras.
+- **Template:** `live_performance_agreement`.
+- **Atenção:** licença de execução pública, gravação/transmissão, seguro e cancelamento.
+
+## 4f. Músico de sessão / work for hire
+- **Objetivo:** contratar entrega criativa com escopo de direitos claro.
+- **Template:** `work_for_hire_agreement`.
+- **Atenção:** não presumir “work for hire” automático no Brasil; definir cessão/licença, moral rights e IA.
+
 ## 5. Distribuidora / Distributor
 - **Objetivo:** formalizar distribuição digital com deduções taxativas.
 - **Template:** `distribution_agreement`.

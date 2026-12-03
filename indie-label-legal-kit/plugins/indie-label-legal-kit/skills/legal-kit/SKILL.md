@@ -1,6 +1,6 @@
 ---
 name: legal-kit
-description: "Use esta skill para redigir, revisar ou negociar contratos da indústria musical (artista, fonograma, publishing, sincronização, NDA, distribuição, gestão de direitos, split sheet, beatmaker, featuring), com base em templates bilíngues PT/EN e cláusulas modulares. Toda afirmação legal deve citar fonte oficial verificável. Não substitui aconselhamento jurídico profissional."
+description: "Use esta skill para redigir, revisar ou negociar contratos da indústria musical (artista, fonograma, publishing, sincronização, NDA, distribuição, gestão de direitos, split sheet, beatmaker, featuring, sample clearance, merch, show ao vivo, work for hire/músico de sessão), com base em templates bilíngues PT/EN e cláusulas modulares. Toda afirmação legal deve citar fonte oficial verificável. Não substitui aconselhamento jurídico profissional."
 ---
 
 # Indie Label Legal Kit
@@ -63,6 +63,10 @@ Regras:
 | Administração de direitos | `templates/rights_management_agreement.md` | `templates/en/rights_management_agreement.md` |
 | Beatmaker / Produtor | `templates/beatmaker_agreement.md` | `templates/en/beatmaker_agreement.md` |
 | Featuring / Colaboração | `templates/featuring_agreement.md` | `templates/en/featuring_agreement.md` |
+| Sample clearance | `templates/sample_clearance.md` | `templates/en/sample_clearance.md` |
+| Licença de merchandising | `templates/merch_licensing.md` | `templates/en/merch_licensing.md` |
+| Show ao vivo / turnê | `templates/live_performance_agreement.md` | `templates/en/live_performance_agreement.md` |
+| Work for hire / músico de sessão | `templates/work_for_hire_agreement.md` | `templates/en/work_for_hire_agreement.md` |
 
 `templates_bilingual/` é apenas índice/glossário; não duplique conteúdo lá.
 

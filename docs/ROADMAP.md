@@ -7,15 +7,17 @@
 - [x] Validador + CI + frontmatter/schema + checagem de versão
 - [x] Exemplos anonimizados e governança do projeto
 - [x] Release discipline: SemVer, CHANGELOG, tag/release workflow, docs/RELEASE.md
-- [x] Novos templates: beatmaker/produtor e featuring/colaboração (PT/EN)
-- [x] Jurisdições desbloqueadas: MX, CO, KR, NG, ZA, IN movidas para `verified` com texto bruto e 5 dispositivos-chave conferidos (25 verified / 0 pending / 0 blocked)
+- [x] Novos templates: beatmaker/produtor, featuring/colaboração, sample clearance, merch/licensing, live/tour, work for hire/músico de sessão (PT/EN)
+- [x] Jurisdições desbloqueadas: MX, CO, KR, NG, ZA, IN movidas para `verified` com texto bruto e dispositivos-chave conferidos (25 verified / 0 pending / 0 blocked)
+- [x] Aprofundamento inicial das 6 jurisdições recém-verificadas nas sínteses/matriz (com `[pending]` para detalhes ainda não conferidos)
+- [x] CLI MVP Node.js sem dependências (`scripts/kit_cli.mjs`: `list`, `validate`, `check-sources`)
 
 ## Next
-- [ ] Detalhamento jurídico das 6 jurisdições recém-verificadas (prazo, cessão, moral rights, conexos, exceções)
-- [ ] Adicionar templates: sample clearance, merch/licensing, live/tour, work-for-hire/músico de sessão
+- [ ] Detalhamento jurídico aprofundado das 6 jurisdições recém-verificadas (exceções, conexos, cessão detalhada, consolidações/emendas vigentes)
+- [ ] Confirmar texto coreano consolidado da KR (law.go.kr/KLRI) além da tradução KCC
 - [ ] Matriz de jurisdição por cláusula (o que pode ser afirmado por país/fonte)
 - [ ] Mais exemplos anonimizados por cenário e por público
-- [ ] CLI TypeScript (MVP): `validate`, `list`, `check-sources`, saída JSON
+- [ ] Evoluir CLI para TypeScript (pacote npm): `validate`, `list`, `check-sources`, saída JSON
 - [ ] Site estático de docs/catalogo (Fase 2 da visão de produto)
 
 ## Later

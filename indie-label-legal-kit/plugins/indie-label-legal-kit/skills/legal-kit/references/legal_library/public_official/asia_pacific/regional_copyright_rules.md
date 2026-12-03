@@ -75,8 +75,8 @@
 - **EN:** Moral right to make the work public. `[Copyright Act, Art. 10]`
 - **PT:** Direito econômico de reprodução. `[Copyright Act, Art. 16]`
 - **EN:** Economic right of reproduction. `[Copyright Act, Art. 16]`
-- **PT:** Prazo de proteção e transferência/autorização previstos na lei; confirmar detalhes exatos no texto bruto (tradução KCC; texto coreano prevalece). `[Copyright Act, Arts. 39, 45, 46; pending — confirmar redação/termo]`
-- **EN:** Protection term and transfer/authorization are provided; confirm exact details in the raw text (KCC translation; Korean text prevails). `[Copyright Act, Arts. 39, 45, 46; pending — confirm wording/term]`
+- **PT:** Prazo: vida do autor + 70 anos após a morte (obra conjunta: 70 anos após morte do último coautor), conforme texto bruto. `[Copyright Act, Art. 39]` Transferência/autorização `[Arts. 45, 46]`.
+- **EN:** Term: life of author + 70 years after death (joint work: 70 years after last surviving author), per raw text. `[Copyright Act, Art. 39]` Transfer/authorization `[Arts. 45, 46]`.
 
 ---
 
@@ -134,7 +134,7 @@ to avoid two diverging sheets for the same jurisdiction.
 | Titular inicial | Autor `[Art. 17]` | Autor `[s. 35(2)]` | `[pending — confirmar]` | Autor, com exceções `[s. 17]` |
 | Direitos morais | Divulgação, paternidade, integridade `[Arts. 18 a 20]` | Parte IX `[s. 195AK]` | Direito de tornar público `[Art. 10]` | Direitos especiais `[s. 57]` |
 | Cessão | Transmissão do direito `[Art. 61]` | Verificar forma exigida | Transferência/autorização `[Arts. 45, 46]` | `[pending — confirmar]` |
-| Prazo | vida + 70 `[Art. 51(2)]` | vida + 70 `[s. 33]` | `[pending — confirmar Art. 39]` | `[pending — confirmar s. 22]` |
+| Prazo | vida + 70 `[Art. 51(2)]` | vida + 70 `[s. 33]` | Vida + 70 anos `[Art. 39]` | Vida + 60 anos `[s. 22]` |
 
 ---
 

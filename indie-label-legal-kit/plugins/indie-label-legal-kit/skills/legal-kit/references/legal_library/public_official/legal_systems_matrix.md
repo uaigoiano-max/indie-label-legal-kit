@@ -58,8 +58,8 @@
 | Brasil | Civil law | Autor, pessoa física `[Lei 9.610/98, Art. 11]` | Inalienáveis e irrenunciáveis `[Art. 27]` | Escrita para cessão total/definitiva; sem escrito, máximo 5 anos `[Art. 49, II e III]` | Vida + 70 anos `[Art. 41]` | `[verified]` |
 | Estados Unidos | Common law | Autor; empregador em work made for hire `[17 U.S.C. § 201(b)]` | Limitados, em regra só obras de artes visuais `[17 U.S.C. § 106A]` | Instrumento escrito assinado `[17 U.S.C. § 204(a)]` | Vida + 70 anos `[17 U.S.C. § 302(a)]` | `[verified]` |
 | Canadá | Common law | Autor; empregador no curso do emprego `[Copyright Act, s. 13(3)]` | Previstos `[Copyright Act, s. 14.1]` | Verificar forma exigida na lei provincial e federal | Vida + 70 anos `[Copyright Act, s. 6]` (redação de 2022) | `[verified]` |
-| México | Civil law | `[pending — confirmar no texto bruto]` | Direitos morais previstos `[LFDA, Arts. 18, 21]` | `[pending — confirmar no texto bruto]` | `[pending — confirmar Art. 29 no texto bruto]` | `[verified]` |
-| Colômbia | Civil law | `[pending — confirmar no texto bruto]` | Direitos morais previstos `[Ley 23/1982, Art. 30]` | `[pending — confirmar no texto bruto]` | `[pending — confirmar no texto bruto]` | `[verified]` |
+| México | Civil law | `[pending — confirmar no texto bruto]` | Direitos morais previstos `[LFDA, Arts. 18, 21]` | Sem estipulação expressa, transmissão patrimonial por 5 anos `[LFDA, Art. 33]`; confirmar forma `[pending]` | Vida + 100 anos `[LFDA, Art. 29]` (confirmar exceções) | `[verified]` |
+| Colômbia | Civil law | `[pending — confirmar no texto bruto]` | Direitos morais previstos `[Ley 23/1982, Art. 30]` | `[pending — confirmar no texto bruto]` | Vida + 80 anos `[Ley 23/1982, Art. 21]` | `[verified]` |
 
 > **Brasil — atenção / Brazil — caution:** o Art. 49, III da Lei 9.610/98 limita a **cinco anos** a cessão quando não há estipulação contratual escrita. Isso é regra de proteção ao autor, não prazo de copyright.
 > Art. 49, III limits an unwritten assignment to **five years**. This is an author-protection rule, not a copyright term.
@@ -80,9 +80,9 @@
 | Jurisdição | Família | Titularidade inicial | Direitos morais | Forma de cessão | Prazo | Status |
 |---|---|---|---|---|---|---|
 | Japão | Civil law | Autor `[Copyright Act, Art. 17]` | Paternidade e integridade `[Arts. 18 a 20]` | Transmissão do direito de autor `[Art. 61]` | Vida + 70 anos `[Art. 51(2)]` | `[verified]` |
-| Coreia do Sul | Civil law | `[pending — confirmar no texto bruto]` | Direitos morais previstos `[Copyright Act, Art. 10]` | Autorização/transferência `[Arts. 45, 46]` | `[pending — confirmar Art. 39 no texto bruto]` | `[verified]` |
+| Coreia do Sul | Civil law | `[pending — confirmar no texto bruto]` | Direitos morais previstos `[Copyright Act, Art. 10]` | Autorização/transferência `[Arts. 45, 46]` | Vida + 70 anos `[Art. 39]` (confirmar exceções) | `[verified]` |
 | Austrália | Common law | Autor `[Copyright Act 1968, s. 35(2)]` | Direitos morais na Parte IX | Verificar exigência de escrito na lei | Vida + 70 anos `[s. 33]` | `[verified]` |
-| Índia | Common law | Autor como primeiro titular, com exceções `[Copyright Act 1957, s. 17]` | Direitos especiais do autor `[s. 57]` | `[pending — confirmar no texto bruto]` | `[pending — confirmar s. 22 no texto bruto]` | `[verified]` |
+| Índia | Common law | Autor como primeiro titular, com exceções `[Copyright Act 1957, s. 17]` | Direitos especiais do autor `[s. 57]` | Atribuição por escrito, assinada `[s. 19]`; confirmar escopo `[s. 18]` | Vida + 60 anos `[s. 22]` | `[verified]` |
 
 ### 2.4 África / Africa
 

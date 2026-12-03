@@ -80,13 +80,13 @@ correct conduct is to record the gap and block the jurisdiction from contract us
 
 ### 4.1 Dispositivos conferidos / Verified provisions
 
-- **PT/EN:** Significado de copyright `[s. 14]`; primeiro titular `[s. 17]`; prazo `[s. 22]`; direitos especiais do autor `[s. 57]`; infração penal `[s. 63]`.
-- **PT:** Prazo exato, cessão/licença, conexos e exceções exigem confirmação no texto bruto e emendas vigentes. `[pending — confirmar no texto bruto]`
-- **EN:** Exact term, assignment/licensing, related rights and exceptions require confirmation in the raw text and current amendments. `[pending — confirm in raw text]`
+- **PT/EN:** Significado de copyright `[s. 14]`; primeiro titular `[s. 17]`; prazo: vida + 60 anos (ano-calendário seguinte à morte; obra conjunta: último coautor) `[s. 22]`; atribuição por escrito assinada `[s. 19]`; direitos especiais do autor `[s. 57]`; infração penal `[s. 63]`.
+- **PT:** Cessão/licença detalhada, conexos e exceções exigem confirmação no texto bruto e emendas vigentes. `[pending — confirmar no texto bruto]`
+- **EN:** Detailed assignment/licensing, related rights and exceptions require confirmation in the raw text and current amendments. `[pending — confirm in raw text]`
 
-> **Não citar / Do not cite:** o prazo indiano de memória. Confirmar sempre no texto bruto/India Code.
+> **Nota / Note:** prazo confirmado no texto bruto baixado; ainda confirmar consolidação/emendas vigentes no India Code.
 >
-> Do not cite the Indian term from memory. Always confirm in the raw text/India Code.
+> Term confirmed in downloaded raw text; still confirm consolidation/current amendments on India Code.
 
 ---
 

@@ -6,6 +6,17 @@ O formato segue [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e o 
 
 ## [Unreleased]
 
+## [2.3.0] - 2026-12-03
+
+### Added
+- 4 novos templates bilíngues PT/EN: `sample_clearance`, `merch_licensing`, `live_performance_agreement`, `work_for_hire_agreement`.
+- CLI MVP Node.js sem dependências (`scripts/kit_cli.mjs`) com comandos `list`, `validate`, `check-sources`.
+
+### Changed
+- Aprofundamento jurídico das 6 jurisdições recém-verificadas: MX (vida+100, Art. 33 prazo supletivo), CO (vida+80, Art. 21), KR (vida+70, Art. 39), IN (vida+60, s. 22; atribuição escrita, s. 19), NG/ZA (dispositivos adicionais conferidos), com atualizações em sínteses, matriz e fichas regionais.
+- READMEs (PT/EN) atualizados com CLI MVP, status 25/0/0, novos templates e seção "O que já existe / Próximos passos".
+- ROADMAP, USE_CASES e SKILL atualizados para refletir novos templates e cobertura.
+
 ## [2.2.1] - 2026-12-03
 
 ### Added
@@ -68,7 +79,8 @@ O formato segue [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e o 
 - Proibição de dados pessoais reais em templates/exemplos.
 - Guardrails para direitos morais, IA/imagem/voz e LGPD.
 
-[Unreleased]: https://github.com/uaigoiano-max/indie-label-legal-kit/compare/v2.2.1...HEAD
+[Unreleased]: https://github.com/uaigoiano-max/indie-label-legal-kit/compare/v2.3.0...HEAD
+[2.3.0]: https://github.com/uaigoiano-max/indie-label-legal-kit/compare/v2.2.1...v2.3.0
 [2.2.1]: https://github.com/uaigoiano-max/indie-label-legal-kit/compare/v2.2.0...v2.2.1
 [2.2.0]: https://github.com/uaigoiano-max/indie-label-legal-kit/compare/v2.1.0...v2.2.0
 [2.1.0]: https://github.com/uaigoiano-max/indie-label-legal-kit/compare/v2.0.0...v2.1.0
