@@ -1,71 +1,114 @@
+<div align="center">
+
 # Indie Label Legal Kit
 
-**PT/EN | Contratos musicais • Automação jurídica • Agentes de IA • Base legal verificada**
+**Suíte jurídica bilíngue para a indústria musical**  
+**Bilingual legal suite for the music industry**
 
-> **PT-BR:** Um kit jurídico bilíngue e open-source para a indústria musical — feito para transformar contratos, cláusulas e decisões de negociação em fluxos claros, auditáveis e mais seguros.  
-> **EN:** A bilingual, open-source legal kit for the music industry — built to turn contracts, clauses, and negotiation decisions into clear, auditable, safer workflows.
+*Contratos • Cláusulas • Agentes de IA • Base legal verificada*  
+*Contracts • Clauses • AI agents • Verified legal knowledge base*
 
 [![Validate Plugin](https://github.com/uaigoiano-max/indie-label-legal-kit/actions/workflows/validate-plugin.yml/badge.svg)](https://github.com/uaigoiano-max/indie-label-legal-kit/actions/workflows/validate-plugin.yml)
-![Version](https://img.shields.io/badge/version-2.0.0-blue)
-![Bilingual](https://img.shields.io/badge/PT%2FEN-bilingual-0a7ea4)
-![License](https://img.shields.io/badge/license-MIT-green)
+![Version](https://img.shields.io/badge/version-2.0.0-111827)
+![Bilingual](https://img.shields.io/badge/language-PT--BR%20%7C%20EN-0A7EA4)
+![License](https://img.shields.io/badge/license-MIT-2E7D32)
+![Focus](https://img.shields.io/badge/focus-music%20contracts-8B5CF6)
+
+<br/>
+
+[**Português (BR)**](#português-br) · [**English**](#english)
+
+</div>
 
 ---
 
-## Aviso legal / Legal notice
-
-**PT-BR:** Este repositório é um ponto de partida técnico-jurídico. **Não é aconselhamento jurídico** e **não substitui revisão por advogado** licenciado na jurisdição aplicável. Não insira dados pessoais reais em rascunhos ou exemplos.
-
-**EN:** This repository is a technical/legal starting point. **It is not legal advice** and **does not replace review by a lawyer** licensed in the applicable jurisdiction. Do not insert real personal data into drafts or examples.
+> ⚠️ **Aviso legal / Legal notice**  
+> **PT-BR:** Este projeto é um ponto de partida técnico-jurídico. Não é aconselhamento jurídico e não substitui revisão por advogado licenciado na jurisdição aplicável.  
+> **EN:** This project is a technical/legal starting point. It is not legal advice and does not replace review by a lawyer licensed in the applicable jurisdiction.
 
 ---
 
-## Para quem é / Who it's for
+# Português (BR)
 
-| Público / Audience | Como usa / How they use it |
+## Visão geral
+
+O **Indie Label Legal Kit** é um kit open-source para criar, revisar e negociar contratos da indústria musical com mais clareza, segurança e consistência. Ele foi desenhado para funcionar tanto como **skill/agente de IA** quanto como base estruturada de templates, cláusulas e referências verificadas.
+
+## Para quem é
+
+| Público | Valor principal |
 |---|---|
-| Selos independentes / Indie labels | Padronizam contratos, protegem catálogo e aceleram negociações. / Standardize contracts, protect catalog, and speed up negotiations. |
-| Editoras / Publishers | Organizam cessão/administração, splits, sync e obrigações de repasse. / Organize assignment/admin, splits, sync, and payment duties. |
-| Artistas e managers / Artists & managers | Entendem riscos, revisam cláusulas e negociam com mais clareza. / Understand risks, review clauses, and negotiate with clarity. |
-| Produtores e beatmakers / Producers & beatmakers | Separam composição, master, split e autorização de uso. / Separate composition, master, split, and usage permissions. |
-| Distribuidoras / Distributors | Definem escopo de distribuição, takedown, relatórios e deduções. / Define distribution scope, takedown, reporting, and deductions. |
-| Desenvolvedores e times de IA / Developers & AI teams | Integram skill/agentes, validam schema/frontmatter e automatizam fluxos. / Integrate skill/agents, validate schema/frontmatter, and automate workflows. |
+| **Selos independentes** | Padronizam contratos, reduzem risco e ganham velocidade. |
+| **Editoras musicais** | Organizam cessão, administração, splits, sync e repasses. |
+| **Artistas e managers** | Entendem riscos antes de assinar e negociam com mais confiança. |
+| **Produtores e beatmakers** | Separam obra, fonograma, split e autorizações de uso. |
+| **Distribuidoras** | Definem escopo, takedown, relatórios, deduções e responsabilidades. |
+| **Desenvolvedores e times de IA** | Integram agentes, validam schema/frontmatter e automatizam fluxos jurídicos. |
 
----
+## Destaques da v2
 
-## Destaques da v2 / v2 highlights
+<table>
+<tr>
+<td width="50%">
 
-- **Base legal verificada / Verified legal base:** `raw_sources/` + `sources_manifest.json` + sínteses PT/EN em `public_official/`, com status `verified/pending/blocked`.
-- **Anti-alucinação / Anti-hallucination:** toda regra jurídica deve citar fonte verificada ou ser marcada como `[pending]`. Sem jurisprudência inventada.
-- **Bilíngue de verdade / Real bilingual support:** pares canônicos PT-BR/EN em `templates/` e `templates/en/`, com numeração de cláusulas idêntica.
-- **Cláusulas modulares / Modular clauses:** royalties, recoup, auditoria, rescisão, responsabilidade, direitos morais, IA e proteção de dados.
-- **Agentes nativos / Native agents:** `.claude/agents/music-legal.md` e `.opencode/agents/music-legal.md`.
-- **Governança / Governance:** frontmatter YAML, `schema/contract_schema.json`, validador local e CI no GitHub Actions.
-- **Privacidade por padrão / Privacy by default:** placeholders em vez de dados reais; `own_contracts/` e `raw_sources/` ignorados pelo Git.
+### Base legal verificada
+- `raw_sources/` para textos oficiais (ignorado no Git)
+- `sources_manifest.json` com status `verified/pending/blocked`
+- Sínteses PT/EN em `public_official/`
 
----
+</td>
+<td width="50%">
 
-## O que o kit cobre / What the kit covers
+### Anti-alucinação por padrão
+- Citar apenas dispositivo/fonte verificada
+- Marcar `[pending]` quando não houver base
+- Sem jurisprudência inventada
+- Sem dados pessoais reais
 
-### Contratos e documentos / Contracts and documents
-- Licença artística/fonográfica / Artist & master licence
-- Licença de fonograma / Phonogram licence
-- Edição musical (cessão/administração) / Publishing (assignment/admin)
-- Distribuição digital / Digital distribution
-- Sincronização (master + obra) / Sync (master + composition)
-- NDA bilateral / Mutual NDA
-- Split sheet / Co-authorship split sheet
-- Administração de direitos e catálogo / Rights & catalogue administration
+</td>
+</tr>
+<tr>
+<td width="50%">
 
-### Fluxos de trabalho / Workflows
-- Redação contratual / Contract drafting
-- Revisão e diagnóstico de risco / Review and risk diagnosis
-- Estruturação de deal com trade-offs / Deal structuring with trade-offs
-- Apoio à negociação por postura / Negotiation support by posture
+### Bilíngue de verdade
+- Templates canônicos em `templates/` (PT-BR)
+- Espelhos em `templates/en/` (EN)
+- Mesma numeração de cláusulas para leitura lado a lado
 
----
+</td>
+<td width="50%">
 
-## Estrutura do repositório / Repository structure
+### Pronto para agentes
+- Skill principal em `SKILL.md`
+- Agentes nativos em `.claude/agents` e `.opencode/agents`
+- Fluxos para redação, revisão, estratégia e negociação
+
+</td>
+</tr>
+</table>
+
+## O que o kit cobre
+
+### Contratos
+- Licença artística e fonográfica
+- Licença de fonograma
+- Edição musical (cessão/administração)
+- Distribuição digital
+- Sincronização (master + obra)
+- NDA bilateral
+- Split sheet
+- Administração de direitos e catálogo
+
+### Cláusulas modulares
+`royalties.md` · `recoup.md` · `audit.md` · `termination.md` · `liability.md` · `moral_rights.md` · `ai_and_technology.md` · `data_protection.md`
+
+### Capacidades
+- **Redação:** gera contratos completos a partir de templates e cláusulas.
+- **Revisão:** identifica riscos, lacunas e sugere redação alternativa.
+- **Estratégia:** compara modelos de deal com trade-offs explícitos.
+- **Negociação:** apoia postura agressiva, equilibrada ou favorável ao artista.
+
+## Estrutura do projeto
 
 ```text
 .
@@ -74,94 +117,221 @@
 ├── .github/workflows/validate-plugin.yml
 ├── schema/contract_schema.json
 ├── scripts/validate_plugin.py
-├── README.md
 └── indie-label-legal-kit/
-    ├── .claude-plugin/marketplace.json
     └── plugins/indie-label-legal-kit/
-        ├── .claude-plugin/plugin.json
         └── skills/legal-kit/
             ├── SKILL.md
             ├── agents/
             ├── scripts/
-            ├── templates/                 # PT-BR canônicos
-            │   └── en/                    # EN mirrors
-            ├── templates_bilingual/       # índice/glossário
+            ├── templates/            # PT-BR
+            │   └── en/               # EN
+            ├── templates_bilingual/  # índice/glossário
             ├── clauses/
-            └── references/
-                └── legal_library/
-                    ├── sources_manifest.json
-                    ├── raw_sources/        # gitignored
-                    ├── public_official/
-                    ├── public_sanitized/
-                    ├── extended/
-                    ├── licensed/
-                    └── own_contracts/      # gitignored
+            └── references/legal_library/
+                ├── sources_manifest.json
+                ├── raw_sources/      # gitignored
+                ├── public_official/
+                ├── public_sanitized/
+                ├── extended/
+                ├── licensed/
+                └── own_contracts/    # gitignored
 ```
 
----
+## Como usar
 
-## Como usar / How to use
-
-### 1) Como plugin no Claude Code / As a Claude Code plugin
-
+### Instalação como plugin (Claude Code)
 ```text
 /plugin marketplace add uaigoiano-max/indie-label-legal-kit
 /plugin install indie-label-legal-kit@indie-label-legal-kit
 ```
 
-### 2) Como skill/agente / As a skill/agent
-
+### Uso como skill/agente
 - **Skill:** `indie-label-legal-kit/plugins/indie-label-legal-kit/skills/legal-kit/`
-- **Agentes nativos / Native agents:** `.claude/agents/music-legal.md`, `.opencode/agents/music-legal.md`
+- **Agentes nativos:** `.claude/agents/music-legal.md` e `.opencode/agents/music-legal.md`
 
-### 3) Validação local / Local validation
-
+### Validação local
 ```bash
 python scripts/validate_plugin.py
 ```
 
----
+## Guardrails essenciais
 
-## Guardrails importantes / Important guardrails
+- Não citar artigo, prazo, tributo ou percentual sem fonte verificada.
+- Marcar `[pending]` quando a base não estiver verificada.
+- Não renunciar direitos morais onde forem inalienáveis. `[Lei 9.610/98, Arts. 24, 27]`
+- Não autorizar IA, voz ou imagem por cláusula genérica. `[Lei 9.610/98, Art. 4º]`
+- Tratar dados pessoais com base legal e minimização. `[Lei 13.709/2018]`
+- Usar placeholders — nunca dados pessoais reais.
 
-- **PT-BR:** Não citar artigo/prazo/tributo sem fonte verificada; usar `[pending]` quando faltar base.
-- **EN:** Do not cite articles/deadlines/taxes without a verified source; use `[pending]` when the basis is missing.
-- **PT-BR:** Direitos morais não devem ser renunciados onde inalienáveis. `[Lei 9.610/98, Arts. 24, 27]`
-- **EN:** Moral rights must not be waived where inalienable. `[Lei 9.610/98, Arts. 24, 27]`
-- **PT-BR:** IA, voz, imagem e dados pessoais exigem autorização específica e base legal adequada. `[Lei 9.610/98, Art. 4º; Lei 13.709/2018]`
-- **EN:** AI, voice, likeness, and personal data require specific authorization and proper legal basis. `[Lei 9.610/98, Art. 4; Lei 13.709/2018]`
+## Sugestões de nome do repositório
 
----
+O nome atual é claro e funciona bem. Alternativas possíveis:
 
-## Sugestões de nome para o repositório / Repository name suggestions
-
-O nome atual funciona bem por ser descritivo. Se quiser evoluir o posicionamento, opções:  
-The current name works well because it's descriptive. If you want to evolve positioning, options:
-
-- `indie-label-legal-kit` — **atual / current**, claro e direto.
-- `music-legal-kit` — mais amplo, cobre toda a indústria musical.
-- `artist-label-legal-kit` — destaca a relação artista/selo.
-- `rights-and-contracts-kit` — foco em direitos e contratos.
-
-**Recomendação / Recommendation:** manter `indie-label-legal-kit` por enquanto, para não quebrar links e instalações; renomear só se o posicionamento do projeto mudar.
+| Nome | Quando faz sentido |
+|---|---|
+| `indie-label-legal-kit` | **Atual/recomendado.** Direto, descritivo, já instalado por usuários. |
+| `music-legal-kit` | Se quiser ampliar o posicionamento para toda a indústria musical. |
+| `artist-label-legal-kit` | Se quiser enfatizar a relação artista-selo. |
+| `rights-and-contracts-kit` | Se quiser focar mais em direitos e contratos do que em “label”. |
 
 ---
+
+# English
+
+## Overview
+
+**Indie Label Legal Kit** is an open-source toolkit for drafting, reviewing, and negotiating music-industry contracts with more clarity, safety, and consistency. It is designed to work both as an **AI skill/agent** and as a structured base of templates, clauses, and verified references.
+
+## Who it's for
+
+| Audience | Core value |
+|---|---|
+| **Indie labels** | Standardize contracts, reduce risk, and move faster. |
+| **Music publishers** | Organize assignment, administration, splits, sync, and payouts. |
+| **Artists & managers** | Understand risks before signing and negotiate with confidence. |
+| **Producers & beatmakers** | Separate composition, master, split, and usage permissions. |
+| **Distributors** | Define scope, takedown, reporting, deductions, and responsibilities. |
+| **Developers & AI teams** | Integrate agents, validate schema/frontmatter, and automate legal workflows. |
+
+## v2 highlights
+
+<table>
+<tr>
+<td width="50%">
+
+### Verified legal base
+- `raw_sources/` for official source texts (gitignored)
+- `sources_manifest.json` with `verified/pending/blocked` status
+- PT/EN syntheses in `public_official/`
+
+</td>
+<td width="50%">
+
+### Anti-hallucination by default
+- Cite only verified legal sources/devices
+- Mark `[pending]` when basis is missing
+- No invented case law
+- No real personal data
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### Truly bilingual
+- Canonical PT-BR templates in `templates/`
+- EN mirrors in `templates/en/`
+- Identical clause numbering for side-by-side reading
+
+</td>
+<td width="50%">
+
+### Agent-ready
+- Main skill in `SKILL.md`
+- Native agents in `.claude/agents` and `.opencode/agents`
+- Workflows for drafting, review, strategy, and negotiation
+
+</td>
+</tr>
+</table>
+
+## What the kit covers
+
+### Contracts
+- Artist & master licence
+- Phonogram licence
+- Music publishing (assignment/administration)
+- Digital distribution
+- Synchronisation (master + composition)
+- Mutual NDA
+- Split sheet
+- Rights & catalogue administration
+
+### Modular clauses
+`royalties.md` · `recoup.md` · `audit.md` · `termination.md` · `liability.md` · `moral_rights.md` · `ai_and_technology.md` · `data_protection.md`
+
+### Capabilities
+- **Drafting:** generates complete contracts from templates and clauses.
+- **Review:** identifies risks, gaps, and proposes alternative wording.
+- **Strategy:** compares deal models with explicit trade-offs.
+- **Negotiation:** supports aggressive, balanced, or artist-friendly posture.
+
+## Project structure
+
+```text
+.
+├── .claude/agents/music-legal.md
+├── .opencode/agents/music-legal.md
+├── .github/workflows/validate-plugin.yml
+├── schema/contract_schema.json
+├── scripts/validate_plugin.py
+└── indie-label-legal-kit/
+    └── plugins/indie-label-legal-kit/
+        └── skills/legal-kit/
+            ├── SKILL.md
+            ├── agents/
+            ├── scripts/
+            ├── templates/            # PT-BR
+            │   └── en/               # EN mirrors
+            ├── templates_bilingual/  # index/glossary
+            ├── clauses/
+            └── references/legal_library/
+                ├── sources_manifest.json
+                ├── raw_sources/      # gitignored
+                ├── public_official/
+                ├── public_sanitized/
+                ├── extended/
+                ├── licensed/
+                └── own_contracts/    # gitignored
+```
+
+## How to use
+
+### Install as a Claude Code plugin
+```text
+/plugin marketplace add uaigoiano-max/indie-label-legal-kit
+/plugin install indie-label-legal-kit@indie-label-legal-kit
+```
+
+### Use as skill/agent
+- **Skill:** `indie-label-legal-kit/plugins/indie-label-legal-kit/skills/legal-kit/`
+- **Native agents:** `.claude/agents/music-legal.md` and `.opencode/agents/music-legal.md`
+
+### Local validation
+```bash
+python scripts/validate_plugin.py
+```
+
+## Core guardrails
+
+- Do not cite articles, deadlines, taxes, or percentages without a verified source.
+- Mark `[pending]` where the basis is not verified.
+- Do not waive moral rights where inalienable. `[Lei 9.610/98, Arts. 24, 27]`
+- Do not authorize AI, voice, or likeness through generic clauses. `[Lei 9.610/98, Art. 4]`
+- Handle personal data with proper legal basis and minimization. `[Lei 13.709/2018]`
+- Use placeholders — never real personal data.
+
+## Repository name suggestions
+
+The current name is clear and works well. Possible alternatives:
+
+| Name | When it makes sense |
+|---|---|
+| `indie-label-legal-kit` | **Current/recommended.** Clear, descriptive, already used by installs/links. |
+| `music-legal-kit` | If you want broader positioning across the whole music industry. |
+| `artist-label-legal-kit` | If you want to emphasize the artist-label relationship. |
+| `rights-and-contracts-kit` | If you want a stronger focus on rights and contracts. |
+
+---
+
+<div align="center">
 
 ## Créditos / Credits
 
-- **Criação original / Original creation:** [Monkey In Space Music Group](https://github.com/uaigoiano-max)
-- **Evolução v2, manutenção e direção do kit / v2 evolution, maintenance, and kit direction:** [uaigoiano-max](https://github.com/uaigoiano-max)
-- **Comunidade / Community:** contribuições, issues e melhorias são bem-vindas. / Contributions, issues, and improvements are welcome.
+**Criação original / Original creation:** [Monkey In Space Music Group](https://github.com/uaigoiano-max)  
+**Evolução v2, manutenção e direção / v2 evolution, maintenance, and direction:** [uaigoiano-max](https://github.com/uaigoiano-max)
 
----
+<sub>Contribuições são bem-vindas • Contributions are welcome</sub><br/>
+<sub>MIT License</sub>
 
-## Contribuir / Contributing
-
-1. Crie uma branch / Create a branch.
-2. Mantenha placeholders, frontmatter e citações verificadas / Keep placeholders, frontmatter, and verified citations.
-3. Rode `python scripts/validate_plugin.py`.
-4. Abra PR com contexto claro / Open a PR with clear context.
-
-## Licença / License
-
-MIT — veja `LICENSE`. / See `LICENSE`.
+</div>
