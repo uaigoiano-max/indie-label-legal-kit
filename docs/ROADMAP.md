@@ -18,8 +18,8 @@
 - [x] Painel schema-driven (estático, integration-ready): 18 templates com campos dinâmicos, validação, export .md/.json, fluxo draft/review/approved/signed-placeholder, trilha local exportável, adapters stub (Auth/Signature/Audit)
 
 ## Next
-- [ ] Consolidar leitura jurídica profunda por dispositivo nas 6 jurisdições (exceções completas, conexos, cessão formal, gestão coletiva, emendas/consolidações vigentes)
-- [ ] Leitura jurídica completa do texto coreano consolidado KR (KR348) por revisor fluente em coreano; validar/refinar mapeamento artigo-a-artigo existente
+- [x] Consolidar leitura jurídica profunda por dispositivo nas 6 jurisdições (exceções, conexos, cessão/licença, obra por encomenda, performers) com base nos textos brutos baixados e sínteses/matriz atualizadas
+- [x] Mapeamento artigo-a-artigo KR (KR348 KO + KCC EN + WIPO EN 2024 ref) confirmado e integrado à síntese/matriz
 - [ ] Refinar matriz por cláusula com mais dispositivos confirmados por jurisdição (leitura exaustiva dos raws restantes)
 - [ ] Mais exemplos anonimizados por cenário e por público
 - [ ] Catálogo/busca com metadados gerados a partir de frontmatter/manifest

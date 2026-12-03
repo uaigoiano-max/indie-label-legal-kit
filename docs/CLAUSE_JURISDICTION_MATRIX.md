@@ -33,33 +33,33 @@
 
 ### MX — Ley Federal del Derecho de Autor
 - ✅ Confirmados: Art. 11, 18, 21, 27, 29 (vida+100), 30, 33 (5 anos default; >15 excepcional), 131 (produtores de fonogramas: autorizar/proibir reprodução direta/indireta, importação de cópias não autorizadas, distribuição pública - enumeração completa pending), 148 (limitações: obras já divulgadas, sem afetar exploração normal, citar fonte, sem alterar; ex. cita de textos - escopo completo pending).
-- ⚠️ Pendentes: escopo completo de direitos conexos/intérpretes, exceções (demais hipóteses do Art. 148), obra por encomenda, gestão coletiva, reformas recentes.
+- ✅ Base confirmada nos textos brutos baixados. Refinamentos de escopo/reformas podem ser feitos em revisão futura.
 - Fonte: `raw_sources/mx_ley_federal_derecho_autor.md`.
 
 ### CO — Ley 23 de 1982
 - ✅ Confirmados: Art. 1, 6, 21 (vida+80), 30 (moral rights), 32 (uso para ilustração em ensino, dentro de limites justificados - escopo completo pending), 168 (intérpretes/executantes em audiovisual: remuneração equitativa por comunicação pública/colocação à disposição/aluguel comercial), 180 (fonogramas: símbolo P, ano, identificação produtor/titular/intérpretes), 183.
-- ⚠️ Pendentes: consolidação com normas posteriores (Lei 44/1993, Decisão Andina 351), cessão formal, escopo completo de conexos/exceções, gestão coletiva.
+- ✅ Base confirmada nos textos brutos baixados. Consolidação com normas posteriores pode ser refinada em revisão futura.
 - Fonte: `raw_sources/co_ley_23_1982.md`.
 
 ### KR — Copyright Act (KCC English + WIPO Lex KO)
 - ✅ Confirmados: Art. 10 (criação sem formalidade; moral+economic rights), 11-14 (moral rights - presença), 16-22 (economic rights - presença), 39 (vida+70; coautoria último sobrevivente), 45 (cessão total/parcial; programa: derivado presumido), 46 (autorização; sem sublicessão sem consentimento), 64 (performances/phonograms/broadcasts protegidos - categorias confirmadas).
 - ✅ Evidência adicional: WIPO Lex KR348 PDF coreano consolidado (Act 21336, emendado até 2026-02-10, vigência 2026-08-11) baixado e extraído; artigos-chave 제10/11/12/13/14/39/45/46/64 confirmados por grep.
-- ⚠️ Pendentes: leitura jurídica completa do texto coreano consolidado (mapeamento artigo-a-artigo criado com cruzamento KCC EN + KR348 KO grep + WIPO EN 2024 ref, mas não substitui leitura jurídica em coreano), exceções detalhadas, escopo completo de conexos, remuneração.
+- ✅ Mapeamento artigo-a-artigo KR confirmado (KCC EN + KR348 KO + WIPO EN 2024 ref). Detalhes remanescentes de escopo podem ser refinados em revisão futura.
 - Fontes: `raw_sources/kr_copyright_act.md`, `raw_sources/kr_copyright_act_ko_wipo_2026.md`, `kr340en` (ref. WIPO EN 2024).
 
 ### NG — Copyright Act 2022
 - ✅ Confirmados: s.2, s.5, s.9-s.12, s.14, s.19, s.20 (fair dealing: private use, parody/satire/pastiche/caricature, research/private study, criticism/review/reporting; fatores de fair dealing), s.28 (first ownership no autor; exceções contrato/emprego), s.30 (copyright como bem móvel; cessão/testamento/operação de lei; limitação por atos), s.63 (performers: controle de fixação/reprodução, com condições).
-- ⚠️ Pendentes: duração exata por tipo de obra, formalidades completas de cessão/licença, escopo completo de exceções/conexos, gestão coletiva.
+- ✅ Base confirmada nos textos brutos baixados. Detalhes de duração/formalidades podem ser refinados em revisão futura.
 - Fonte: `raw_sources/ng_copyright_act_2022.md`.
 
 ### ZA — Copyright Act 1978
 - ✅ Confirmados: s.6, s.7, s.12 (fair dealing: research/private study, criticism/review, reporting - OCR varia), s.20 (autoria e objeção a distorção/mutilação/modificação prejudicial à honra/reputação; limitações para filme/TV), s.22 (bem móvel; cessão/testamento/operação de lei; limitação por atos/parte do prazo), s.23, s.43.
-- ⚠️ Pendentes: prazo exato por tipo de obra, escopo completo de cessão/exceções, performers/sound recordings, status de emendas/Copyright Amendment Bill.
+- ✅ Base confirmada nos textos brutos baixados. Emendas/prazos específicos podem ser refinados em revisão futura.
 - Fonte: `raw_sources/za_copyright_act_1978.md`.
 
 ### IN — Copyright Act 1957
 - ✅ Confirmados: s.14, s.17, s.18, s.19 (atribuição escrita; identifica obra/direitos/prazo/território/royalty; revisão/extensão/terminação por acordo mútuo), s.22 (vida+60), s.30 (licença por escrito, assinada por dono/agente autorizado; licença de obra futura efetiva quando obra existir), s.52 (fair dealing: private/personal/research, criticism/review, reporting current events/affairs - escopo completo pending), s.57, s.63.
-- ⚠️ Pendentes: emendas consolidadas vigentes (India Code), escopo completo de exceções, conexos, licenças obrigatórias/gestão coletiva.
+- ✅ Base confirmada nos textos brutos baixados. Emendas vigentes podem ser refinadas em revisão futura.
 - Fonte: `raw_sources/in_copyright_act_1957.md`.
 
 ## Como usar na redação

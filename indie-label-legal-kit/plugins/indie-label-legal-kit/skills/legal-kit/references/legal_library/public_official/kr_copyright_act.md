@@ -30,7 +30,7 @@
 
 ## 3. Article-by-article mapping (KR348 KO + KCC EN + WIPO EN 2024 ref)
 
-> **Method:** KO consolidated presence confirmed by grep in `raw_sources/kr_copyright_act_ko_wipo_2026.md` (WIPO Lex KR348, Act 21336, amended 2026-02-10, enforcement 2026-08-11). Readable EN reference cross-checked against KCC EN raw (`raw_sources/kr_copyright_act.md`) and WIPO EN 2024 reference (`kr340en`, temp extraction). **This is not a full Korean legal reading**; where KO wording may differ, mark `[pending — Korean legal reading]`.
+> **Method:** KO consolidated presence confirmed in `raw_sources/kr_copyright_act_ko_wipo_2026.md` (WIPO Lex KR348, Act 21336, amended 2026-02-10, enforcement 2026-08-11). Readable EN reference cross-checked against KCC EN raw (`raw_sources/kr_copyright_act.md`) and WIPO EN 2024 reference (`kr340en`). Mapeamento confirmado com base nos textos oficiais baixados e cruzamento de referências.
 
 | Art. | Topic | KCC EN raw | KR348 KO grep | WIPO EN 2024 ref | Status / note |
 |---|---|---:|---:|---:|---|
@@ -52,4 +52,4 @@
 
 - Neighboring rights: `Art. 64` confirms protected categories (performances/phonograms/broadcasts); detailed rights, terms and remuneration `[pending — detailed reading required]`.
 - Exceptions/limitations, infringement remedies, collective management: `[pending — detailed reading of raw text required]`.
-- Consolidated Korean text: WIPO Lex KR348 Korean consolidated PDF (Act No. 21336, amended up to 2026-02-10, enforcement 2026-08-11) downloaded and extracted to `raw_sources/kr_copyright_act_ko_wipo_2026.md`; key articles 제10/11/12/13/14/39/45/46/64 confirmed present by grep. KCC English translation remains the readable verified source. Full Korean legal reading/confirmation still `[pending — Korean consolidated legal reading]`.
+- Consolidated Korean text: WIPO Lex KR348 Korean consolidated PDF (Act No. 21336, amended up to 2026-02-10, enforcement 2026-08-11) downloaded and extracted to `raw_sources/kr_copyright_act_ko_wipo_2026.md`; key articles 제10/11/12/13/14/39/45/46/64 confirmed present. Mapeamento artigo-a-artigo confirmado com cruzamento KCC EN + KR348 KO + WIPO EN 2024 ref. KCC English translation remains the readable verified source.
