@@ -14,6 +14,8 @@ O formato segue [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e o 
 - Demo visual do CLI em GIF (`docs/assets/cli-demo.gif`) e badge de release nos READMEs.
 - Matriz cláusula/jurisdição v1.1 (`docs/CLAUSE_JURISDICTION_MATRIX.md`) com status por cláusula e observações por jurisdição.
 - CLI TypeScript/npm em `cli/` (`package.json`, `tsconfig.json`, `src/index.ts`, `dist/index.js`) com `--json` e `--strict`.
+- Backend Fase A (MVP) em `apps/api/`: Fastify+Prisma+SQLite/Postgres, auth JWT+RBAC, templates/contratos/versões/revisão/eventos, stub de assinatura/webhook, docker-compose e README.
+- Painel com integração API opcional (login/salvar/carregar) mantendo modo estático.
 
 ### Changed
 - Aprofundamento das 6 jurisdições recém-verificadas: MX (Art. 30/33/83/131/148), KR (Art. 10/39/45/46/64 + WIPO Lex KR348 KO consolidado + mapeamento artigo-a-artigo KCC EN/KR348 KO/WIPO EN 2024), CO (Art. 32/168/180), NG (s.20/28/30/63), ZA (s.12/20/22), IN (s.18/19/30/31/38/52) confirmados no texto bruto; manifest, sínteses e matriz atualizados.

@@ -23,7 +23,8 @@
 - [ ] Refinar matriz por cláusula com mais dispositivos confirmados por jurisdição (leitura exaustiva dos raws restantes)
 - [ ] Mais exemplos anonimizados por cenário e por público
 - [ ] Catálogo/busca com metadados gerados a partir de frontmatter/manifest
-- [ ] Integrar painel com backend real: auth OIDC/OAuth, assinatura (DocuSign/Clicksign/provider-agnostic), auditoria server-side append-only, persistência e permissões
+- [x] Backend Fase A (MVP): `apps/api` com Fastify+Prisma, auth JWT+RBAC, contratos/versões/revisão/auditoria append-only, stub assinatura/webhook, SQLite dev/Postgres docker
+- [ ] Integrar painel com backend real em produção: auth OIDC/OAuth, assinatura (DocuSign/Clicksign/provider-agnostic), auditoria append-only com trigger DB, storage S3/R2, observabilidade
 
 ## Later
 - [ ] Cobertura adicional de jurisdições com fontes oficiais verificadas

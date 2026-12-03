@@ -48,6 +48,18 @@
     <div class="warn">⚠️ Não insira dados pessoais reais. Cite apenas fonte verificada; caso contrário use <code>[pending]</code>. Revisão por advogado licenciado é obrigatória antes de assinatura.</div>
     <div class="grid">
       <section class="card">
+        <h2>0. API (opcional)</h2>
+        <div class="split">
+          <div><label for="apiBase">API Base URL</label><input id="apiBase" placeholder="http://localhost:3001" /></div>
+          <div><label for="apiToken">Bearer Token</label><input id="apiToken" placeholder="cole o token JWT" /></div>
+        </div>
+        <div class="row">
+          <button class="btn secondary" id="apiLogin" type="button">Login</button>
+          <button class="btn secondary" id="apiSave" type="button">Salvar no backend</button>
+          <button class="btn ghost" id="apiLoad" type="button">Carregar contratos</button>
+        </div>
+        <div id="apiStatus" class="muted" style="margin:8px 0 12px">Modo estático. Configure a API para persistência/auditoria server-side.</div>
+        <hr style="border:0;border-top:1px solid var(--line);margin:14px 0">
         <h2>1. Template e campos (schema)</h2>
         <label for="tpl">Template</label>
         <select id="tpl"></select>
@@ -251,6 +263,52 @@
     $('json').addEventListener('click', async ()=>{ const {d,v,text,hash}=await generate(); download(`${d.templateId}-draft.json`, JSON.stringify({meta:{...d,hash,validation:v,adapters:{auth:'stub',signature:'stub',audit:'localStorage->server-adapter'}}, draft:text}, null, 2), 'application/json;charset=utf-8'); });
     $('auditExport').addEventListener('click', ()=>{ download('audit-log.json', JSON.stringify(loadAudit(), null, 2), 'application/json;charset=utf-8'); });
     $('clearAudit').addEventListener('click', ()=>{ localStorage.removeItem('illk_audit_v2'); renderAudit(); });
+
+    // API integration (Fase A)
+    const api = {
+      base: ()=> (document.getElementById('apiBase').value||'').trim().replace(/\/$/,''),
+      token: ()=> (document.getElementById('apiToken').value||'').trim(),
+      headers(){ const h={'Content-Type':'application/json'}; const t=this.token(); if(t) h['Authorization']='Bearer '+t; return h; },
+      enabled(){ return !!this.base(); }
+    };
+    // persist config
+    document.getElementById('apiBase').value = localStorage.getItem('illk_api_base')||'';
+    document.getElementById('apiToken').value = localStorage.getItem('illk_api_token')||'';
+    ['apiBase','apiToken'].forEach(id=>document.getElementById(id).addEventListener('change',e=>{ localStorage.setItem(id==='apiBase'?'illk_api_base':'illk_api_token', e.target.value.trim()); }));
+    const apiStatus = msg => document.getElementById('apiStatus').textContent = msg;
+    document.getElementById('apiLogin').addEventListener('click', async ()=>{
+      try{
+        const base=api.base(); if(!base) return apiStatus('Informe a API Base URL.');
+        const email=prompt('Email:'); const password=prompt('Senha:');
+        if(!email||!password) return;
+        const r=await fetch(base+'/auth/login',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email,password})});
+        const j=await r.json(); if(!r.ok) throw new Error(j.error||'login_failed');
+        document.getElementById('apiToken').value=j.token; localStorage.setItem('illk_api_token', j.token);
+        apiStatus('Logado como '+j.user.email+' ('+j.user.role+')');
+      }catch(e){ apiStatus('Erro login: '+e.message); }
+    });
+    document.getElementById('apiSave').addEventListener('click', async ()=>{
+      try{
+        if(!api.enabled()||!api.token()) return apiStatus('Configure API Base URL e Token.');
+        const {d,text}=await generate();
+        // find or create template by key on backend
+        const tr=await fetch(api.base()+'/templates',{headers:api.headers()}); const tj=await tr.json();
+        const tpl=(tj.templates||[]).find(t=>t.key===d.templateId) || (tj.templates||[])[0];
+        if(!tpl) return apiStatus('Nenhum template no backend. Rode seed/migrations.');
+        const r=await fetch(api.base()+'/contracts',{method:'POST',headers:api.headers(),body:JSON.stringify({templateId:tpl.id,title:d.subject||d.templateName,jurisdiction:d.jurisdiction,input:d,renderedMd:text})});
+        const j=await r.json(); if(!r.ok) throw new Error(j.error||'save_failed');
+        apiStatus('Contrato salvo no backend: '+j.contract.id);
+      }catch(e){ apiStatus('Erro salvar: '+e.message); }
+    });
+    document.getElementById('apiLoad').addEventListener('click', async ()=>{
+      try{
+        if(!api.enabled()||!api.token()) return apiStatus('Configure API Base URL e Token.');
+        const r=await fetch(api.base()+'/contracts',{headers:api.headers()}); const j=await r.json();
+        if(!r.ok) throw new Error(j.error||'load_failed');
+        apiStatus('Contratos no backend: '+(j.contracts||[]).length);
+        console.log('contracts', j.contracts);
+      }catch(e){ apiStatus('Erro carregar: '+e.message); }
+    });
 
     renderFields(); renderWorkflow(); renderAudit(); generate();
   </script>

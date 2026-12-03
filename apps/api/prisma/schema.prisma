@@ -1,0 +1,125 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+enum Role {
+  ADMIN
+  LEGAL
+  ARTIST
+  VIEWER
+}
+
+enum ContractStatus {
+  DRAFT
+  REVIEW
+  APPROVED
+  SENT_FOR_SIGNATURE
+  SIGNED
+  CANCELLED
+}
+
+model Organization {
+  id        String     @id @default(cuid())
+  name      String
+  createdAt DateTime   @default(now())
+  users     User[]
+  contracts Contract[]
+}
+
+model User {
+  id           String       @id @default(cuid())
+  orgId        String
+  email        String       @unique
+  name         String
+  passwordHash String
+  role         Role         @default(VIEWER)
+  createdAt    DateTime     @default(now())
+  org          Organization @relation(fields: [orgId], references: [id])
+  contracts    Contract[]   @relation("CreatedContracts")
+  events       ContractEvent[] @relation("ActorEvents")
+  approvals    Approval[]
+}
+
+model Template {
+  id        String     @id @default(cuid())
+  key       String     @unique
+  name      String
+  version   Int        @default(1)
+  schemaJson String
+  active    Boolean    @default(true)
+  createdAt DateTime   @default(now())
+  contracts Contract[]
+}
+
+model Contract {
+  id           String            @id @default(cuid())
+  orgId        String
+  templateId   String
+  title        String
+  jurisdiction String
+  status       ContractStatus    @default(DRAFT)
+  createdById  String
+  createdAt    DateTime          @default(now())
+  updatedAt    DateTime          @updatedAt
+  org          Organization      @relation(fields: [orgId], references: [id])
+  template     Template          @relation(fields: [templateId], references: [id])
+  createdBy    User              @relation("CreatedContracts", fields: [createdById], references: [id])
+  versions     ContractVersion[]
+  events       ContractEvent[]
+  approvals    Approval[]
+  envelopes    SignatureEnvelope[]
+}
+
+model ContractVersion {
+  id              String   @id @default(cuid())
+  contractId      String
+  version         Int
+  inputJson       String
+  renderedMd      String
+  createdById     String
+  createdAt       DateTime @default(now())
+  contract        Contract @relation(fields: [contractId], references: [id])
+}
+
+model ContractEvent {
+  id          String   @id @default(cuid())
+  contractId  String
+  actorId     String?
+  type        String
+  payloadJson String
+  ip          String?
+  userAgent   String?
+  createdAt   DateTime @default(now())
+  contract    Contract @relation(fields: [contractId], references: [id])
+  actor       User?    @relation("ActorEvents", fields: [actorId], references: [id])
+
+  @@index([contractId, createdAt])
+}
+
+model Approval {
+  id         String   @id @default(cuid())
+  contractId String
+  reviewerId String
+  status     String
+  comment    String?
+  createdAt  DateTime @default(now())
+  contract   Contract @relation(fields: [contractId], references: [id])
+  reviewer   User     @relation(fields: [reviewerId], references: [id])
+}
+
+model SignatureEnvelope {
+  id                 String   @id @default(cuid())
+  contractId         String
+  provider           String
+  providerEnvelopeId String?
+  status             String
+  sentAt             DateTime?
+  signedAt           DateTime?
+  createdAt          DateTime @default(now())
+  contract           Contract @relation(fields: [contractId], references: [id])
+}
