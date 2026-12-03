@@ -1,30 +1,30 @@
-PLAYBOOK DE NEGOCIAÇÃO — [NOME DA SUA EMPRESA]
+# Playbook de Negociação / Negotiation Playbook
 
-OBJETIVO:
+> Personalize este arquivo com a estratégia da sua operação. Não inclua dados pessoais reais.  
+> Customize this file with your operation's strategy. Do not include real personal data.
 
-Padronizar decisões jurídicas e negociações conforme o contexto de cada deal.
+## Objetivo / Objective
 
----
+Padronizar decisões contratuais por contexto do deal, não por suposição automática sobre a outra parte.
 
-QUANDO USAR CADA POSTURA:
+## Posturas / Postures
 
-As posturas (aggressive / balanced / friendly) devem ser escolhidas conforme as características do próprio acordo — não conforme o quanto a outra parte precisa fechar negócio. Critérios sugeridos:
+| Postura | Quando faz sentido | Cuidado |
+|---|---|---|
+| Aggressive | Alto investimento, alto risco, pouca confiança prévia | Sinalizar pontos unilaterais e risco de litígio/desgaste |
+| Balanced | Relação contínua, deal médio, confiança parcial | Manter deduções taxativas e auditoria |
+| Friendly | Parceria consolidada, baixa fricção | Não abrir mão de crédito, moral rights, auditoria mínima e limites de IA/imagem |
 
-- **Aggressive** → alto investimento envolvido por quem contrata, risco elevado, poucos precedentes de confiança entre as partes
-- **Balanced** → relação contínua, deal de porte médio, histórico de confiança parcial
-- **Friendly** → parceria já consolidada, prioridade em flexibilidade e baixa fricção
+## Regras gerais / General rules
 
----
+- Definir claramente o que é cedido/licenciado e o que fica reservado. `[Lei 9.610/98, Art. 4º]`
+- Receita Líquida com deduções taxativas; evitar “todos os custos”.
+- Preferir licença delimitada quando resolve o objetivo, em vez de cessão ampla.
+- Exigir autorização específica para IA, clonagem vocal, deepfake e uso de imagem em publicidade de terceiros.
+- Toda afirmação legal relevante deve ter base verificada ou `[pending]`.
 
-REGRAS GERAIS (edite conforme sua estratégia):
+## Limites / Red lines
 
-- Deixar claro, desde o início, quais direitos são cedidos e quais são retidos
-- Priorizar clareza na definição de Receita Líquida
-- Evitar cessão definitiva quando uma licença resolve o mesmo objetivo
-
----
-
-LIMITES (edite conforme sua estratégia):
-
-- Definir com antecedência o que não é negociável neste deal específico
-- Definir com antecedência o piso de remuneração aceitável para a contraparte
+- Não aceitar renúncia de direitos morais onde inalienáveis. `[Lei 9.610/98, Art. 27]`
+- Não aceitar dados pessoais reais em rascunhos circulados.
+- Definir piso aceitável de remuneração, teto de recoup e regra de auditoria antes de negociar.

@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/uaigoiano-max/indie-label-legal-kit/schema/contract_schema.json",
+  "title": "Indie Label Legal Kit Document Frontmatter",
+  "type": "object",
+  "additionalProperties": true,
+  "required": ["title", "version", "date", "type", "language", "jurisdiction_base", "status"],
+  "properties": {
+    "title": { "type": "string", "minLength": 3 },
+    "version": { "type": "string", "pattern": "^[0-9]+\\.[0-9]+(\\.[0-9]+)?$" },
+    "date": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+    "type": {
+      "type": "string",
+      "enum": [
+        "template",
+        "clause",
+        "reference",
+        "agent",
+        "script",
+        "index",
+        "policy",
+        "schema"
+      ]
+    },
+    "language": {
+      "type": "string",
+      "enum": ["pt-BR", "en", "bilingual", "pt-BR+en"]
+    },
+    "jurisdiction_base": { "type": "string", "minLength": 2 },
+    "status": {
+      "type": "string",
+      "enum": ["draft", "review", "canonical", "deprecated"]
+    },
+    "bilingual_pair": { "type": "string" },
+    "legal_basis": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 3 }
+    },
+    "source_policy": { "type": "string" },
+    "placeholders_only": { "type": "boolean" },
+    "requires_professional_review": { "type": "boolean" }
+  }
+}

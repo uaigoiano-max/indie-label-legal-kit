@@ -1,0 +1,140 @@
+#!/usr/bin/env python3
+"""Validate Indie Label Legal Kit structure and frontmatter."""
+from __future__ import annotations
+
+import json
+import re
+import sys
+from pathlib import Path
+
+try:
+    import yaml  # type: ignore
+except Exception:  # pragma: no cover
+    yaml = None
+
+ROOT = Path(__file__).resolve().parents[1]
+SCHEMA = ROOT / "schema" / "contract_schema.json"
+SKILL = ROOT / "indie-label-legal-kit/plugins/indie-label-legal-kit/skills/legal-kit"
+REQUIRED = [
+    ROOT / "README.md",
+    ROOT / "indie-label-legal-kit/.claude-plugin/marketplace.json",
+    ROOT / "indie-label-legal-kit/plugins/indie-label-legal-kit/.claude-plugin/plugin.json",
+    SKILL / "SKILL.md",
+    SKILL / "references/legal_library/sources_manifest.json",
+    SCHEMA,
+]
+FRONTMATTER_DIRS = [SKILL / "templates", SKILL / "templates/en", SKILL / "clauses"]
+FORBIDDEN = ["Goiânia/GO", "CPF 000", "CNPJ 00.000.000/0001-00"]
+FRONTMATTER_RE = re.compile(r"^---\n(.*?)\n---\n", re.DOTALL)
+
+
+def load_schema() -> dict:
+    return json.loads(SCHEMA.read_text(encoding="utf-8"))
+
+
+def parse_frontmatter(text: str) -> dict | None:
+    m = FRONTMATTER_RE.match(text)
+    if not m:
+        return None
+    raw = m.group(1)
+    if yaml:
+        data = yaml.safe_load(raw)
+        return data if isinstance(data, dict) else None
+    # minimal fallback parser for simple key: value / key: [..]
+    data: dict = {}
+    current_list = None
+    for line in raw.splitlines():
+        if not line.strip():
+            continue
+        if line.lstrip().startswith("- ") and current_list:
+            data[current_list].append(line.split("- ", 1)[1].strip().strip('"\''))
+            continue
+        if ":" in line:
+            k, v = line.split(":", 1)
+            k = k.strip()
+            v = v.strip()
+            if v == "":
+                data[k] = []
+                current_list = k
+            elif v.startswith("[") and v.endswith("]"):
+                items = [i.strip().strip('"\'') for i in v[1:-1].split(",") if i.strip()]
+                data[k] = items
+                current_list = k
+            else:
+                if v.lower() in {"true", "false"}:
+                    data[k] = v.lower() == "true"
+                else:
+                    data[k] = v.strip('"\'')
+                current_list = None
+    return data
+
+
+def validate_frontmatter(data: dict, schema: dict, path: Path, errors: list[str]) -> None:
+    for key in schema.get("required", []):
+        if key not in data:
+            errors.append(f"{path}: missing required frontmatter '{key}'")
+    props = schema.get("properties", {})
+    for key, rule in props.items():
+        if key not in data:
+            continue
+        val = data[key]
+        if "enum" in rule and val not in rule["enum"]:
+            errors.append(f"{path}: '{key}' must be one of {rule['enum']}")
+        if rule.get("type") == "array":
+            if not isinstance(val, list):
+                errors.append(f"{path}: '{key}' must be array")
+            elif "minItems" in rule and len(val) < rule["minItems"]:
+                errors.append(f"{path}: '{key}' must have >= {rule['minItems']} items")
+        if rule.get("type") == "boolean" and not isinstance(val, bool):
+            errors.append(f"{path}: '{key}' must be boolean")
+        if rule.get("type") == "string" and not isinstance(val, str):
+            errors.append(f"{path}: '{key}' must be string")
+        if "pattern" in rule and isinstance(val, str):
+            if not re.match(rule["pattern"], val):
+                errors.append(f"{path}: '{key}' does not match pattern {rule['pattern']}")
+    if data.get("placeholders_only") is False:
+        errors.append(f"{path}: placeholders_only must be true")
+    if data.get("requires_professional_review") is False:
+        errors.append(f"{path}: requires_professional_review must be true")
+
+
+def main() -> int:
+    errors: list[str] = []
+    for p in REQUIRED:
+        if not p.exists():
+            errors.append(f"missing required file: {p}")
+    if errors:
+        print("\n".join(errors))
+        return 1
+
+    schema = load_schema()
+    for d in FRONTMATTER_DIRS:
+        for md in sorted(d.rglob("*.md")):
+            text = md.read_text(encoding="utf-8")
+            for bad in FORBIDDEN:
+                if bad in text:
+                    errors.append(f"{md}: forbidden literal '{bad}'")
+            fm = parse_frontmatter(text)
+            if fm is None:
+                errors.append(f"{md}: missing YAML frontmatter")
+                continue
+            validate_frontmatter(fm, schema, md, errors)
+
+    # basic JSON checks
+    for jf in [ROOT / "indie-label-legal-kit/.claude-plugin/marketplace.json", ROOT / "indie-label-legal-kit/plugins/indie-label-legal-kit/.claude-plugin/plugin.json", SKILL / "references/legal_library/sources_manifest.json"]:
+        try:
+            json.loads(jf.read_text(encoding="utf-8"))
+        except Exception as e:
+            errors.append(f"{jf}: invalid JSON ({e})")
+
+    if errors:
+        print(f"VALIDATION FAILED ({len(errors)} issues)")
+        for e in errors:
+            print(f"- {e}")
+        return 1
+    print("VALIDATION OK")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

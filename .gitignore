@@ -10,6 +10,7 @@ Thumbs.db
 
 .vscode/
 .idea/
+.playwright-mcp/
 
 .env
 .env.*
@@ -20,5 +21,9 @@ dist/
 build/
 
 # Contratos privados de quem estiver usando o kit (nunca devem ir para o repositório público)
-plugins/indie-label-legal-kit/skills/legal-kit/references/legal_library/own_contracts/*
-!plugins/indie-label-legal-kit/skills/legal-kit/references/legal_library/own_contracts/README.md
+indie-label-legal-kit/plugins/indie-label-legal-kit/skills/legal-kit/references/legal_library/own_contracts/*
+!indie-label-legal-kit/plugins/indie-label-legal-kit/skills/legal-kit/references/legal_library/own_contracts/README.md
+
+# Fontes brutas de legislacao (arquivos grandes, nao versionados)
+indie-label-legal-kit/plugins/indie-label-legal-kit/skills/legal-kit/references/legal_library/raw_sources/*
+!indie-label-legal-kit/plugins/indie-label-legal-kit/skills/legal-kit/references/legal_library/raw_sources/.gitkeep

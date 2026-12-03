@@ -1,65 +1,13 @@
-SYNC LICENSE AGREEMENT / CONTRATO DE SINCRONIZAÇÃO
+# Sync License / Licença de Sincronização (Bilingual index)
 
----
+> **Este arquivo foi substituído por um índice canônico na Etapa 2.**  
+> **This file was replaced by a canonical index in Stage 2.**
 
-## 1. OBJECT / OBJETO
+Use os pares canônicos / Use the canonical pair:
 
-EN:
-License for audiovisual synchronization of phonograms and/or compositions.
+- PT-BR: [`../templates/sync_license.md`](../templates/sync_license.md)
+- EN: [`../templates/en/sync_license.md`](../templates/en/sync_license.md)
 
-PT:
-Licenciamento para sincronização audiovisual de fonogramas e/ou obras.
+Módulo avançado / Advanced module: `../templates/sync_license_advanced.md` e `../templates/en/sync_license_advanced.md`.
 
----
-
-## 2. MEDIA / MÍDIA
-
-EN:
-Film, television, advertising, digital platforms, games and other audiovisual formats.
-
-PT:
-Cinema, televisão, publicidade, plataformas digitais, jogos e outros formatos audiovisuais.
-
----
-
-## 3. TERM / PRAZO
-
-[Define] / [Definir]
-
----
-
-## 4. TERRITORY / TERRITÓRIO
-
-[Define] / [Definir]
-
----
-
-## 5. FEES / REMUNERAÇÃO
-
-EN:
-Flat fee (buyout) or licensing fee.
-
-PT:
-Valor fixo (buyout) ou licença.
-
----
-
-## 6. EXCLUSIVITY / EXCLUSIVIDADE
-
-[Define] / [Definir]
-
----
-
-## 7. RIGHTS / DIREITOS
-
-EN:
-Non-transferable unless expressly authorized.
-
-PT:
-Intransferível salvo autorização expressa.
-
----
-
-## 8. GOVERNING LANGUAGE
-
-English version prevails.
+Veja o glossário e a regra de prevalência em [`README.md`](README.md).

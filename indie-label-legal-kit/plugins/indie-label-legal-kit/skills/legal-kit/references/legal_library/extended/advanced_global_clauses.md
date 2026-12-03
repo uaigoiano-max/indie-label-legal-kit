@@ -1,55 +1,42 @@
-# ADVANCED GLOBAL CLAUSES
+# Advanced Global Clauses (Reference)
 
----
+> **Status:** reference only. Not a ready-to-use clause bank. Adapt to the deal, confirm the applicable law, and mark any unverified rule as `[pending]`.  
+> **PT-BR:** referência apenas. Não é banco de cláusulas pronto para uso. Adapte ao caso, confirme a lei aplicável e marque como `[pending]` o que não estiver verificado.
 
-## GOVERNING LAW
+## Governing law / Lei aplicável
 
-Este contrato será regido pelas leis brasileiras.
+- Definir lei aplicável de forma expressa. Em contratos internacionais, avaliar impacto sobre direitos morais, forma de cessão e execução. `[pending — confirmar regra específica por jurisdição]`
 
----
+## Dispute resolution / Resolução de disputas
 
-## ARBITRAGEM
+- Escolher foro, arbitragem ou mediação com base em custo, execução e localização das partes.
+- Se usar arbitragem, especificar instituição, sede, idioma, número de árbitros e lei aplicável. `[pending — confirmar arbitrabilidade no país]`
 
-Quaisquer disputas serão resolvidas por arbitragem sob as regras da ICC, conduzida em inglês.
+## Language / Idioma
 
----
+- Em contrato bilíngue, **declarar qual versão prevalece** em caso de divergência. Não assumir prevalência automática do inglês ou do português.
 
-## IDIOMA
+## Assignment / Cessão do contrato
 
-Em caso de divergência, prevalecerá a versão em inglês.
+- Cessão a terceiros deve depender de anuência prévia e escrita, salvo sucessão empresarial integral expressamente prevista.
+- Em cessões de direitos autorais, observar interpretação restritiva e forma exigida pela lei aplicável. `[Lei 9.610/98, Arts. 4º, 49]`
 
----
+## Force majeure / Força maior
 
-## ASSIGNMENT
+- Definir evento, dever de notificação, prazo de suspensão e direito de rescisão após período prolongado. `[pending — confirmar regime civil aplicável]`
 
-A GRAVADORA poderá ceder este contrato a empresas do mesmo grupo ou sucessoras.
+## Entire agreement / Integralidade
 
----
+- O contrato, com anexos, substitui entendimentos anteriores. Alterações somente por aditivo escrito assinado.
 
-## FORCE MAJEURE
+## Waiver / Tolerância
 
-Nenhuma das partes será responsável por eventos fora de seu controle.
+- Tolerância ou atraso no exercício de direito não constitui renúncia.
 
----
+## Data protection / Proteção de dados
 
-## ENTIRE AGREEMENT
+- Definir papéis (controlador/operador), finalidade, base legal, segurança, incidente e retenção. `[Lei 13.709/2018, Arts. 6º, 7º, 46]`
 
-Este contrato representa o acordo integral entre as partes.
+## Taxes / Tributos
 
----
-
-## WAIVER
-
-A tolerância de descumprimento não constitui renúncia de direitos.
-
----
-
-## DATA PROTECTION
-
-As partes comprometem-se a cumprir as leis de proteção de dados aplicáveis.
-
----
-
-## TAXES
-
-Pagamentos estarão sujeitos a tributos e retenções legais.
+- Alocar responsabilidade tributária por parte; não afirmar retenção/tributo sem confirmar regime aplicável. `[pending]`

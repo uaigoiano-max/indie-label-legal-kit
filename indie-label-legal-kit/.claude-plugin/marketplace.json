@@ -1,15 +1,16 @@
 {
   "name": "indie-label-legal-kit",
-  "description": "Marketplace do Indie Label Legal Kit — automação jurídica para selos independentes, editoras e artistas.",
+  "description": "Marketplace for Indie Label Legal Kit — bilingual PT/EN legal automation for music contracts.",
   "owner": {
     "name": "Monkey In Space Music Group"
   },
   "plugins": [
     {
       "name": "indie-label-legal-kit",
-      "description": "Contratos, cláusulas modulares e apoio à negociação para a indústria musical.",
+      "description": "Bilingual PT/EN music contract templates, modular clauses, verified-source legal library, and agent workflows.",
       "source": "./plugins/indie-label-legal-kit",
-      "category": "legal"
+      "category": "legal",
+      "version": "2.0.0"
     }
   ]
 }

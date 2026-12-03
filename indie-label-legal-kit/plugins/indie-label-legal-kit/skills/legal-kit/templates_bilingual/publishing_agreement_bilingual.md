@@ -1,69 +1,11 @@
-PUBLISHING AGREEMENT / CONTRATO DE EDIÇÃO MUSICAL
+# Publishing Agreement / Contrato de Edição Musical (Bilingual index)
 
----
+> **Este arquivo foi substituído por um índice canônico na Etapa 2.**  
+> **This file was replaced by a canonical index in Stage 2.**
 
-## 1. OBJECT / OBJETO
+Use os pares canônicos / Use the canonical pair:
 
-EN:
-Administration and exploitation of musical works.
+- PT-BR: [`../templates/publishing_agreement.md`](../templates/publishing_agreement.md)
+- EN: [`../templates/en/publishing_agreement.md`](../templates/en/publishing_agreement.md)
 
-PT:
-Administração e exploração de obras musicais.
-
----
-
-## 2. RIGHTS / DIREITOS
-
-EN:
-Includes public performance, synchronization, licensing and collection.
-
-PT:
-Inclui execução pública, sincronização, licenciamento e arrecadação.
-
----
-
-## 3. ADMINISTRATION / ADMINISTRAÇÃO
-
-EN:
-The administration may be carried out through international partners.
-
-PT:
-A administração poderá ser realizada por parceiros internacionais.
-
----
-
-## 4. REVENUE / RECEITAS
-
-EN:
-The AUTHOR shall receive [X%] of net income.
-
-PT:
-O AUTOR receberá [X%] da receita líquida.
-
----
-
-## 5. TERM / PRAZO
-
-5 years / 5 anos
-
----
-
-## 6. TERRITORY / TERRITÓRIO
-
-Worldwide / Mundial
-
----
-
-## 7. LIABILITY / RESPONSABILIDADE
-
-EN:
-The AUTHOR guarantees ownership and indemnifies the PUBLISHER.
-
-PT:
-O AUTOR garante titularidade e indeniza a EDITORA.
-
----
-
-## 8. GOVERNING LANGUAGE
-
-English version prevails.
+Veja o glossário e a regra de prevalência em [`README.md`](README.md).
