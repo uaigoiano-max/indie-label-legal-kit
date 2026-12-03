@@ -27,7 +27,34 @@ Contratos • Cláusulas • Agentes de IA • Base legal verificada • Valida�
 
 O **Indie Label Legal Kit** é um kit open-source para criar, revisar e negociar contratos da indústria musical com mais clareza, segurança e consistência. Ele funciona como **skill/agente de IA** e como base estruturada de templates, cláusulas e referências verificadas.
 
-A v2 foi construída com uma regra central: **não inventar regra jurídica**. Toda afirmação legal relevante deve apontar para fonte verificada ou ser marcada como `[pending]`.
+A regra central da v2 é simples: **não inventar regra jurídica**. Toda afirmação legal relevante deve apontar para fonte verificada ou ser marcada como `[pending]`.
+
+## Quick start
+
+### Instalar no Claude Code
+```text
+/plugin marketplace add uaigoiano-max/indie-label-legal-kit
+/plugin install indie-label-legal-kit@indie-label-legal-kit
+```
+
+### Prompts prontos
+
+```text
+Redija um contrato de licença artística/fonográfica para um artista independente no Brasil, postura equilibrada, prazo de 24 meses, território mundial, streaming e download. Use placeholders e cite a base legal verificada.
+```
+
+```text
+Revise este NDA bilateral para uma negociação entre selo e distribuidora. Identifique riscos, severidade, cláusulas problemáticas e sugira redação alternativa.
+```
+
+```text
+Compare 3 modelos de deal para publishing: cessão parcial, administração e coedição. Mostre trade-offs para quem representa o artista.
+```
+
+### Validar localmente
+```bash
+python scripts/validate_plugin.py
+```
 
 ## Para quem é
 
@@ -40,85 +67,40 @@ A v2 foi construída com uma regra central: **não inventar regra jurídica**. T
 | **Distribuidoras** | Define escopo de distribuição, takedown, relatórios e deduções. |
 | **Desenvolvedores e times de IA** | Permite integrar agentes, validar frontmatter/schema e automatizar fluxos. |
 
-## O que você encontra aqui
+## Matriz de cobertura
 
-<table>
-<tr>
-<td width="50%" valign="top">
+| Tipo | PT-BR | EN | Cláusulas-chave | Status |
+|---|---:|---:|---|---|
+| Artista / fonograma | ✅ | ✅ | royalties, recoup, moral rights, IA, LGPD | Canônico |
+| Fonograma | ✅ | ✅ | escopo, recoup, auditoria, rescisão | Canônico |
+| Edição musical | ✅ | ✅ | cessão/admin, split, sync, repasse | Canônico |
+| Distribuição digital | ✅ | ✅ | prazo, takedown, deduções, relatórios | Canônico |
+| Sincronização | ✅ | ✅ | escopo de mídia, prazo, território, aprovação | Canônico |
+| NDA | ✅ | ✅ | confidencialidade, exceções, prazo, LGPD | Canônico |
+| Split sheet | ✅ | ✅ | percentuais, créditos, assinaturas | Canônico |
+| Administração de direitos | ✅ | ✅ | mandato, prestação de contas, auditoria | Canônico |
 
-### Base legal verificada
-- `raw_sources/` para textos oficiais (ignorado no Git)
-- `sources_manifest.json` com status `verified / pending / blocked`
-- Sínteses PT/EN em `public_official/`
-- Regra anti-alucinação em toda a camada jurídica
+## Status das jurisdições (resumo do manifest)
 
-</td>
-<td width="50%" valign="top">
+| Status | Quantidade | Jurisdições/fontes |
+|---|---:|---|
+| **Verified** | 19 | Brasil (Lei 9.610, 9.609, LGPD), EUA, Reino Unido, UE (2001/29, 2019/790), Berna, Roma, WCT, WPPT, TRIPS, Canadá, Alemanha, França, Espanha, Suécia, Japão, Austrália |
+| **Pending** | 2 | Colômbia, Coreia do Sul |
+| **Blocked** | 4 | México, Nigéria, África do Sul, Índia |
 
-### Contratos e cláusulas
-- Templates canônicos PT-BR em `templates/`
-- Espelhos EN em `templates/en/` com mesma numeração
-- 8 cláusulas modulares reutilizáveis
-- Variantes de postura para negociação de artista
+> Fonte completa: [`sources_manifest.json`](indie-label-legal-kit/plugins/indie-label-legal-kit/skills/legal-kit/references/legal_library/sources_manifest.json). Não cite regra de jurisdição `pending/blocked` sem marcar `[pending]`.
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+## O que o kit não faz
 
-### Agentes e automação
-- Skill principal: `SKILL.md`
-- Agentes nativos: `.claude/agents` e `.opencode/agents`
-- Fluxos para redação, revisão, estratégia e negociação
-- Suporte bilíngue PT/EN
+- Não substitui advogado, contador ou parecer jurídico.
+- Não garante conformidade automática em todas as jurisdições.
+- Não inventa jurisprudência, prazo, percentual, tributo ou regra local sem fonte verificada.
+- Não deve ser usado com dados pessoais reais em rascunhos públicos ou exemplos.
 
-</td>
-<td width="50%" valign="top">
+## Exemplos
 
-### Qualidade e governança
-- Frontmatter YAML nos documentos do kit
-- Schema: `schema/contract_schema.json`
-- Validador: `scripts/validate_plugin.py`
-- CI: GitHub Actions em push/PR
-
-</td>
-</tr>
-</table>
-
-## Cobertura de contratos
-
-| Tipo | PT-BR | EN |
-|---|---|---|
-| Licença artística / fonográfica | `templates/artist_agreement.md` | `templates/en/artist_agreement.md` |
-| Licença de fonograma | `templates/phonogram_agreement.md` | `templates/en/phonogram_agreement.md` |
-| Edição musical | `templates/publishing_agreement.md` | `templates/en/publishing_agreement.md` |
-| Distribuição digital | `templates/distribution_agreement.md` | `templates/en/distribution_agreement.md` |
-| Sincronização | `templates/sync_license.md` | `templates/en/sync_license.md` |
-| Sync avançado (módulo) | `templates/sync_license_advanced.md` | `templates/en/sync_license_advanced.md` |
-| NDA bilateral | `templates/nda.md` | `templates/en/nda.md` |
-| Split sheet | `templates/split_sheet.md` | `templates/en/split_sheet.md` |
-| Administração de direitos | `templates/rights_management_agreement.md` | `templates/en/rights_management_agreement.md` |
-
-## Cláusulas modulares
-
-`royalties.md` · `recoup.md` · `audit.md` · `termination.md` · `liability.md` · `moral_rights.md` · `ai_and_technology.md` · `data_protection.md`
-
-## Como usar
-
-### 1. Instalar como plugin no Claude Code
-```text
-/plugin marketplace add uaigoiano-max/indie-label-legal-kit
-/plugin install indie-label-legal-kit@indie-label-legal-kit
-```
-
-### 2. Usar como skill/agente
-- **Skill:** `indie-label-legal-kit/plugins/indie-label-legal-kit/skills/legal-kit/`
-- **Agentes nativos:** `.claude/agents/music-legal.md` e `.opencode/agents/music-legal.md`
-
-### 3. Validar localmente
-```bash
-python scripts/validate_plugin.py
-```
+- [`examples/artist_contract_example.md`](examples/artist_contract_example.md) — trecho fictício de contrato com placeholders.
+- [`examples/contract_review_example.md`](examples/contract_review_example.md) — análise fictícia de risco com severidade e correção.
 
 ## Estrutura do projeto
 
@@ -129,41 +111,41 @@ python scripts/validate_plugin.py
 ├── .github/workflows/validate-plugin.yml
 ├── schema/contract_schema.json
 ├── scripts/validate_plugin.py
+├── examples/
+├── CONTRIBUTING.md
+├── SECURITY.md
+├── CHANGELOG.md
 ├── README.md
 ├── README.en.md
 └── indie-label-legal-kit/
     └── plugins/indie-label-legal-kit/
         └── skills/legal-kit/
             ├── SKILL.md
-            ├── agents/
-            ├── scripts/
-            ├── templates/            # PT-BR
-            │   └── en/               # EN
-            ├── templates_bilingual/  # índice/glossário
-            ├── clauses/
+            ├── agents/ · scripts/ · templates/ · templates/en/ · clauses/
             └── references/legal_library/
-                ├── sources_manifest.json
-                ├── raw_sources/      # gitignored
-                ├── public_official/
-                ├── public_sanitized/
-                ├── extended/
-                ├── licensed/
-                └── own_contracts/    # gitignored
 ```
 
-## Guardrails essenciais
+## FAQ
 
-- **Fonte verificada ou `[pending]`:** não citar artigo, prazo, tributo ou percentual sem base verificada.
-- **Sem dados reais:** usar placeholders em rascunhos, exemplos e templates.
-- **Direitos morais:** não redigir renúncia onde inalienáveis. `[Lei 9.610/98, Arts. 24, 27]`
-- **IA, voz e imagem:** exigir autorização específica, escrita, remunerada e revogável. `[Lei 9.610/98, Art. 4º]`
-- **LGPD:** tratar dados pessoais com finalidade, base legal e minimização. `[Lei 13.709/2018]`
+**Posso usar em produção?**  
+Como ponto de partida, sim. Como documento final sem revisão jurídica, não.
 
-## Status e contribuição
+**Como adiciono uma nova jurisdição?**  
+Adicione a fonte no `sources_manifest.json`, baixe o texto oficial em `raw_sources/`, crie síntese em `public_official/` e marque `[pending]` até verificação.
 
-- **Status:** v2.0.0, validado localmente e por CI.
-- **Contribuições:** issues e PRs são bem-vindos.
-- **Antes de abrir PR:** rode `python scripts/validate_plugin.py` e mantenha placeholders/citações verificadas.
+**Onde coloco meus contratos reais?**  
+Em `references/legal_library/own_contracts/` (ignorado por padrão pelo Git). Anonimize antes de usar como referência.
+
+**Posso usar para IA/voz/imagem?**  
+Sim, mas o kit exige autorização específica, escrita, remunerada e revogável — nunca cláusula genérica.
+
+## Contribuir
+
+Leia [`CONTRIBUTING.md`](CONTRIBUTING.md) e [`SECURITY.md`](SECURITY.md). Antes de abrir PR:
+
+```bash
+python scripts/validate_plugin.py
+```
 
 ## Créditos
 
@@ -171,5 +153,5 @@ python scripts/validate_plugin.py
 - **Evolução v2, manutenção e direção:** [uaigoiano-max](https://github.com/uaigoiano-max)
 
 <div align="center">
-<sub>MIT License • Feito para a comunidade da música independente</sub>
+<sub>MIT License • <a href="CHANGELOG.md">Changelog</a> • Feito para a comunidade da música independente</sub>
 </div>

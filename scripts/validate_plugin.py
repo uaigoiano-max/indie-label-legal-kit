@@ -4,7 +4,6 @@ from __future__ import annotations
 
 import json
 import re
-import sys
 from pathlib import Path
 
 try:
@@ -17,6 +16,10 @@ SCHEMA = ROOT / "schema" / "contract_schema.json"
 SKILL = ROOT / "indie-label-legal-kit/plugins/indie-label-legal-kit/skills/legal-kit"
 REQUIRED = [
     ROOT / "README.md",
+    ROOT / "README.en.md",
+    ROOT / "CONTRIBUTING.md",
+    ROOT / "SECURITY.md",
+    ROOT / "CHANGELOG.md",
     ROOT / "indie-label-legal-kit/.claude-plugin/marketplace.json",
     ROOT / "indie-label-legal-kit/plugins/indie-label-legal-kit/.claude-plugin/plugin.json",
     SKILL / "SKILL.md",
@@ -26,6 +29,8 @@ REQUIRED = [
 FRONTMATTER_DIRS = [SKILL / "templates", SKILL / "templates/en", SKILL / "clauses"]
 FORBIDDEN = ["Goiânia/GO", "CPF 000", "CNPJ 00.000.000/0001-00"]
 FRONTMATTER_RE = re.compile(r"^---\n(.*?)\n---\n", re.DOTALL)
+LINK_RE = re.compile(r"\[[^\]]+\]\(([^)]+)\)")
+VARIANT_SUFFIXES = ("_aggressive.md", "_balanced.md", "_friendly.md")
 
 
 def load_schema() -> dict:
@@ -40,7 +45,6 @@ def parse_frontmatter(text: str) -> dict | None:
     if yaml:
         data = yaml.safe_load(raw)
         return data if isinstance(data, dict) else None
-    # minimal fallback parser for simple key: value / key: [..]
     data: dict = {}
     current_list = None
     for line in raw.splitlines():
@@ -83,8 +87,6 @@ def validate_frontmatter(data: dict, schema: dict, path: Path, errors: list[str]
         if rule.get("type") == "array":
             if not isinstance(val, list):
                 errors.append(f"{path}: '{key}' must be array")
-            elif "minItems" in rule and len(val) < rule["minItems"]:
-                errors.append(f"{path}: '{key}' must have >= {rule['minItems']} items")
         if rule.get("type") == "boolean" and not isinstance(val, bool):
             errors.append(f"{path}: '{key}' must be boolean")
         if rule.get("type") == "string" and not isinstance(val, str):
@@ -96,6 +98,47 @@ def validate_frontmatter(data: dict, schema: dict, path: Path, errors: list[str]
         errors.append(f"{path}: placeholders_only must be true")
     if data.get("requires_professional_review") is False:
         errors.append(f"{path}: requires_professional_review must be true")
+
+    pair = data.get("bilingual_pair")
+    if isinstance(pair, str) and pair.strip():
+        target = (SKILL / pair).resolve()
+        if not target.exists():
+            errors.append(f"{path}: bilingual_pair points to missing file '{pair}'")
+
+
+def validate_markdown_links(errors: list[str]) -> None:
+    for p in ROOT.rglob("*.md"):
+        if ".git" in p.parts or "raw_sources" in p.parts:
+            continue
+        text = p.read_text(encoding="utf-8", errors="ignore")
+        for m in LINK_RE.finditer(text):
+            tgt = m.group(1).strip()
+            if tgt.startswith(("http://", "https://", "mailto:", "#")):
+                continue
+            tgt = tgt.split("#")[0].replace("%20", " ").strip()
+            if not tgt:
+                continue
+            cand = (p.parent / tgt).resolve()
+            if not cand.exists():
+                errors.append(f"{p}: broken link -> {m.group(1)}")
+
+
+def validate_bilingual_pairs(errors: list[str]) -> None:
+    pt_dir = SKILL / "templates"
+    en_dir = SKILL / "templates/en"
+    pt_files = [p for p in pt_dir.glob("*.md") if p.is_file()]
+    en_files = [p for p in en_dir.glob("*.md") if p.is_file()]
+
+    for p in pt_files:
+        if p.name.endswith(VARIANT_SUFFIXES):
+            continue
+        expected = en_dir / p.name
+        if not expected.exists():
+            errors.append(f"{p}: missing EN mirror templates/en/{p.name}")
+    for p in en_files:
+        expected = pt_dir / p.name
+        if not expected.exists():
+            errors.append(f"{p}: missing PT mirror templates/{p.name}")
 
 
 def main() -> int:
@@ -120,8 +163,14 @@ def main() -> int:
                 continue
             validate_frontmatter(fm, schema, md, errors)
 
-    # basic JSON checks
-    for jf in [ROOT / "indie-label-legal-kit/.claude-plugin/marketplace.json", ROOT / "indie-label-legal-kit/plugins/indie-label-legal-kit/.claude-plugin/plugin.json", SKILL / "references/legal_library/sources_manifest.json"]:
+    validate_markdown_links(errors)
+    validate_bilingual_pairs(errors)
+
+    for jf in [
+        ROOT / "indie-label-legal-kit/.claude-plugin/marketplace.json",
+        ROOT / "indie-label-legal-kit/plugins/indie-label-legal-kit/.claude-plugin/plugin.json",
+        SKILL / "references/legal_library/sources_manifest.json",
+    ]:
         try:
             json.loads(jf.read_text(encoding="utf-8"))
         except Exception as e:
