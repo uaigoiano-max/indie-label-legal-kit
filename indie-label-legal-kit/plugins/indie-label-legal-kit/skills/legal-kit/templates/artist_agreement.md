@@ -258,8 +258,7 @@ remunerada e revogável.
 13.3. A autorização não abrange conteúdo sensível, político, religioso ou que exponha o ARTISTA a
 constrangimento.
 
-13.4. Dados pessoais tratados para essa finalidade seguem a LGPD, com base legal e finalidade
-informadas. `[Lei 13.709/2018, Arts. 6º e 7º]`
+13.4. Dados pessoais tratados para essa finalidade seguem a LGPD, com base legal e finalidade informadas. `[Lei 13.709/2018, Arts. 6º e 7º]`
 
 ---
 

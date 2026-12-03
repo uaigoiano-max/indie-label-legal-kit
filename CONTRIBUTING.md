@@ -17,6 +17,7 @@ Obrigado por contribuir com o **Indie Label Legal Kit**. Este projeto lida com m
 4. **Valide localmente:**
    ```bash
    python scripts/validate_plugin.py
+   python -m unittest discover -s tests -v
    ```
 5. **Abra um Pull Request** com contexto, fonte e impacto.
 
@@ -40,6 +41,12 @@ Obrigado por contribuir com o **Indie Label Legal Kit**. Este projeto lida com m
 - [ ] Sem dados pessoais reais ou documentos confidenciais.
 - [ ] Citações legais verificadas ou marcadas `[pending]`.
 - [ ] Frontmatter válido para templates/cláusulas.
-- [ ] Links Markdown válidos.
+- [ ] Links Markdown válidos e paridade PT/EN preservada.
 - [ ] `python scripts/validate_plugin.py` passou.
-- [ ] README/CHANGELOG atualizados quando necessário.
+- [ ] `python -m unittest discover -s tests -v` passou.
+- [ ] Versões consistentes (`plugin.json`, `marketplace.json`, `README`, `README.en.md`, `CITATION.cff`) quando houver bump.
+- [ ] README/CHANGELOG/docs atualizados quando necessário.
+
+## Release
+
+Siga [`docs/RELEASE.md`](docs/RELEASE.md). Não crie tag/release sem validação verde e changelog atualizado.

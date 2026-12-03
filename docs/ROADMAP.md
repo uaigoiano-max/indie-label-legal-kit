@@ -4,19 +4,26 @@
 - [x] Base legal verificada com manifest `verified/pending/blocked`
 - [x] Templates PT-BR + EN com numeração equivalente
 - [x] Cláusulas modulares (royalties, recoup, audit, termination, liability, moral rights, AI, data protection)
-- [x] Validador + CI + frontmatter/schema
+- [x] Validador + CI + frontmatter/schema + checagem de versão
 - [x] Exemplos anonimizados e governança do projeto
+- [x] Release discipline: SemVer, CHANGELOG, tag/release workflow, docs/RELEASE.md
+- [x] Novos templates: beatmaker/produtor e featuring/colaboração (PT/EN)
+- [x] Desbloqueio parcial de jurisdições: MX, CO, NG, ZA, IN movidas para `verified` com texto bruto e 5 dispositivos-chave conferidos
 
 ## Next
-- [ ] Desbloquear fontes `pending/blocked` (MX, CO, KR, NG, ZA, IN)
-- [ ] Adicionar templates: beatmaker/producer, featuring, sample clearance, merch/licensing, live/tour
-- [ ] Paridade EN para variações específicas e novos templates
+- [ ] Desbloquear Coreia do Sul (KR): baixar texto consolidado oficial e conferir 5 dispositivos-chave
+- [ ] Detalhamento jurídico das 5 jurisdições recém-verificadas (prazo, cessão, moral rights, conexos, exceções)
+- [ ] Adicionar templates: sample clearance, merch/licensing, live/tour, work-for-hire/músico de sessão
 - [ ] Matriz de jurisdição por cláusula (o que pode ser afirmado por país/fonte)
 - [ ] Mais exemplos anonimizados por cenário e por público
-- [ ] Release process: tags GitHub, release notes e versionamento por template
+- [ ] CLI TypeScript (MVP): `validate`, `list`, `check-sources`, saída JSON
+- [ ] Site estático de docs/catalogo (Fase 2 da visão de produto)
 
 ## Later
 - [ ] Cobertura adicional de jurisdições com fontes oficiais verificadas
 - [ ] Heurísticas mais fortes para detectar afirmação jurídica sem citação
 - [ ] Pacote de testes de regressão para templates/cláusulas
+- [ ] Painel de gravadora com formulários, geração, validação e assinatura (Fase 3)
 - [ ] Integrações opcionais com fluxos de revisão humana e assinatura (sem substituir advogado)
+
+> Visão detalhada: [docs/PRODUCT_VISION.md](PRODUCT_VISION.md)

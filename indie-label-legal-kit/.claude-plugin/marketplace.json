@@ -10,7 +10,7 @@
       "description": "Bilingual PT/EN music contract templates, modular clauses, verified-source legal library, and agent workflows.",
       "source": "./plugins/indie-label-legal-kit",
       "category": "legal",
-      "version": "2.1.0"
+      "version": "2.2.0"
     }
   ]
 }

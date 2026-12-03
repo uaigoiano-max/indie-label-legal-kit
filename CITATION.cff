@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: Indie Label Legal Kit
+message: "If you use this project, please cite it using this metadata."
+type: software
+authors:
+  - name: Monkey In Space Music Group
+    website: "https://www.monkeyinspace.rec.br"
+  - alias: uaigoiano-max
+    website: "https://github.com/uaigoiano-max"
+repository-code: "https://github.com/uaigoiano-max/indie-label-legal-kit"
+license: MIT
+version: 2.2.0
+date-released: "2026-12-03"
+keywords:
+  - music contracts
+  - legal tech
+  - indie labels
+  - copyright
+  - bilingual

@@ -1,6 +1,6 @@
 ---
 name: legal-kit
-description: "Use esta skill para redigir, revisar ou negociar contratos da indústria musical (artista, fonograma, publishing, sincronização, NDA, distribuição, gestão de direitos, split sheet), com base em templates bilíngues PT/EN e cláusulas modulares. Toda afirmação legal deve citar fonte oficial verificável. Não substitui aconselhamento jurídico profissional."
+description: "Use esta skill para redigir, revisar ou negociar contratos da indústria musical (artista, fonograma, publishing, sincronização, NDA, distribuição, gestão de direitos, split sheet, beatmaker, featuring), com base em templates bilíngues PT/EN e cláusulas modulares. Toda afirmação legal deve citar fonte oficial verificável. Não substitui aconselhamento jurídico profissional."
 ---
 
 # Indie Label Legal Kit
@@ -61,6 +61,8 @@ Regras:
 | NDA | `templates/nda.md` | `templates/en/nda.md` |
 | Split sheet | `templates/split_sheet.md` | `templates/en/split_sheet.md` |
 | Administração de direitos | `templates/rights_management_agreement.md` | `templates/en/rights_management_agreement.md` |
+| Beatmaker / Produtor | `templates/beatmaker_agreement.md` | `templates/en/beatmaker_agreement.md` |
+| Featuring / Colaboração | `templates/featuring_agreement.md` | `templates/en/featuring_agreement.md` |
 
 `templates_bilingual/` é apenas índice/glossário; não duplique conteúdo lá.
 

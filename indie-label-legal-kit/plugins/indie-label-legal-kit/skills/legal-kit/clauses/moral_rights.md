@@ -28,8 +28,7 @@ requires_professional_review: true
 
 ## Texto padrão / Standard wording
 
-> **U.1. Reconhecimento.** As partes reconhecem que os direitos morais do autor são inalienáveis e
-> irrenunciáveis, nos termos do Art. 27 da Lei 9.610/98, e não são objeto de cessão neste contrato.
+> **U.1. Reconhecimento.** As partes reconhecem que os direitos morais do autor são inalienáveis e irrenunciáveis, nos termos do Art. 27 da Lei 9.610/98, e não são objeto de cessão neste contrato. `[Lei 9.610/98, Art. 27]`
 >
 > **U.2. Crédito.** O CONTRATADO indicará o nome do autor e do intérprete em todos os usos, inclusive
 > metadados de DSP, encartes, materiais promocionais e cue sheets, na forma do Anexo [X].

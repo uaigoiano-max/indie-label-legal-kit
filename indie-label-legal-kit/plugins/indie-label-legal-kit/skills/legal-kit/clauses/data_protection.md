@@ -22,8 +22,7 @@ contato.
 
 **Base legal:** `[Lei 13.709/2018, Arts. 6º, 7º, 46 e 52]`
 
-> A LGPD não é direito autoral. Ela incide sobre dados pessoais que circulam no contrato, nos metadados
-> e nas campanhas.
+> A LGPD não é direito autoral. Ela incide sobre dados pessoais que circulam no contrato, nos metadados e nas campanhas. `[Lei 13.709/2018]`
 
 ---
 
@@ -33,8 +32,7 @@ contato.
 > finalidades informadas ao titular, observando boa-fé, finalidade, adequação, necessidade,
 > transparência e segurança. `[Lei 13.709/2018, Art. 6º]`
 >
-> **S.2. Base legal.** O tratamento terá base legal identificada, conforme o Art. 7º da LGPD, e será
-> limitado ao mínimo necessário.
+> **S.2. Base legal.** O tratamento terá base legal identificada, conforme o Art. 7º da LGPD, e será limitado ao mínimo necessário. `[Lei 13.709/2018, Art. 7º]`
 >
 > **S.3. Papéis.** Cada parte atua como controladora dos dados que trata, salvo quando atuar como
 > operadora, hipótese em que seguirá instruções documentadas do controlador.
@@ -48,14 +46,12 @@ contato.
 > **S.6. Compartilhamento.** O compartilhamento com DSPs, agregadores e prestadores será limitado ao
 > necessário, com cláusulas de proteção equivalentes.
 >
-> **S.7. Direitos dos titulares.** As partes atenderão solicitações de acesso, correção, eliminação e
-> informação, nos termos da LGPD.
+> **S.7. Direitos dos titulares.** As partes atenderão solicitações de acesso, correção, eliminação e informação, nos termos da LGPD. `[Lei 13.709/2018]`
 >
 > **S.8. Término.** Encerrado o contrato, os dados serão eliminados ou anonimizados, salvo obrigação
 > legal de retenção ou necessidade de defesa em processo.
 >
-> **S.9. Sanções.** O descumprimento sujeita a parte infratora às sanções da LGPD e à indenização de
-> perdas e danos. `[Lei 13.709/2018, Art. 52]`
+> **S.9. Sanções.** O descumprimento sujeita a parte infratora às sanções da LGPD e à indenização de perdas e danos. `[Lei 13.709/2018, Art. 52]`
 
 ---
 

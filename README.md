@@ -7,7 +7,7 @@
 Contratos • Cláusulas • Agentes de IA • Base legal verificada • Validação automatizada
 
 [![Validate Plugin](https://github.com/uaigoiano-max/indie-label-legal-kit/actions/workflows/validate-plugin.yml/badge.svg)](https://github.com/uaigoiano-max/indie-label-legal-kit/actions/workflows/validate-plugin.yml)
-![Version](https://img.shields.io/badge/version-2.1.0-111827)
+![Version](https://img.shields.io/badge/version-2.2.0-111827)
 ![PT-BR](https://img.shields.io/badge/idioma-PT--BR-009c3b)
 ![EN](https://img.shields.io/badge/lang-EN-0A7EA4)
 ![License](https://img.shields.io/badge/license-MIT-2E7D32)
@@ -79,7 +79,7 @@ python scripts/validate_plugin.py
 | **Selos independentes** | Padroniza contratos, reduz risco operacional e acelera negociações. |
 | **Editoras musicais** | Organiza cessão/administração, splits, sync e obrigações de repasse. |
 | **Artistas e managers** | Ajuda a identificar riscos antes de assinar e negociar com mais confiança. |
-| **Produtores e beatmakers** | Separa composição, fonograma, split, créditos e autorizações de uso. |
+| **Produtores e beatmakers** | Licenciar beat, separar composição/master, split, créditos e autorizações de uso (`beatmaker_agreement`, `split_sheet`). |
 | **Distribuidoras** | Define escopo de distribuição, takedown, relatórios e deduções. |
 | **Desenvolvedores e times de IA** | Permite integrar agentes, validar frontmatter/schema e automatizar fluxos. |
 
@@ -95,16 +95,18 @@ python scripts/validate_plugin.py
 | NDA | ✅ | ✅ | confidencialidade, exceções, prazo, LGPD | Canônico |
 | Split sheet | ✅ | ✅ | percentuais, créditos, assinaturas | Canônico |
 | Administração de direitos | ✅ | ✅ | mandato, prestação de contas, auditoria | Canônico |
+| Beatmaker / Produtor | ✅ | ✅ | escopo, fee/splits, samples, IA, créditos | Canônico |
+| Featuring / Colaboração | ✅ | ✅ | master/composição split, crédito, imagem/voz, aprovações | Canônico |
 
 ## Status das jurisdições (resumo do manifest)
 
 | Status | Quantidade | Jurisdições/fontes |
 |---|---:|---|
-| **Verified** | 19 | Brasil (Lei 9.610, 9.609, LGPD), EUA, Reino Unido, UE (2001/29, 2019/790), Berna, Roma, WCT, WPPT, TRIPS, Canadá, Alemanha, França, Espanha, Suécia, Japão, Austrália |
-| **Pending** | 2 | Colômbia, Coreia do Sul |
-| **Blocked** | 4 | México, Nigéria, África do Sul, Índia |
+| **Verified** | 24 | Brasil (Lei 9.610, 9.609, LGPD), EUA, Reino Unido, UE (2001/29, 2019/790), Berna, Roma, WCT, WPPT, TRIPS, Canadá, Alemanha, França, Espanha, Suécia, Japão, Austrália, México (LFDA), Colômbia (Ley 23/1982), Nigéria (Copyright Act 2022), África do Sul (Copyright Act 1978), Índia (Copyright Act 1957) |
+| **Pending** | 1 | Coreia do Sul (fonte oficial identificada; texto bruto ainda não verificado com 5 dispositivos-chave) |
+| **Blocked** | 0 | — |
 
-> Fonte completa: [`sources_manifest.json`](indie-label-legal-kit/plugins/indie-label-legal-kit/skills/legal-kit/references/legal_library/sources_manifest.json). Não cite regra de jurisdição `pending/blocked` sem marcar `[pending]`.
+> Fonte completa: [`sources_manifest.json`](indie-label-legal-kit/plugins/indie-label-legal-kit/skills/legal-kit/references/legal_library/sources_manifest.json). Regras de jurisdição `pending` devem ser marcadas `[pending]` até verificação no texto bruto.
 
 ## O que o kit não faz
 
@@ -158,17 +160,34 @@ Em `references/legal_library/own_contracts/` (ignorado por padrão pelo Git). An
 **Posso usar para IA/voz/imagem?**  
 Sim, mas o kit exige autorização específica, escrita, remunerada e revogável — nunca cláusula genérica.
 
+## Visão de produto
+
+O kit evolui em três camadas, com a mesma base canônica (templates/cláusulas/schema/manifest):
+
+1. **Skill/agente + CLI** — redigir, revisar, validar e automatizar.
+2. **Site/docs** — catálogo navegável, busca e previews.
+3. **Painel de gravadora** — formulário -> rascunho -> validação -> revisão humana -> assinatura.
+
+Detalhes: [`docs/PRODUCT_VISION.md`](docs/PRODUCT_VISION.md).
+
 ## Contribuir
 
-Leia [`CONTRIBUTING.md`](CONTRIBUTING.md) e [`SECURITY.md`](SECURITY.md). Antes de abrir PR:
+Leia [`CONTRIBUTING.md`](CONTRIBUTING.md), [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md) e [`SECURITY.md`](SECURITY.md). Antes de abrir PR:
 
 ```bash
 python scripts/validate_plugin.py
+python -m unittest discover -s tests -v
 ```
+
+## Release
+
+- SemVer + Keep a Changelog.
+- Tags `vX.Y.Z` disparam workflow de release no GitHub Actions.
+- Processo completo: [`docs/RELEASE.md`](docs/RELEASE.md).
 
 ## Créditos
 
-- **Criação original:** [Monkey In Space Music Group](https://github.com/uaigoiano-max)
+- **Criação original:** [Monkey In Space Music Group](https://www.monkeyinspace.rec.br)
 - **Evolução v2, manutenção e direção:** [uaigoiano-max](https://github.com/uaigoiano-max)
 
 <div align="center">

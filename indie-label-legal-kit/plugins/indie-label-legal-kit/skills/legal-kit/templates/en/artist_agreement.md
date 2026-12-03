@@ -254,8 +254,7 @@ and revocable authorisation.
 13.3. The authorisation does not extend to sensitive or political content, or to content that exposes
 the ARTIST to embarrassment.
 
-13.4. Personal data processed for this purpose follows the LGPD, with the legal basis and purpose
-informed. `[Lei 13.709/2018, Arts. 6 and 7]`
+13.4. Personal data processed for this purpose follows the LGPD, with the legal basis and purpose informed. `[Lei 13.709/2018, Arts. 6 and 7]`
 
 ---
 

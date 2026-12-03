@@ -36,7 +36,7 @@ requires_professional_review: true
 > (e) o material não viola direitos de terceiros, imagem, honra ou dados pessoais.
 >
 > **V.2. Garantias do CONTRATADO.** O CONTRATADO declara que possui estrutura para cumprir o objeto,
-> que pagará os valores devidos e que tratará dados pessoais conforme a LGPD.
+> que pagará os valores devidos e que tratará dados pessoais conforme a LGPD. `[Lei 13.709/2018]`
 >
 > **V.3. Indenidade.** Cada parte indenizará a outra por perdas, custos e despesas (incluindo
 > honorários) decorrentes de falsidade das garantias que prestou, desde que:

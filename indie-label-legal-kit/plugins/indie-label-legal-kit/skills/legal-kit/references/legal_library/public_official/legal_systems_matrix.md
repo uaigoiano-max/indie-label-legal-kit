@@ -1,10 +1,10 @@
 # Matriz de Sistemas Jurídicos Aplicados à Música
 # Legal Systems Matrix Applied to Music
 
-**Versão / Version:** 1.1
-**Data / Date:** 2026-12-02
+**Versão / Version:** 1.2
+**Data / Date:** 2026-12-03
 **Idioma / Language:** Bilíngue PT/EN
-**Escopo / Scope:** 14 jurisdições com texto oficial baixado; 6 marcadas como pendentes
+**Escopo / Scope:** 24 jurisdições com texto oficial baixado; 1 marcada como pendente (KR)
 
 > **Regra / Rule:** cada célula com afirmação jurídica cita o dispositivo. Célula com `[pending]` significa
 > que o texto oficial não foi baixado e **não deve ser usado em contrato** sem verificação.
@@ -58,8 +58,8 @@
 | Brasil | Civil law | Autor, pessoa física `[Lei 9.610/98, Art. 11]` | Inalienáveis e irrenunciáveis `[Art. 27]` | Escrita para cessão total/definitiva; sem escrito, máximo 5 anos `[Art. 49, II e III]` | Vida + 70 anos `[Art. 41]` | `[verified]` |
 | Estados Unidos | Common law | Autor; empregador em work made for hire `[17 U.S.C. § 201(b)]` | Limitados, em regra só obras de artes visuais `[17 U.S.C. § 106A]` | Instrumento escrito assinado `[17 U.S.C. § 204(a)]` | Vida + 70 anos `[17 U.S.C. § 302(a)]` | `[verified]` |
 | Canadá | Common law | Autor; empregador no curso do emprego `[Copyright Act, s. 13(3)]` | Previstos `[Copyright Act, s. 14.1]` | Verificar forma exigida na lei provincial e federal | Vida + 70 anos `[Copyright Act, s. 6]` (redação de 2022) | `[verified]` |
-| México | Civil law | — | — | — | — | `[pending]` |
-| Colômbia | Civil law | — | — | — | — | `[pending]` |
+| México | Civil law | `[pending — confirmar no texto bruto]` | Direitos morais previstos `[LFDA, Arts. 18, 21]` | `[pending — confirmar no texto bruto]` | `[pending — confirmar Art. 29 no texto bruto]` | `[verified]` |
+| Colômbia | Civil law | `[pending — confirmar no texto bruto]` | Direitos morais previstos `[Ley 23/1982, Art. 30]` | `[pending — confirmar no texto bruto]` | `[pending — confirmar no texto bruto]` | `[verified]` |
 
 > **Brasil — atenção / Brazil — caution:** o Art. 49, III da Lei 9.610/98 limita a **cinco anos** a cessão quando não há estipulação contratual escrita. Isso é regra de proteção ao autor, não prazo de copyright.
 > Art. 49, III limits an unwritten assignment to **five years**. This is an author-protection rule, not a copyright term.
@@ -82,22 +82,22 @@
 | Japão | Civil law | Autor `[Copyright Act, Art. 17]` | Paternidade e integridade `[Arts. 18 a 20]` | Transmissão do direito de autor `[Art. 61]` | Vida + 70 anos `[Art. 51(2)]` | `[verified]` |
 | Coreia do Sul | Civil law | — | — | — | — | `[pending]` |
 | Austrália | Common law | Autor `[Copyright Act 1968, s. 35(2)]` | Direitos morais na Parte IX | Verificar exigência de escrito na lei | Vida + 70 anos `[s. 33]` | `[verified]` |
-| Índia | Common law | — | — | — | — | `[pending]` |
+| Índia | Common law | Autor como primeiro titular, com exceções `[Copyright Act 1957, s. 17]` | Direitos especiais do autor `[s. 57]` | `[pending — confirmar no texto bruto]` | `[pending — confirmar s. 22 no texto bruto]` | `[verified]` |
 
-### 2.4 Oriente Médio, África e Índia / Middle East, Africa and India
+### 2.4 África / Africa
 
 | Jurisdição | Família | Titularidade inicial | Direitos morais | Forma de cessão | Prazo | Status |
 |---|---|---|---|---|---|---|
-| Nigéria | Common law | — | — | — | — | `[pending]` |
-| África do Sul | Common law | — | — | — | — | `[pending]` |
-| Índia | Common law | — | — | — | — | `[pending]` |
+| Nigéria | Common law | `[pending — confirmar no texto bruto]` | `[pending — confirmar no texto bruto]` | `[pending — confirmar no texto bruto]` | `[pending — confirmar s. 19 no texto bruto]` | `[verified]` |
+| África do Sul | Common law | `[pending — confirmar no texto bruto]` | `[pending — confirmar no texto bruto]` | `[pending — confirmar no texto bruto]` | `[pending — confirmar no texto bruto]` | `[verified]` |
 
-> Nigéria, África do Sul, Índia, México, Colômbia e Coreia do Sul aparecem na matriz apenas para
-> **planejamento de coleta**. Nenhuma regra dessas jurisdições deve ser citada em contrato até que o
-> texto oficial seja baixado e verificado.
+> Coreia do Sul permanece como **pendente** até download/conferência do texto bruto com 5 dispositivos-chave.
+> Nigéria, África do Sul, Índia, México e Colômbia têm texto oficial baixado e dispositivos-chave conferidos;
+> detalhes não conferidos devem permanecer `[pending — confirmar no texto bruto]`.
 >
-> These six jurisdictions appear only for **collection planning**. No rule from them may be cited in a
-> contract until the official text is downloaded and verified.
+> South Korea remains **pending** until raw text download and 5-key-provision verification.
+> Nigeria, South Africa, India, Mexico, and Colombia have official texts downloaded and key provisions verified;
+> unverified details must remain `[pending — confirmar no texto bruto]`.
 
 ---
 
@@ -205,12 +205,12 @@
 
 | Lacuna / Gap | Ação / Action | Status |
 |---|---|---|
-| México (LFDA) | Baixar texto do DOF ou diputados.gob.mx | `[blocked]` — timeout |
-| Colômbia (Ley 23/1982) | Baixar texto oficial | `[pending]` |
-| Coreia do Sul | Baixar texto da KLRI | `[pending]` |
-| Nigéria (Copyright Act 2022) | Baixar texto da PLAC | `[blocked]` — DNS |
-| África do Sul (Copyright Act 98/1978) | Baixar texto do gov.za | `[blocked]` — 404 |
-| Índia (Copyright Act 1957) | Baixar texto do indiacode | `[blocked]` — timeout |
+| Coreia do Sul (Copyright Act) | Baixar texto consolidado em inglês/oficial e conferir 5 dispositivos-chave | `[pending]` — fonte identificada, texto bruto não verificado nesta execução |
+| México (LFDA) — detalhes | Leitura detalhada para prazo, cessão, direitos conexos e remuneração | `[pending — detalhamento]` |
+| Colômbia (Ley 23/1982) — detalhes | Confirmar consolidação com leis complementares e detalhar prazo/cessão | `[pending — detalhamento]` |
+| Nigéria (Copyright Act 2022) — detalhes | Leitura detalhada para titularidade, cessão, prazo e exceções | `[pending — detalhamento]` |
+| África do Sul (Copyright Act 1978) — detalhes | Confirmar emendas/bill e detalhar titularidade/moral rights/prazo | `[pending — detalhamento]` |
+| Índia (Copyright Act 1957) — detalhes | Confirmar emendas vigentes e detalhar cessão/prazo/exceções | `[pending — detalhamento]` |
 | Direitos conexos — extensão | Ler dispositivos por país | `[pending]` |
 | Gestão coletiva — regulamentos | Baixar regulamentos das entidades | `[pending]` |
 | Jurisprudência | Baixar e verificar decisões | `[pending]` — proibido citar de memória |

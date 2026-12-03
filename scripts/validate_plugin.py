@@ -32,7 +32,10 @@ FORBIDDEN = ["Goiânia/GO", "CPF 000", "CNPJ 00.000.000/0001-00"]
 FRONTMATTER_RE = re.compile(r"^---\n(.*?)\n---\n", re.DOTALL)
 LINK_RE = re.compile(r"\[[^\]]+\]\(([^)]+)\)")
 VARIANT_SUFFIXES = ("_aggressive.md", "_balanced.md", "_friendly.md")
-CITATION_CUE_RE = re.compile(r"\b(Art\.?|Artigo|§|Seção|Section|Lei\s+\d|Law\s+\d|17 U\.S\.C\.|CDPA|CPI|TRLPI|LGPD)\b", re.IGNORECASE)
+CITATION_CUE_RE = re.compile(
+    r"(?:\bArt\.?\s*\d+|\bArtigo\b|\b§\s*\d+|\bSeção\b|\bSection\b|\bLei\s+\d|\bLaw\s+\d|17 U\.S\.C\.|CDPA|CPI|TRLPI|LGPD)",
+    re.IGNORECASE,
+)
 CITATION_RE = re.compile(r"\[[^\]]+\]")
 PENDING_RE = re.compile(r"\[pending[^\]]*\]", re.IGNORECASE)
 
@@ -143,24 +146,64 @@ def validate_bilingual_pairs(errors: list[str]) -> None:
             errors.append(f"{p}: missing PT mirror templates/{p.name}")
 
 
-def validate_citation_warnings(warnings: list[str]) -> None:
+def iter_frontmatter_files():
+    seen = set()
     for d in FRONTMATTER_DIRS:
         for md in sorted(d.rglob("*.md")):
-            text = md.read_text(encoding="utf-8", errors="ignore")
-            in_fm = text.startswith("---\n")
-            fm_done = not in_fm
-            for i, line in enumerate(text.splitlines(), start=1):
-                if in_fm and not fm_done:
-                    if i > 1 and line.strip() == "---":
-                        fm_done = True
-                    continue
-                if not CITATION_CUE_RE.search(line):
-                    continue
-                if CITATION_RE.search(line) or PENDING_RE.search(line):
-                    continue
-                if line.lstrip().startswith("#"):
-                    continue
-                warnings.append(f"{md}:{i}: possible legal assertion without citation/[pending]")
+            key = md.resolve()
+            if key in seen:
+                continue
+            seen.add(key)
+            yield md
+
+
+def validate_citation_warnings(warnings: list[str]) -> None:
+    for md in iter_frontmatter_files():
+        text = md.read_text(encoding="utf-8", errors="ignore")
+        in_fm = text.startswith("---\n")
+        fm_done = not in_fm
+        for i, line in enumerate(text.splitlines(), start=1):
+            if in_fm and not fm_done:
+                if i > 1 and line.strip() == "---":
+                    fm_done = True
+                continue
+            if not CITATION_CUE_RE.search(line):
+                continue
+            if CITATION_RE.search(line) or PENDING_RE.search(line):
+                continue
+            if line.lstrip().startswith("#"):
+                continue
+            warnings.append(f"{md}:{i}: possible legal assertion without citation/[pending]")
+
+
+def validate_version_consistency(errors: list[str]) -> None:
+    plugin = json.loads((ROOT / "indie-label-legal-kit/plugins/indie-label-legal-kit/.claude-plugin/plugin.json").read_text(encoding="utf-8"))
+    marketplace = json.loads((ROOT / "indie-label-legal-kit/.claude-plugin/marketplace.json").read_text(encoding="utf-8"))
+    plugin_v = str(plugin.get("version", "")).strip()
+    m_plugins = marketplace.get("plugins") or []
+    market_v = str((m_plugins[0] or {}).get("version", "")).strip() if m_plugins else ""
+    if not plugin_v:
+        errors.append("plugin.json: missing version")
+    if not market_v:
+        errors.append("marketplace.json: missing plugin version")
+    if plugin_v and market_v and plugin_v != market_v:
+        errors.append(f"version mismatch: plugin.json={plugin_v} marketplace.json={market_v}")
+
+    citation = (ROOT / "CITATION.cff").read_text(encoding="utf-8", errors="ignore") if (ROOT / "CITATION.cff").exists() else ""
+    m = re.search(r"(?m)^version:\s*([0-9]+\.[0-9]+\.[0-9]+)\s*$", citation)
+    citation_v = m.group(1) if m else ""
+    if citation and not citation_v:
+        errors.append("CITATION.cff: missing or invalid version")
+    if plugin_v and citation_v and plugin_v != citation_v:
+        errors.append(f"version mismatch: plugin.json={plugin_v} CITATION.cff={citation_v}")
+
+    for readme in [ROOT / "README.md", ROOT / "README.en.md"]:
+        text = readme.read_text(encoding="utf-8", errors="ignore")
+        badge = re.search(r"version-([0-9]+\.[0-9]+\.[0-9]+)-", text)
+        if not badge:
+            errors.append(f"{readme}: missing version badge")
+        elif plugin_v and badge.group(1) != plugin_v:
+            errors.append(f"version mismatch: plugin.json={plugin_v} {readme.name}={badge.group(1)}")
 
 
 def main() -> int:
@@ -178,21 +221,21 @@ def main() -> int:
         return 1
 
     schema = load_schema()
-    for d in FRONTMATTER_DIRS:
-        for md in sorted(d.rglob("*.md")):
-            text = md.read_text(encoding="utf-8")
-            for bad in FORBIDDEN:
-                if bad in text:
-                    errors.append(f"{md}: forbidden literal '{bad}'")
-            fm = parse_frontmatter(text)
-            if fm is None:
-                errors.append(f"{md}: missing YAML frontmatter")
-                continue
-            validate_frontmatter(fm, schema, md, errors)
+    for md in iter_frontmatter_files():
+        text = md.read_text(encoding="utf-8")
+        for bad in FORBIDDEN:
+            if bad in text:
+                errors.append(f"{md}: forbidden literal '{bad}'")
+        fm = parse_frontmatter(text)
+        if fm is None:
+            errors.append(f"{md}: missing YAML frontmatter")
+            continue
+        validate_frontmatter(fm, schema, md, errors)
 
     validate_markdown_links(errors)
     validate_bilingual_pairs(errors)
     validate_citation_warnings(warnings)
+    validate_version_consistency(errors)
 
     for jf in [
         ROOT / "indie-label-legal-kit/.claude-plugin/marketplace.json",

@@ -51,6 +51,29 @@ class ValidatePluginTests(unittest.TestCase):
                 vp.ROOT = old_root
             self.assertTrue(any("broken link" in e for e in errors))
 
+    def test_version_consistency_detects_mismatch(self):
+        with tempfile.TemporaryDirectory(dir=ROOT) as td:
+            base = Path(td)
+            (base / "indie-label-legal-kit/plugins/indie-label-legal-kit/.claude-plugin").mkdir(parents=True)
+            (base / "indie-label-legal-kit/.claude-plugin").mkdir(parents=True)
+            (base / "indie-label-legal-kit/plugins/indie-label-legal-kit/.claude-plugin/plugin.json").write_text(
+                json.dumps({"version": "2.2.0"}), encoding="utf-8"
+            )
+            (base / "indie-label-legal-kit/.claude-plugin/marketplace.json").write_text(
+                json.dumps({"plugins": [{"version": "2.1.0"}]}), encoding="utf-8"
+            )
+            (base / "CITATION.cff").write_text("version: 2.2.0\n", encoding="utf-8")
+            (base / "README.md").write_text("![Version](https://img.shields.io/badge/version-2.2.0-111827)", encoding="utf-8")
+            (base / "README.en.md").write_text("![Version](https://img.shields.io/badge/version-2.2.0-111827)", encoding="utf-8")
+            errors = []
+            old_root = vp.ROOT
+            try:
+                vp.ROOT = base
+                vp.validate_version_consistency(errors)
+            finally:
+                vp.ROOT = old_root
+            self.assertTrue(any("version mismatch" in e for e in errors))
+
 
 if __name__ == "__main__":
     unittest.main()

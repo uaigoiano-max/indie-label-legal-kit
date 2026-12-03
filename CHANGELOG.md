@@ -6,6 +6,23 @@ O formato segue [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e o 
 
 ## [Unreleased]
 
+## [2.2.0] - 2026-12-03
+
+### Added
+- Novos templates canônicos PT/EN: `beatmaker_agreement` e `featuring_agreement`.
+- `docs/PRODUCT_VISION.md` com visão de produto dev, site/docs e painel de gravadora com formulários/assinatura.
+- `CITATION.cff`, `.editorconfig` e `.gitattributes`.
+- Checagem de consistência de versão no `scripts/validate_plugin.py` (plugin, marketplace, READMEs, CITATION).
+- Sínteses e textos brutos para 5 jurisdições: MX (LFDA), CO (Ley 23/1982), NG (Copyright Act 2022), ZA (Copyright Act 1978), IN (Copyright Act 1957).
+
+### Changed
+- Créditos: Monkey In Space Music Group aponta para `https://www.monkeyinspace.rec.br`; mantenedor `uaigoiano-max` permanece com link para GitHub.
+- Manifesto jurídico: MX, CO, NG, ZA, IN promovidas de `pending/blocked` para `verified` com 5 dispositivos-chave conferidos; KR permanece `pending` com nota atualizada.
+- `legal_systems_matrix.md`, READMEs e ROADMAP atualizados para refletir 24 verificadas / 1 pendente / 0 bloqueada.
+- `README.md` e `README.en.md`: catálogo ampliado, visão de produto, seção de release e instruções de validação/testes.
+- `SKILL.md`, `docs/USE_CASES.md`, `docs/ROADMAP.md`, `CONTRIBUTING.md` atualizados para novos templates e fluxo de release.
+- Validador deduplica arquivos de frontmatter para evitar warnings duplicados.
+
 ## [2.1.0] - 2026-12-03
 
 ### Added
@@ -41,6 +58,7 @@ O formato segue [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e o 
 - Proibição de dados pessoais reais em templates/exemplos.
 - Guardrails para direitos morais, IA/imagem/voz e LGPD.
 
-[Unreleased]: https://github.com/uaigoiano-max/indie-label-legal-kit/compare/v2.1.0...HEAD
+[Unreleased]: https://github.com/uaigoiano-max/indie-label-legal-kit/compare/v2.2.0...HEAD
+[2.2.0]: https://github.com/uaigoiano-max/indie-label-legal-kit/compare/v2.1.0...v2.2.0
 [2.1.0]: https://github.com/uaigoiano-max/indie-label-legal-kit/compare/v2.0.0...v2.1.0
 [2.0.0]: https://github.com/uaigoiano-max/indie-label-legal-kit/releases/tag/v2.0.0
