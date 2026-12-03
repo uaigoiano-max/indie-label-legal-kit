@@ -20,11 +20,13 @@
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
   <style>
     :root{
-      --bg:#F7F6F2; --bg-alt:#FFFFFF; --ink:#161616; --muted:#595954; --soft:#767670;
-      --line:#DEDDD7; --line-strong:#C8C7C0;
-      --blue:#1A56DB; --blue-ink:#0f3ea8; --blue-soft:#EAF1FF;
-      --green:#18794E; --green-soft:#EAF5EF;
+      --bg:#F5F4EF; --bg-alt:#FCFCFA; --ink:#151515; --muted:#555550; --soft:#78786F;
+      --line:#DDDCD4; --line-strong:#BEBDB3;
+      --blue:#1849D6; --blue-ink:#0f38a8; --blue-soft:#E8EEFF;
+      --green:#1A7A4C; --green-soft:#E8F5EE;
+      --amber:#B45309; --amber-soft:#FFF6E8;
       --warn:#9A3412; --warn-soft:#FFF3ED;
+      --shadow:0 1px 2px rgba(21,21,21,.04), 0 12px 32px rgba(21,21,21,.04);
       --sans:'Bricolage Grotesque',system-ui,sans-serif; --mono:'IBM Plex Mono',Consolas,monospace;
     }
     *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
@@ -65,6 +67,13 @@
     .subnote{font-family:var(--mono);font-size:.72rem;color:var(--soft);display:flex;gap:16px;flex-wrap:wrap}
     .subnote span{display:flex;align-items:center;gap:6px}
     .subnote span::before{content:"✓";color:var(--green);font-weight:500}
+    .status-card{margin-top:28px;border:1px solid var(--line);background:var(--bg-alt);box-shadow:var(--shadow)}
+    .sc-head{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;border-bottom:1px solid var(--line);font-family:var(--mono);font-size:.7rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+    .sc-badge{color:var(--green);background:var(--green-soft);padding:4px 8px;font-size:.65rem;letter-spacing:.04em}
+    .sc-row{display:flex;justify-content:space-between;gap:12px;padding:11px 18px;border-bottom:1px solid var(--line);font-size:.88rem}
+    .sc-row:last-child{border-bottom:0}
+    .sc-row span{color:var(--muted)} .sc-row strong{font-weight:600;font-size:.86rem}
+    .sc-row strong.ok{color:var(--green)}
     .proof-bar{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line)}
     .proof{padding:24px 0;border-right:1px solid var(--line)}
     .proof:last-child{border-right:0}
@@ -80,9 +89,11 @@
 
     /* feature cards */
     .grid3{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);background:var(--line);gap:1px}
-    .card{background:var(--bg);padding:30px}
+    .card{background:var(--bg);padding:30px;transition:background .2s,transform .2s}
+    .card:hover{background:#FAFAF7}
     .sec.alt .card{background:var(--bg-alt)}
-    .num{font-family:var(--mono);font-size:.7rem;color:var(--blue);margin-bottom:20px}
+    .sec.alt .card:hover{background:#fff}
+    .num{font-family:var(--mono);font-size:.68rem;color:var(--blue);margin-bottom:20px;letter-spacing:.04em}
     .card h3{font-size:1.02rem;font-weight:700;letter-spacing:-.01em;margin-bottom:10px}
     .card p{font-size:.92rem;color:var(--muted);line-height:1.68}
     .card code{font-family:var(--mono);font-size:.82em;background:var(--blue-soft);color:var(--blue-ink);padding:1px 5px}
@@ -121,6 +132,19 @@
     .cmd{display:block;margin-top:12px;font-family:var(--mono);font-size:.76rem;background:var(--bg);border:1px solid var(--line);padding:11px 13px;color:var(--ink);overflow-x:auto}
     .sec.alt .cmd{background:var(--bg-alt)}
 
+    /* monkey in space */
+    .ms-panel{display:grid;grid-template-columns:1.2fr .8fr;border:1px solid var(--line);background:var(--bg-alt);box-shadow:var(--shadow)}
+    .ms-main{padding:36px;border-right:1px solid var(--line)}
+    .ms-eyebrow{font-family:var(--mono);font-size:.68rem;color:var(--blue);text-transform:uppercase;letter-spacing:.08em;margin-bottom:14px}
+    .ms-name{font-size:clamp(1.8rem,3.5vw,2.8rem);line-height:1;letter-spacing:-.03em;font-weight:700;margin-bottom:16px}
+    .ms-name span{color:var(--soft);font-weight:600}
+    .ms-main p{color:var(--muted);line-height:1.75;max-width:58ch;font-size:.96rem}
+    .ms-facts{display:flex;flex-direction:column}
+    .ms-fact{padding:18px 24px;border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:4px;flex:1;justify-content:center}
+    .ms-fact:last-child{border-bottom:0}
+    .ms-fact span{font-family:var(--mono);font-size:.67rem;color:var(--soft);text-transform:uppercase;letter-spacing:.05em}
+    .ms-fact strong{font-size:.92rem;font-weight:600}
+
     /* trust */
     .trust{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
     .ti{padding-left:16px;border-left:2px solid var(--line-strong)}
@@ -141,9 +165,10 @@
 
     .r{opacity:0;transform:translateY(14px);transition:opacity .5s ease,transform .5s ease} .r.v{opacity:1;transform:none}
     @media(max-width:980px){
-      .hero-g,.intro,.demo,.ba-grid{grid-template-columns:1fr}
+      .hero-g,.intro,.demo,.ba-grid,.ms-panel{grid-template-columns:1fr}
       .intro p{justify-self:start}
       .grid3{grid-template-columns:1fr}
+      .ms-main{border-right:0;border-bottom:1px solid var(--line)}
       .proof-bar{grid-template-columns:repeat(2,1fr)}
       .proof:nth-child(2){border-right:0}
       .proof:nth-child(3),.proof:nth-child(4){border-top:1px solid var(--line)}
@@ -191,10 +216,12 @@
             <a class="btn blue" href="https://github.com/uaigoiano-max/indie-label-legal-kit#quick-start" data-i18n="ctaStart">Começar agora →</a>
             <a class="btn" href="https://github.com/uaigoiano-max/indie-label-legal-kit/blob/main/README.md" data-i18n="ctaDocs">Ver documentação</a>
           </div>
-          <div class="subnote">
-            <span data-i18n="sn1">Validação automatizada</span>
-            <span data-i18n="sn2">Placeholders, sem dados reais</span>
-            <span data-i18n="sn3">MIT License</span>
+          <div class="status-card r">
+            <div class="sc-head"><span data-i18n="scTitle">Status do kit</span><span class="sc-badge" data-i18n="scBadge">Tudo verificado</span></div>
+            <div class="sc-row"><span data-i18n="sc1">Fontes jurídicas</span><strong>25 verified</strong></div>
+            <div class="sc-row"><span data-i18n="sc2">Templates bilíngues</span><strong>18 PT/EN</strong></div>
+            <div class="sc-row"><span data-i18n="sc3">Pendentes/bloqueadas</span><strong class="ok">0 / 0</strong></div>
+            <div class="sc-row"><span data-i18n="sc4">Validação</span><strong class="ok">CI + CLI OK</strong></div>
           </div>
         </div>
       </div>
@@ -340,30 +367,29 @@ escrita, remunerada e revogável. [Art. 4º]</pre></div>
       <div class="intro r">
         <div>
           <div class="kicker" data-i18n="kMs">Quem está por trás</div>
-          <h2 data-i18n="hMs">Monkey In Space <span class="soft">Music Group.</span></h2>
+          <h2 data-i18n="hMs">Nascido no mercado. <span class="soft">Aberto para a comunidade.</span></h2>
         </div>
-        <p class="lead" data-i18n="pMs">O Indie Label Legal Kit nasceu da experiência prática de quem vive a rotina da música independente — e decidiu transformar esse aprendizado em ferramenta aberta para a comunidade.</p>
+        <p class="lead" data-i18n="pMs">O Indie Label Legal Kit surgiu da experiência prática de quem vive a rotina da música independente — e decidiu transformar esse aprendizado em ferramenta aberta.</p>
       </div>
-      <div class="grid3 r">
-        <div class="card">
-          <div class="num">DESDE 2018</div>
-          <h3 data-i18n="ms1t">Goiânia, Brasil</h3>
-          <p data-i18n="ms1d">A Monkey In Space Music Group atua no mercado musical independente desde 2018, em Goiânia (GO), trabalhando com gravadora e editora musical.</p>
+      <div class="ms-panel r">
+        <div class="ms-main">
+          <div class="ms-eyebrow" data-i18n="msEy">Criação original</div>
+          <h3 class="ms-name">Monkey In Space <span>Music Group</span></h3>
+          <p data-i18n="msDesc">Grupo musical independente atuando desde 2018 em Goiânia (GO), com frente de gravadora e editora. O kit carrega essa vivência prática em contratos, splits, lançamentos e operação do dia a dia.</p>
+          <div class="actions" style="margin-top:22px">
+            <a class="btn" href="https://www.monkeyinspace.rec.br" target="_blank" rel="noopener" data-i18n="msSite">Visitar site ↗</a>
+            <a class="btn ghost" href="https://github.com/uaigoiano-max" target="_blank" rel="noopener" data-i18n="msMaint">Manutenção: uaigoiano-max</a>
+          </div>
         </div>
-        <div class="card">
-          <div class="num">ECOSSISTEMA</div>
-          <h3 data-i18n="ms2t">Gravadora + Editora</h3>
-          <p data-i18n="ms2d">Opera como grupo musical com frente de gravadora e editora, com distribuição por Virgin Music Group e administração por Universal Music Publishing Group.</p>
-        </div>
-        <div class="card">
-          <div class="num">OPEN SOURCE</div>
-          <h3 data-i18n="ms3t">Do mercado para a comunidade</h3>
-          <p data-i18n="ms3d">O kit foi criado originalmente pela Monkey In Space e evoluído na versão v2 com manutenção e direção de <a href="https://github.com/uaigoiano-max">uaigoiano-max</a>, mantendo o foco em clareza, segurança e rastreabilidade.</p>
+        <div class="ms-facts">
+          <div class="ms-fact"><span data-i18n="mf1k">Atuação</span><strong data-i18n="mf1v">Desde 2018</strong></div>
+          <div class="ms-fact"><span data-i18n="mf2k">Base</span><strong data-i18n="mf2v">Goiânia, GO — Brasil</strong></div>
+          <div class="ms-fact"><span data-i18n="mf3k">Estrutura</span><strong data-i18n="mf3v">Gravadora + Editora</strong></div>
+          <div class="ms-fact"><span data-i18n="mf4k">Distribuição</span><strong>Virgin Music Group</strong></div>
+          <div class="ms-fact"><span data-i18n="mf5k">Admin. publishing</span><strong>Universal Music Publishing Group</strong></div>
         </div>
       </div>
-      <div style="margin-top:20px;font-family:var(--mono);font-size:.72rem;color:var(--soft)" data-i18n="msSrc">
-        Fonte: <a href="https://www.monkeyinspace.rec.br" target="_blank" rel="noopener">monkeyinspace.rec.br</a> · informações públicas do grupo.
-      </div>
+      <div style="margin-top:14px;font-family:var(--mono);font-size:.7rem;color:var(--soft)" data-i18n="msSrc">Fonte: informações públicas em <a href="https://www.monkeyinspace.rec.br" target="_blank" rel="noopener">monkeyinspace.rec.br</a>.</div>
     </div>
   </section>
 
@@ -398,6 +424,7 @@ escrita, remunerada e revogável. [Art. 4º]</pre></div>
         heroP:'A bilingual kit to draft, review, and negotiate music contracts. Every legal claim cites a verified source — or is marked as pending. No guesswork.',
         ctaStart:'Get started →', ctaDocs:'Read the docs',
         sn1:'Automated validation', sn2:'Placeholders only, no real data', sn3:'MIT License',
+        scTitle:'Kit status', scBadge:'All verified', sc1:'Legal sources', sc2:'Bilingual templates', sc3:'Pending/blocked', sc4:'Validation',
         p1:'PT/EN templates', p2:'verified jurisdictions', p3:'pending / blocked', p4:'continuous validation',
         k1:'Why use it', h2:'Less guesswork. <span class="soft">More traceability.</span>',
         h2p:'Music contracts involve copyright, splits, territory, AI, personal data, and multiple jurisdictions. The kit organizes this into templates, clauses, and verifiable sources.',
@@ -422,12 +449,12 @@ escrita, remunerada e revogável. [Art. 4º]</pre></div>
         t2t:'Privacy by default', t2d:'Placeholders only. Real contracts go in a gitignored folder.',
         t3t:'Truly bilingual', t3d:'PT-BR and EN with equivalent structure, not loose translation.',
         t4t:'Not legal advice', t4d:'Technical-legal starting point. Human review is required.',
-        kMs:'Behind the project', hMs:'Monkey In Space <span class="soft">Music Group.</span>',
-        pMs:'Indie Label Legal Kit was born from hands-on experience in the independent music routine — turned into an open tool for the community.',
-        ms1t:'Goiânia, Brazil', ms1d:'Monkey In Space Music Group has been active in the independent music market since 2018, in Goiânia (GO), working as a record label and music publisher.',
-        ms2t:'Label + Publisher', ms2d:'Operates as a music group with label and publishing arms, distributed by Virgin Music Group and administered by Universal Music Publishing Group.',
-        ms3t:'From the market to the community', ms3d:'The kit was originally created by Monkey In Space and evolved in v2 with maintenance and direction by <a href="https://github.com/uaigoiano-max">uaigoiano-max</a>, keeping focus on clarity, safety, and traceability.',
-        msSrc:'Source: <a href="https://www.monkeyinspace.rec.br" target="_blank" rel="noopener">monkeyinspace.rec.br</a> · public group information.',
+        kMs:'Behind the project', hMs:'Born in the market. <span class="soft">Open to the community.</span>',
+        pMs:'Indie Label Legal Kit came from hands-on experience in the independent music routine — turned into an open tool for the community.',
+        msEy:'Original creation', msDesc:'An independent music group active since 2018 in Goiânia, Brazil, operating as a record label and music publisher. The kit carries that practical experience in contracts, splits, releases, and day-to-day operations.',
+        msSite:'Visit website ↗', msMaint:'Maintenance: uaigoiano-max',
+        mf1k:'Active', mf1v:'Since 2018', mf2k:'Based in', mf2v:'Goiânia, GO — Brazil', mf3k:'Structure', mf3v:'Label + Publisher', mf4k:'Distribution', mf5k:'Publishing admin',
+        msSrc:'Source: public information at <a href="https://www.monkeyinspace.rec.br" target="_blank" rel="noopener">monkeyinspace.rec.br</a>.',
         k5:'Open source · MIT', h6:'Built for independent <span class="soft">music.</span>',
         ctaP:'Use, adapt, validate, and contribute. The kit is open for labels, artists, producers, and developers who want clearer contracts.',
         ctaRepo:'Open repository', foot:'Created by: Monkey In Space Music Group · Maintained by: uaigoiano-max'

@@ -7,7 +7,7 @@ O formato segue [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e o 
 ## [Unreleased]
 
 ### Added
-- GitHub Pages: landing page bilíngue redesenhada em `docs/index.html` (habilitada via `/docs`), com visual institucional/produto, métricas, tabela de templates, seção antes/depois, demo CLI, OG image e favicon.
+- GitHub Pages: landing page bilíngue redesenhada em `docs/index.html` (habilitada via `/docs`), com visual institucional/produto, métricas, status do kit, tabela de templates, seção antes/depois, painel Monkey In Space, demo CLI, OG image e favicon.
 - Exemplos antes/depois: `examples/before_after_nda.md` e `examples/before_after_beatmaker.md`.
 - Demo visual do CLI em GIF (`docs/assets/cli-demo.gif`) e badge de release nos READMEs.
 
