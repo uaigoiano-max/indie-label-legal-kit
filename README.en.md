@@ -148,9 +148,9 @@ flowchart LR
 
 ## Status and roadmap
 
-**Delivered (v2.3.0):** 18 PT/EN templates, 25 verified jurisdictions, validator + CI + tests, CLI MVP (`list/validate/check-sources`), docs/examples/governance.
+**Delivered (v2.3.0):** 18 PT/EN templates, 25 verified jurisdictions, validator + CI + tests, CLI MVP (`list/validate/check-sources`), GitHub Pages (landing page), docs/examples/governance.
 
-**Next steps:** deep legal detail for the 6 newly verified jurisdictions, clause-by-jurisdiction matrix, TypeScript/npm CLI, docs site, form panel with generation/validation/signature (LGPD/audit). Details in [`docs/ROADMAP.md`](docs/ROADMAP.md) and [`docs/PRODUCT_VISION.md`](docs/PRODUCT_VISION.md).
+**Next steps:** deep legal detail for the 6 newly verified jurisdictions, clause-by-jurisdiction matrix, TypeScript/npm CLI, evolve site into docs catalog/search, form panel with generation/validation/signature (LGPD/audit). Details in [`docs/ROADMAP.md`](docs/ROADMAP.md) and [`docs/PRODUCT_VISION.md`](docs/PRODUCT_VISION.md).
 
 ## Contributing and release
 

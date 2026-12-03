@@ -148,9 +148,9 @@ flowchart LR
 
 ## Status e roadmap
 
-**Entregue (v2.3.0):** 18 templates PT/EN, 25 jurisdições verificadas, validador + CI + testes, CLI MVP (`list/validate/check-sources`), docs/exemplos/governança.
+**Entregue (v2.3.0):** 18 templates PT/EN, 25 jurisdições verificadas, validador + CI + testes, CLI MVP (`list/validate/check-sources`), GitHub Pages (landing page), docs/exemplos/governança.
 
-**Próximos passos:** detalhamento jurídico fino das 6 jurisdições recém-verificadas, matriz por cláusula/jurisdição, CLI TypeScript/npm, site de docs, painel com formulário/validação/assinatura (LGPD/auditoria). Detalhes em [`docs/ROADMAP.md`](docs/ROADMAP.md) e [`docs/PRODUCT_VISION.md`](docs/PRODUCT_VISION.md).
+**Próximos passos:** detalhamento jurídico fino das 6 jurisdições recém-verificadas, matriz por cláusula/jurisdição, CLI TypeScript/npm, evoluir site para catálogo/busca de docs, painel com formulário/validação/assinatura (LGPD/auditoria). Detalhes em [`docs/ROADMAP.md`](docs/ROADMAP.md) e [`docs/PRODUCT_VISION.md`](docs/PRODUCT_VISION.md).
 
 ## Contribuir e release
 

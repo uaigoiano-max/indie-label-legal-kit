@@ -11,6 +11,7 @@
 - [x] Jurisdições desbloqueadas: MX, CO, KR, NG, ZA, IN movidas para `verified` com texto bruto e dispositivos-chave conferidos (25 verified / 0 pending / 0 blocked)
 - [x] Aprofundamento inicial das 6 jurisdições recém-verificadas nas sínteses/matriz (com `[pending]` para detalhes ainda não conferidos)
 - [x] CLI MVP Node.js sem dependências (`scripts/kit_cli.mjs`: `list`, `validate`, `check-sources`)
+- [x] GitHub Pages com landing page bilíngue (`docs/index.html`)
 
 ## Next
 - [ ] Detalhamento jurídico aprofundado das 6 jurisdições recém-verificadas (exceções, conexos, cessão detalhada, consolidações/emendas vigentes)
@@ -18,7 +19,7 @@
 - [ ] Matriz de jurisdição por cláusula (o que pode ser afirmado por país/fonte)
 - [ ] Mais exemplos anonimizados por cenário e por público
 - [ ] Evoluir CLI para TypeScript (pacote npm): `validate`, `list`, `check-sources`, saída JSON
-- [ ] Site estático de docs/catalogo (Fase 2 da visão de produto)
+- [ ] Evoluir site para catálogo/busca de docs (Fase 2 da visão de produto)
 
 ## Later
 - [ ] Cobertura adicional de jurisdições com fontes oficiais verificadas
