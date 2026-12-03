@@ -132,6 +132,12 @@
     .cmd{display:block;margin-top:12px;font-family:var(--mono);font-size:.76rem;background:var(--bg);border:1px solid var(--line);padding:11px 13px;color:var(--ink);overflow-x:auto}
     .sec.alt .cmd{background:var(--bg-alt)}
 
+    /* flow */
+    .flow-diagram{border:1px solid var(--line);background:var(--bg-alt);overflow-x:auto;box-shadow:var(--shadow)}
+    .flow-diagram svg{display:block;width:100%;min-width:720px;height:auto}
+    .flow-node{transition:transform .2s}
+    .flow-node:hover{filter:brightness(.98)}
+
     /* monkey in space */
     .ms-panel{display:grid;grid-template-columns:1.2fr .8fr;border:1px solid var(--line);background:var(--bg-alt);box-shadow:var(--shadow)}
     .ms-main{padding:36px;border-right:1px solid var(--line)}
@@ -227,9 +233,9 @@
       </div>
 
       <div class="proof-bar">
-        <div class="proof"><strong>18</strong><small data-i18n="p1">templates PT/EN</small></div>
-        <div class="proof"><strong>25</strong><small data-i18n="p2">jurisdições verificadas</small></div>
-        <div class="proof"><strong>0</strong><small data-i18n="p3">pending / blocked</small></div>
+        <div class="proof"><strong data-count="18">0</strong><small data-i18n="p1">templates PT/EN</small></div>
+        <div class="proof"><strong data-count="25">0</strong><small data-i18n="p2">jurisdições verificadas</small></div>
+        <div class="proof"><strong data-count="0" data-suffix=" ✓">0</strong><small data-i18n="p3">pending / blocked</small></div>
         <div class="proof"><strong>CI+CLI</strong><small data-i18n="p4">validação contínua</small></div>
       </div>
     </div>
@@ -265,6 +271,48 @@
   </section>
 
   <section class="sec alt">
+    <div class="w">
+      <div class="intro r">
+        <div>
+          <div class="kicker" data-i18n="kFlow">Fluxo verificado</div>
+          <h2 data-i18n="hFlow">Cada cláusula passa <span class="soft">por verificação.</span></h2>
+        </div>
+        <p class="lead" data-i18n="pFlow">O kit não gera texto jurídico no escuro. O fluxo obriga a identificar contexto, consultar fonte verificada e marcar pendências antes de entregar.</p>
+      </div>
+      <div class="flow-diagram r" aria-label="Diagrama de fluxo do kit">
+        <svg viewBox="0 0 1100 180" xmlns="http://www.w3.org/2000/svg" role="img">
+          <defs>
+            <linearGradient id="fg" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="#1A56DB" stop-opacity=".15"/>
+              <stop offset="100%" stop-color="#1A56DB" stop-opacity=".02"/>
+            </linearGradient>
+            <marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="#9AA3B2"/></marker>
+          </defs>
+          <rect x="0" y="0" width="1100" height="180" fill="url(#fg)" rx="0"/>
+          <!-- connectors -->
+          <line x1="160" y1="90" x2="240" y2="90" stroke="#9AA3B2" stroke-width="1.5" marker-end="url(#arr)"/>
+          <line x1="400" y1="90" x2="480" y2="90" stroke="#9AA3B2" stroke-width="1.5" marker-end="url(#arr)"/>
+          <line x1="640" y1="90" x2="690" y2="90" stroke="#9AA3B2" stroke-width="1.5" marker-end="url(#arr)"/>
+          <line x1="760" y1="60" x2="840" y2="45" stroke="#1A7A4C" stroke-width="1.5" marker-end="url(#arr)"/>
+          <line x1="760" y1="120" x2="840" y2="135" stroke="#B45309" stroke-width="1.5" marker-end="url(#arr)"/>
+          <line x1="1000" y1="45" x2="1030" y2="70" stroke="#9AA3B2" stroke-width="1.5" marker-end="url(#arr)"/>
+          <line x1="1000" y1="135" x2="1030" y2="110" stroke="#9AA3B2" stroke-width="1.5" marker-end="url(#arr)"/>
+          <!-- nodes -->
+          <g class="flow-node"><rect x="20" y="55" width="140" height="70" fill="#FCFCFA" stroke="#DEDDD7"/><text x="90" y="85" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11" fill="#78786F">01</text><text x="90" y="104" text-anchor="middle" font-family="Bricolage Grotesque, sans-serif" font-size="13" font-weight="600" fill="#161616">Pedido</text></g>
+          <g class="flow-node"><rect x="240" y="55" width="160" height="70" fill="#FCFCFA" stroke="#DEDDD7"/><text x="320" y="85" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11" fill="#78786F">02</text><text x="320" y="104" text-anchor="middle" font-family="Bricolage Grotesque, sans-serif" font-size="13" font-weight="600" fill="#161616">Template + cláusulas</text></g>
+          <g class="flow-node"><rect x="480" y="55" width="160" height="70" fill="#FCFCFA" stroke="#DEDDD7"/><text x="560" y="85" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11" fill="#78786F">03</text><text x="560" y="104" text-anchor="middle" font-family="Bricolage Grotesque, sans-serif" font-size="13" font-weight="600" fill="#161616">Fonte verificada?</text></g>
+          <g class="flow-node"><polygon points="725,90 760,55 795,90 760,125" fill="#EAF1FF" stroke="#1A56DB"/></g>
+          <g class="flow-node"><rect x="840" y="20" width="160" height="50" fill="#EAF5EF" stroke="#1A7A4C"/><text x="920" y="42" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" fill="#1A7A4C">VERIFIED</text><text x="920" y="58" text-anchor="middle" font-family="Bricolage Grotesque, sans-serif" font-size="12" font-weight="600" fill="#161616">Citar dispositivo</text></g>
+          <g class="flow-node"><rect x="840" y="110" width="160" height="50" fill="#FFF6E8" stroke="#B45309"/><text x="920" y="132" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" fill="#B45309">PENDING</text><text x="920" y="148" text-anchor="middle" font-family="Bricolage Grotesque, sans-serif" font-size="12" font-weight="600" fill="#161616">Marcar [pending]</text></g>
+          <g class="flow-node"><rect x="1030" y="60" width="60" height="60" fill="#161616" stroke="#161616"/><text x="1060" y="87" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" fill="#F7F6F2">OK</text><text x="1060" y="102" text-anchor="middle" font-family="Bricolage Grotesque, sans-serif" font-size="10" fill="#F7F6F2">Entrega</text></g>
+          <!-- animated pulse -->
+          <circle r="4" fill="#1A56DB"><animateMotion dur="4s" repeatCount="indefinite" path="M90,90 L320,90 L560,90 L725,90 L760,60 L920,45 L1060,75"/><animate attributeName="opacity" values="0;1;1;0" dur="4s" repeatCount="indefinite"/></circle>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
     <div class="w">
       <div class="intro r">
         <div>
@@ -431,6 +479,7 @@ escrita, remunerada e revogável. [Art. 4º]</pre></div>
         f1t:'Source before clause', f1d:'Relevant rules point to <code>sources_manifest.json</code> and summaries in <code>public_official/</code>. Anything unverified is marked <code>[pending]</code>.',
         f2t:'The real music cycle', f2d:'From beat to stage: artist, publishing, distribution, sync, NDA, split, sample, merch, featuring, and work for hire — in PT and EN with equivalent structure.',
         f3t:'Validation that matters', f3d:'Python validator, tests, CI, and CLI MVP. The kit doesn’t “look right” — it fails when structure, version, or legal base drift.',
+        kFlow:'Verified flow', hFlow:'Every clause goes <span class="soft">through verification.</span>', pFlow:'The kit does not generate legal text in the dark. The flow requires context, verified source checks, and pending markers before delivery.',
         k2:'Coverage', h3:'18 templates <span class="soft">ready to adapt.</span>',
         h3p:'All bilingual, with canonical frontmatter, placeholders, and checklists. A starting point — review by a licensed attorney is required before signing.',
         th1:'Template', th2:'Focus', moreTpl:'+ 12 more', moreDesc:'NDA, split, sync, merch, featuring, distribution...',
@@ -471,6 +520,15 @@ escrita, remunerada e revogável. [Art. 4º]</pre></div>
     });
     const obs=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('v');obs.unobserve(e.target)}})},{threshold:.1});
     document.querySelectorAll('.r').forEach(el=>obs.observe(el));
+    // count-up
+    const ease=t=>1-Math.pow(1-t,3);
+    const counters=document.querySelectorAll('[data-count]');
+    const cobs=new IntersectionObserver(es=>{es.forEach(e=>{if(!e.isIntersecting) return; const el=e.target; cobs.unobserve(el);
+      const end=+el.dataset.count, suf=el.dataset.suffix||''; const dur=900; const t0=performance.now();
+      const tick=now=>{const p=Math.min((now-t0)/dur,1); el.textContent=Math.round(end*ease(p))+suf; if(p<1) requestAnimationFrame(tick);};
+      requestAnimationFrame(tick);
+    })},{threshold:.6});
+    counters.forEach(c=>cobs.observe(c));
   </script>
 </body>
 </html>
