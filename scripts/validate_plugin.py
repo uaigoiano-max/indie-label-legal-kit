@@ -2,6 +2,7 @@
 """Validate Indie Label Legal Kit structure and frontmatter."""
 from __future__ import annotations
 
+import argparse
 import json
 import re
 from pathlib import Path
@@ -31,6 +32,9 @@ FORBIDDEN = ["Goiânia/GO", "CPF 000", "CNPJ 00.000.000/0001-00"]
 FRONTMATTER_RE = re.compile(r"^---\n(.*?)\n---\n", re.DOTALL)
 LINK_RE = re.compile(r"\[[^\]]+\]\(([^)]+)\)")
 VARIANT_SUFFIXES = ("_aggressive.md", "_balanced.md", "_friendly.md")
+CITATION_CUE_RE = re.compile(r"\b(Art\.?|Artigo|§|Seção|Section|Lei\s+\d|Law\s+\d|17 U\.S\.C\.|CDPA|CPI|TRLPI|LGPD)\b", re.IGNORECASE)
+CITATION_RE = re.compile(r"\[[^\]]+\]")
+PENDING_RE = re.compile(r"\[pending[^\]]*\]", re.IGNORECASE)
 
 
 def load_schema() -> dict:
@@ -84,16 +88,14 @@ def validate_frontmatter(data: dict, schema: dict, path: Path, errors: list[str]
         val = data[key]
         if "enum" in rule and val not in rule["enum"]:
             errors.append(f"{path}: '{key}' must be one of {rule['enum']}")
-        if rule.get("type") == "array":
-            if not isinstance(val, list):
-                errors.append(f"{path}: '{key}' must be array")
+        if rule.get("type") == "array" and not isinstance(val, list):
+            errors.append(f"{path}: '{key}' must be array")
         if rule.get("type") == "boolean" and not isinstance(val, bool):
             errors.append(f"{path}: '{key}' must be boolean")
         if rule.get("type") == "string" and not isinstance(val, str):
             errors.append(f"{path}: '{key}' must be string")
-        if "pattern" in rule and isinstance(val, str):
-            if not re.match(rule["pattern"], val):
-                errors.append(f"{path}: '{key}' does not match pattern {rule['pattern']}")
+        if "pattern" in rule and isinstance(val, str) and not re.match(rule["pattern"], val):
+            errors.append(f"{path}: '{key}' does not match pattern {rule['pattern']}")
     if data.get("placeholders_only") is False:
         errors.append(f"{path}: placeholders_only must be true")
     if data.get("requires_professional_review") is False:
@@ -141,8 +143,33 @@ def validate_bilingual_pairs(errors: list[str]) -> None:
             errors.append(f"{p}: missing PT mirror templates/{p.name}")
 
 
+def validate_citation_warnings(warnings: list[str]) -> None:
+    for d in FRONTMATTER_DIRS:
+        for md in sorted(d.rglob("*.md")):
+            text = md.read_text(encoding="utf-8", errors="ignore")
+            in_fm = text.startswith("---\n")
+            fm_done = not in_fm
+            for i, line in enumerate(text.splitlines(), start=1):
+                if in_fm and not fm_done:
+                    if i > 1 and line.strip() == "---":
+                        fm_done = True
+                    continue
+                if not CITATION_CUE_RE.search(line):
+                    continue
+                if CITATION_RE.search(line) or PENDING_RE.search(line):
+                    continue
+                if line.lstrip().startswith("#"):
+                    continue
+                warnings.append(f"{md}:{i}: possible legal assertion without citation/[pending]")
+
+
 def main() -> int:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--strict", action="store_true", help="Fail on warnings")
+    args = parser.parse_args()
+
     errors: list[str] = []
+    warnings: list[str] = []
     for p in REQUIRED:
         if not p.exists():
             errors.append(f"missing required file: {p}")
@@ -165,6 +192,7 @@ def main() -> int:
 
     validate_markdown_links(errors)
     validate_bilingual_pairs(errors)
+    validate_citation_warnings(warnings)
 
     for jf in [
         ROOT / "indie-label-legal-kit/.claude-plugin/marketplace.json",
@@ -176,10 +204,20 @@ def main() -> int:
         except Exception as e:
             errors.append(f"{jf}: invalid JSON ({e})")
 
+    if warnings:
+        print(f"WARNINGS ({len(warnings)})")
+        for w in warnings[:80]:
+            print(f"- {w}")
+        if len(warnings) > 80:
+            print(f"- ... {len(warnings)-80} more")
+
     if errors:
         print(f"VALIDATION FAILED ({len(errors)} issues)")
         for e in errors:
             print(f"- {e}")
+        return 1
+    if args.strict and warnings:
+        print("VALIDATION FAILED (strict warnings)")
         return 1
     print("VALIDATION OK")
     return 0

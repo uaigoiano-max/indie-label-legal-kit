@@ -2,6 +2,16 @@
 
 Todas as mudanças relevantes deste projeto serão documentadas aqui.
 
+## [Unreleased]
+
+### Added
+- GitHub Sponsors funding (`.github/FUNDING.yml`) and sponsor badges in READMEs.
+- `CODE_OF_CONDUCT.md`, issue templates, and PR template.
+- EN mirrors for artist agreement posture variants (`aggressive`, `balanced`, `friendly`).
+- Validator warnings for possible legal assertions without citation/`[pending]` and `--strict` mode.
+- Unit tests for `scripts/validate_plugin.py` (`tests/test_validate_plugin.py`).
+- `docs/ROADMAP.md`, `docs/USE_CASES.md`, additional anonymized example (`examples/sync_license_example.md`), and Mermaid flow in READMEs.
+
 ## [2.0.0] - 2026-12-03
 
 ### Added

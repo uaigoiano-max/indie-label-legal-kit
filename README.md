@@ -11,6 +11,7 @@ Contratos • Cláusulas • Agentes de IA • Base legal verificada • Valida�
 ![PT-BR](https://img.shields.io/badge/idioma-PT--BR-009c3b)
 ![EN](https://img.shields.io/badge/lang-EN-0A7EA4)
 ![License](https://img.shields.io/badge/license-MIT-2E7D32)
+[![Sponsor](https://img.shields.io/badge/sponsor-GitHub%20Sponsors-ea4aaa?logo=github-sponsors)](https://github.com/sponsors/uaigoiano-max)
 
 <br/>
 
@@ -28,6 +29,21 @@ Contratos • Cláusulas • Agentes de IA • Base legal verificada • Valida�
 O **Indie Label Legal Kit** é um kit open-source para criar, revisar e negociar contratos da indústria musical com mais clareza, segurança e consistência. Ele funciona como **skill/agente de IA** e como base estruturada de templates, cláusulas e referências verificadas.
 
 A regra central da v2 é simples: **não inventar regra jurídica**. Toda afirmação legal relevante deve apontar para fonte verificada ou ser marcada como `[pending]`.
+
+## Fluxo do kit
+
+```mermaid
+flowchart LR
+    A[Pedido do usuário] --> B[Identificar parte, jurisdição e postura]
+    B --> C[Selecionar template + cláusulas]
+    C --> D[Consultar base verificada / manifest]
+    D --> E{Fonte verificada?}
+    E -->|Sim| F[Citar dispositivo exato]
+    E -->|Não| G[Marcar pending]
+    F --> H[Gerar contrato / análise]
+    G --> H
+    H --> I[Checklist + aviso de revisão jurídica]
+```
 
 ## Quick start
 
@@ -97,10 +113,13 @@ python scripts/validate_plugin.py
 - Não inventa jurisprudência, prazo, percentual, tributo ou regra local sem fonte verificada.
 - Não deve ser usado com dados pessoais reais em rascunhos públicos ou exemplos.
 
-## Exemplos
+## Exemplos e documentação
 
 - [`examples/artist_contract_example.md`](examples/artist_contract_example.md) — trecho fictício de contrato com placeholders.
 - [`examples/contract_review_example.md`](examples/contract_review_example.md) — análise fictícia de risco com severidade e correção.
+- [`examples/sync_license_example.md`](examples/sync_license_example.md) — licença de sincronização fictícia com escopo limitado.
+- [`docs/USE_CASES.md`](docs/USE_CASES.md) — casos de uso por público.
+- [`docs/ROADMAP.md`](docs/ROADMAP.md) — roadmap público.
 
 ## Estrutura do projeto
 

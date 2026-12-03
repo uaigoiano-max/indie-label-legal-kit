@@ -11,6 +11,7 @@ Contracts • Clauses • AI Agents • Verified legal knowledge base • Automa
 ![PT-BR](https://img.shields.io/badge/lang-PT--BR-009c3b)
 ![EN](https://img.shields.io/badge/language-EN-0A7EA4)
 ![License](https://img.shields.io/badge/license-MIT-2E7D32)
+[![Sponsor](https://img.shields.io/badge/sponsor-GitHub%20Sponsors-ea4aaa?logo=github-sponsors)](https://github.com/sponsors/uaigoiano-max)
 
 <br/>
 
@@ -28,6 +29,21 @@ Contracts • Clauses • AI Agents • Verified legal knowledge base • Automa
 **Indie Label Legal Kit** is an open-source toolkit for drafting, reviewing, and negotiating music-industry contracts with more clarity, safety, and consistency. It works as an **AI skill/agent** and as a structured base of templates, clauses, and verified references.
 
 The core v2 rule is simple: **do not hallucinate legal rules**. Every relevant legal statement must point to a verified source or be marked as `[pending]`.
+
+## Kit flow
+
+```mermaid
+flowchart LR
+    A[User request] --> B[Identify party, jurisdiction, posture]
+    B --> C[Select template + clauses]
+    C --> D[Consult verified base / manifest]
+    D --> E{Verified source?}
+    E -->|Yes| F[Cite exact provision]
+    E -->|No| G[Mark pending]
+    F --> H[Generate contract / review]
+    G --> H
+    H --> I[Checklist + legal review notice]
+```
 
 ## Quick start
 
@@ -97,10 +113,13 @@ python scripts/validate_plugin.py
 - It does not invent case law, deadlines, percentages, taxes, or local rules without a verified source.
 - It should not be used with real personal data in public drafts or examples.
 
-## Examples
+## Examples and docs
 
 - [`examples/artist_contract_example.md`](examples/artist_contract_example.md) — fictional contract excerpt with placeholders.
 - [`examples/contract_review_example.md`](examples/contract_review_example.md) — fictional risk review with severity and fixes.
+- [`examples/sync_license_example.md`](examples/sync_license_example.md) — fictional sync licence with limited scope.
+- [`docs/USE_CASES.md`](docs/USE_CASES.md) — use cases by audience.
+- [`docs/ROADMAP.md`](docs/ROADMAP.md) — public roadmap.
 
 ## Project structure
 
