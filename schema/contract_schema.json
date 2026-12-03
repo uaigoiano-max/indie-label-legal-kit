@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/uaigoiano-max/indie-label-legal-kit/schema/contract_schema.json",
+  "$id": "https://github.com/monkeyinspace-tech/indie-label-legal-kit/schema/contract_schema.json",
   "title": "Indie Label Legal Kit Document Frontmatter",
   "type": "object",
   "additionalProperties": true,

@@ -14,6 +14,7 @@ O formato segue [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e o 
 ### Changed
 - Topics do repositório atualizados para descoberta (contracts, legal-tech, open-source, indie-music, etc.).
 - READMEs com links para Site, exemplos antes/depois e demo visual.
+- Referências de repositório preparadas para transferência para `monkeyinspace-tech/indie-label-legal-kit` (READMEs, docs/site, CITATION, schema, changelog).
 
 ## [2.3.0] - 2026-12-03
 
@@ -88,9 +89,9 @@ O formato segue [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e o 
 - Proibição de dados pessoais reais em templates/exemplos.
 - Guardrails para direitos morais, IA/imagem/voz e LGPD.
 
-[Unreleased]: https://github.com/uaigoiano-max/indie-label-legal-kit/compare/v2.3.0...HEAD
-[2.3.0]: https://github.com/uaigoiano-max/indie-label-legal-kit/compare/v2.2.1...v2.3.0
-[2.2.1]: https://github.com/uaigoiano-max/indie-label-legal-kit/compare/v2.2.0...v2.2.1
-[2.2.0]: https://github.com/uaigoiano-max/indie-label-legal-kit/compare/v2.1.0...v2.2.0
-[2.1.0]: https://github.com/uaigoiano-max/indie-label-legal-kit/compare/v2.0.0...v2.1.0
-[2.0.0]: https://github.com/uaigoiano-max/indie-label-legal-kit/releases/tag/v2.0.0
+[Unreleased]: https://github.com/monkeyinspace-tech/indie-label-legal-kit/compare/v2.3.0...HEAD
+[2.3.0]: https://github.com/monkeyinspace-tech/indie-label-legal-kit/compare/v2.2.1...v2.3.0
+[2.2.1]: https://github.com/monkeyinspace-tech/indie-label-legal-kit/compare/v2.2.0...v2.2.1
+[2.2.0]: https://github.com/monkeyinspace-tech/indie-label-legal-kit/compare/v2.1.0...v2.2.0
+[2.1.0]: https://github.com/monkeyinspace-tech/indie-label-legal-kit/compare/v2.0.0...v2.1.0
+[2.0.0]: https://github.com/monkeyinspace-tech/indie-label-legal-kit/releases/tag/v2.0.0

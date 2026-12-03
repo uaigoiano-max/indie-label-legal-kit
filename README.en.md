@@ -6,14 +6,14 @@
 
 Templates • Clauses • Verified legal base • Validation • AI agent
 
-[![Validate Plugin](https://github.com/uaigoiano-max/indie-label-legal-kit/actions/workflows/validate-plugin.yml/badge.svg)](https://github.com/uaigoiano-max/indie-label-legal-kit/actions/workflows/validate-plugin.yml)
+[![Validate Plugin](https://github.com/monkeyinspace-tech/indie-label-legal-kit/actions/workflows/validate-plugin.yml/badge.svg)](https://github.com/monkeyinspace-tech/indie-label-legal-kit/actions/workflows/validate-plugin.yml)
 ![Version](https://img.shields.io/badge/version-2.3.0-111827)
-![Release](https://img.shields.io/github/v/release/uaigoiano-max/indie-label-legal-kit?display_name=tag)
+![Release](https://img.shields.io/github/v/release/monkeyinspace-tech/indie-label-legal-kit?display_name=tag)
 ![Templates](https://img.shields.io/badge/templates-18_PT%2FEN-0A7EA4)
 ![Jurisdictions](https://img.shields.io/badge/jurisdictions-25_verified-2E7D32)
 ![License](https://img.shields.io/badge/license-MIT-2E7D32)
 
-**[English](#overview)** · **[Português](README.md)** · **[Site](https://uaigoiano-max.github.io/indie-label-legal-kit/)** · **[Changelog](CHANGELOG.md)** · **[Roadmap](docs/ROADMAP.md)**
+**[English](#overview)** · **[Português](README.md)** · **[Site](https://monkeyinspace-tech.github.io/indie-label-legal-kit/)** · **[Changelog](CHANGELOG.md)** · **[Roadmap](docs/ROADMAP.md)**
 
 </div>
 
@@ -68,7 +68,7 @@ Templates • Clauses • Verified legal base • Validation • AI agent
 
 ### 1) Use as a plugin (Claude Code)
 ```text
-/plugin marketplace add uaigoiano-max/indie-label-legal-kit
+/plugin marketplace add monkeyinspace-tech/indie-label-legal-kit
 /plugin install indie-label-legal-kit@indie-label-legal-kit
 ```
 

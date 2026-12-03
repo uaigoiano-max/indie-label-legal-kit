@@ -6,14 +6,14 @@
 
 Templates • Cláusulas • Base legal verificada • Validação • Agente de IA
 
-[![Validate Plugin](https://github.com/uaigoiano-max/indie-label-legal-kit/actions/workflows/validate-plugin.yml/badge.svg)](https://github.com/uaigoiano-max/indie-label-legal-kit/actions/workflows/validate-plugin.yml)
+[![Validate Plugin](https://github.com/monkeyinspace-tech/indie-label-legal-kit/actions/workflows/validate-plugin.yml/badge.svg)](https://github.com/monkeyinspace-tech/indie-label-legal-kit/actions/workflows/validate-plugin.yml)
 ![Version](https://img.shields.io/badge/version-2.3.0-111827)
-![Release](https://img.shields.io/github/v/release/uaigoiano-max/indie-label-legal-kit?display_name=tag)
+![Release](https://img.shields.io/github/v/release/monkeyinspace-tech/indie-label-legal-kit?display_name=tag)
 ![Templates](https://img.shields.io/badge/templates-18_PT%2FEN-0A7EA4)
 ![Jurisdictions](https://img.shields.io/badge/jurisdições-25_verified-2E7D32)
 ![License](https://img.shields.io/badge/license-MIT-2E7D32)
 
-**[Português](#visão-geral)** · **[English](README.en.md)** · **[Site](https://uaigoiano-max.github.io/indie-label-legal-kit/)** · **[Changelog](CHANGELOG.md)** · **[Roadmap](docs/ROADMAP.md)**
+**[Português](#visão-geral)** · **[English](README.en.md)** · **[Site](https://monkeyinspace-tech.github.io/indie-label-legal-kit/)** · **[Changelog](CHANGELOG.md)** · **[Roadmap](docs/ROADMAP.md)**
 
 </div>
 
@@ -68,7 +68,7 @@ O **Indie Label Legal Kit** é um kit open-source para redigir, revisar e negoci
 
 ### 1) Usar como plugin (Claude Code)
 ```text
-/plugin marketplace add uaigoiano-max/indie-label-legal-kit
+/plugin marketplace add monkeyinspace-tech/indie-label-legal-kit
 /plugin install indie-label-legal-kit@indie-label-legal-kit
 ```
 
