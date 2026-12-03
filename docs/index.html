@@ -3,137 +3,276 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Indie Label Legal Kit</title>
-  <meta name="description" content="Kit jurídico bilíngue open-source para a indústria musical: templates, cláusulas, base legal verificada e validação automatizada." />
+  <title>Indie Label Legal Kit — contratos musicais com base verificada</title>
+  <meta name="description" content="Kit open-source bilíngue para contratos da música independente: 18 templates PT/EN, 25 jurisdições verificadas, validação automatizada e regra anti-alucinação." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Sans:wght@400;500;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
   <style>
-    :root { --bg:#0b1020; --card:#121a30; --text:#e8edf7; --muted:#aab6cf; --accent:#5eead4; --accent2:#60a5fa; --border:#22304f; }
-    *{box-sizing:border-box} body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:linear-gradient(180deg,#0b1020,#0e1630 50%,#0b1020);color:var(--text);line-height:1.55}
-    a{color:var(--accent2);text-decoration:none} a:hover{text-decoration:underline}
-    .wrap{max-width:1100px;margin:0 auto;padding:24px}
-    .nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:8px 0 24px}
-    .brand{font-weight:700;letter-spacing:.2px} .brand span{color:var(--accent)}
-    .btn{display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border-radius:10px;border:1px solid var(--border);background:#18233f;color:var(--text);font-weight:600}
-    .btn.primary{background:linear-gradient(135deg,#1d4ed8,#0f766e);border-color:transparent}
-    .btn:hover{text-decoration:none;filter:brightness(1.06)}
-    .hero{padding:40px 0 28px;display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:center}
-    h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.1;margin:0 0 14px} h1 .grad{background:linear-gradient(135deg,#93c5fd,#5eead4);-webkit-background-clip:text;background-clip:text;color:transparent}
-    .lead{font-size:1.1rem;color:var(--muted);max-width:62ch}
-    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
-    .card{background:rgba(18,26,48,.85);border:1px solid var(--border);border-radius:16px;padding:20px;backdrop-filter:blur(4px)}
-    .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px}
-    .stat{padding:14px;border:1px solid var(--border);border-radius:12px;background:#101935;text-align:center}
-    .stat b{display:block;font-size:1.5rem;color:var(--accent)} .stat small{color:var(--muted)}
-    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:26px 0}
-    h2{font-size:1.6rem;margin:34px 0 10px} p,li{color:var(--muted)}
-    .tag{display:inline-block;padding:2px 8px;border-radius:999px;background:#132043;border:1px solid var(--border);font-size:.78rem;color:#c7d7f5;margin-right:6px}
-    pre{margin:0;padding:14px;background:#0a1226;border:1px solid var(--border);border-radius:12px;overflow:auto;color:#dbeafe;font-size:.9rem}
-    .list{margin:0;padding-left:18px} .list li{margin:6px 0}
-    .footer{margin:40px 0 16px;padding-top:20px;border-top:1px solid var(--border);color:var(--muted);font-size:.92rem;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-    .notice{font-size:.92rem;color:#fde68a;background:#2a2410;border:1px solid #5a4a1a;padding:12px 14px;border-radius:12px;margin:18px 0}
-    .lang{cursor:pointer}
-    @media (max-width:900px){.hero{grid-template-columns:1fr}.grid,.stats{grid-template-columns:1fr 1fr}}
-    @media (max-width:560px){.grid,.stats{grid-template-columns:1fr}.nav{flex-direction:column;align-items:flex-start}}
+    :root{
+      --bg:#12110f; --bg2:#191714; --paper:#1e1b17; --ink:#f2ede3; --muted:#b5ada1; --dim:#7d766d;
+      --lime:#c6f25e; --coral:#ff7a59; --line:#2e2923; --line2:#3a342c;
+      --serif:'Instrument Serif', Georgia, serif;
+      --sans:'DM Sans', system-ui, sans-serif;
+      --mono:'DM Mono', Consolas, monospace;
+      --radius:2px;
+    }
+    *,*::before,*::after{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.6;overflow-x:hidden}
+    body::before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.035;background-image:repeating-linear-gradient(0deg,transparent,transparent 2px,#fff 2px,#fff 3px);mix-blend-mode:overlay}
+    a{color:var(--lime);text-decoration:none} a:hover{text-decoration:underline;text-underline-offset:3px}
+    img{max-width:100%;height:auto;display:block}
+    .wrap{width:min(1180px,calc(100% - 48px));margin:0 auto}
+    .topbar{position:sticky;top:0;z-index:30;background:rgba(18,17,15,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+    .topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+    .brand{font-family:var(--mono);font-size:.82rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink);display:flex;gap:10px;align-items:center}
+    .brand i{display:inline-block;width:10px;height:10px;background:var(--lime);border-radius:50%;box-shadow:0 0 0 4px rgba(198,242,94,.12)}
+    .nav{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+    .btn{font-family:var(--mono);font-size:.78rem;letter-spacing:.02em;padding:10px 14px;border:1px solid var(--line2);background:transparent;color:var(--ink);cursor:pointer;transition:transform .15s,border-color .15s,background .15s}
+    .btn:hover{border-color:var(--muted);text-decoration:none;transform:translateY(-1px)}
+    .btn.primary{background:var(--lime);color:#14130e;border-color:var(--lime);font-weight:500}
+    .btn.primary:hover{filter:brightness(.96)}
+    .hero{padding:72px 0 40px;border-bottom:1px solid var(--line);position:relative}
+    .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:end}
+    .eyebrow{font-family:var(--mono);font-size:.75rem;color:var(--lime);letter-spacing:.12em;text-transform:uppercase;margin-bottom:18px;display:flex;align-items:center;gap:10px}
+    .eyebrow::before{content:"";width:28px;height:1px;background:var(--lime)}
+    h1{font-family:var(--serif);font-weight:400;font-size:clamp(3rem,7vw,6.2rem);line-height:.92;letter-spacing:-.03em;margin:0 0 24px;max-width:11ch}
+    h1 em{font-style:italic;color:var(--lime)}
+    .lead{font-size:1.08rem;color:var(--muted);max-width:58ch;margin:0 0 28px}
+    .hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:28px}
+    .proof{display:flex;gap:24px;flex-wrap:wrap;padding-top:20px;border-top:1px solid var(--line);font-family:var(--mono);font-size:.75rem;color:var(--muted)}
+    .proof strong{display:block;font-size:1.35rem;font-family:var(--serif);font-weight:400;color:var(--ink);letter-spacing:0;margin-bottom:2px}
+    .signal{background:var(--paper);border:1px solid var(--line2);padding:22px;position:relative}
+    .signal::after{content:"VERIFIED";position:absolute;top:14px;right:14px;font-family:var(--mono);font-size:.62rem;letter-spacing:.14em;color:#14130e;background:var(--lime);padding:4px 7px}
+    .signal h3{font-family:var(--mono);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:0 0 16px;font-weight:500}
+    .signal-row{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid var(--line);font-size:.88rem}
+    .signal-row:last-child{border-bottom:0;padding-bottom:0}
+    .signal-row span{color:var(--muted)} .signal-row b{font-weight:500;color:var(--ink);text-align:right}
+    .signal-row b.ok{color:var(--lime)}
+    .cli{margin-top:16px;border:1px solid var(--line);background:#0d0c0a}
+    .cli img{width:100%;height:auto}
+    section{padding:64px 0;border-bottom:1px solid var(--line)}
+    .section-head{display:grid;grid-template-columns:200px 1fr;gap:24px;margin-bottom:34px}
+    .kicker{font-family:var(--mono);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--dim);padding-top:8px}
+    h2{font-family:var(--serif);font-weight:400;font-size:clamp(2rem,4vw,3.5rem);line-height:1;margin:0;letter-spacing:-.02em}
+    h2 em{font-style:italic;color:var(--muted)}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+    .card{background:var(--bg);padding:28px}
+    .card .n{font-family:var(--mono);font-size:.72rem;color:var(--lime);margin-bottom:18px;display:block}
+    .card h3{font-size:1rem;margin:0 0 10px;font-weight:700;letter-spacing:-.01em}
+    .card p{margin:0;color:var(--muted);font-size:.94rem}
+    .template-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:0;border:1px solid var(--line)}
+    .tmpl{padding:14px 18px;border-bottom:1px solid var(--line);border-right:1px solid var(--line);display:flex;justify-content:space-between;gap:12px;font-size:.9rem}
+    .tmpl:nth-child(2n){border-right:0}
+    .tmpl span{color:var(--muted);font-family:var(--mono);font-size:.72rem;white-space:nowrap}
+    .band{background:var(--bg2)}
+    .split{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+    .codeblock{background:#0d0c0a;border:1px solid var(--line2);padding:20px;overflow:auto}
+    .codeblock code, .codeblock pre{font-family:var(--mono);font-size:.82rem;color:#d7d0c4;margin:0;white-space:pre}
+    .codeblock .cm{color:var(--dim)} .codeblock .ok{color:var(--lime)} .codeblock .cmd{color:var(--coral)}
+    .steps{list-style:none;margin:0;padding:0;counter-reset:s}
+    .steps li{counter-increment:s;padding:18px 0 18px 52px;border-bottom:1px solid var(--line);position:relative;color:var(--muted)}
+    .steps li::before{content:"0" counter(s);position:absolute;left:0;top:18px;font-family:var(--mono);font-size:.75rem;color:var(--lime)}
+    .steps li strong{color:var(--ink);display:block;margin-bottom:4px}
+    .quote{font-family:var(--serif);font-size:clamp(1.5rem,3vw,2.4rem);line-height:1.25;max-width:18ch;margin:0}
+    .quote em{font-style:italic;color:var(--lime)}
+    .notice{margin-top:28px;padding:16px 18px;border-left:2px solid var(--coral);background:rgba(255,122,89,.06);color:var(--muted);font-size:.9rem}
+    .notice strong{color:var(--ink)}
+    .cta{padding:72px 0;text-align:center;border-bottom:0}
+    .cta h2{max-width:14ch;margin:0 auto 20px}
+    .cta p{color:var(--muted);max-width:52ch;margin:0 auto 28px}
+    .cta .hero-actions{justify-content:center}
+    footer{padding:28px 0 40px;border-top:1px solid var(--line);font-family:var(--mono);font-size:.72rem;color:var(--dim);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+    footer a{color:var(--muted)}
+    .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+    .reveal.in{opacity:1;transform:none}
+    @media (max-width:980px){.hero-grid,.section-head,.split{grid-template-columns:1fr}.kicker{padding-top:0}.cards{grid-template-columns:1fr}.template-grid{grid-template-columns:1fr}.tmpl:nth-child(2n){border-right:1px solid var(--line)}.tmpl{border-right:0}}
+    @media (max-width:560px){.wrap{width:min(1180px,calc(100% - 28px))}.hero{padding:48px 0 32px}h1{max-width:12ch}.proof{gap:16px}.topbar .wrap{padding:12px 0}}
+    @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.btn{transition:none}html{scroll-behavior:auto}}
   </style>
 </head>
 <body>
-  <div class="wrap">
-    <div class="nav">
-      <div class="brand">Indie Label <span>Legal Kit</span></div>
-      <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap">
-        <button class="btn lang" id="langBtn" type="button">EN</button>
-        <a class="btn" href="https://github.com/uaigoiano-max/indie-label-legal-kit">GitHub</a>
-        <a class="btn primary" href="https://github.com/uaigoiano-max/indie-label-legal-kit/releases/tag/v2.3.0" data-i18n="ctaRelease">Ver release v2.3.0</a>
-      </div>
+  <header class="topbar">
+    <div class="wrap">
+      <div class="brand"><i></i> Indie Label Legal Kit</div>
+      <nav class="nav">
+        <button class="btn" id="langBtn" type="button" aria-label="Switch language">EN</button>
+        <a class="btn" href="https://github.com/uaigoiano-max/indie-label-legal-kit" data-i18n="navRepo">Repositório</a>
+        <a class="btn primary" href="https://github.com/uaigoiano-max/indie-label-legal-kit#quick-start" data-i18n="navStart">Começar</a>
+      </nav>
     </div>
+  </header>
 
+  <main>
     <section class="hero">
-      <div>
-        <div><span class="tag">Open Source</span><span class="tag">PT/EN</span><span class="tag">MIT</span></div>
-        <h1><span class="grad" data-i18n="heroTitle">Kit jurídico bilíngue</span><br/><span data-i18n="heroSub">para a música independente</span></h1>
-        <p class="lead" data-i18n="lead">Templates, cláusulas, base legal verificada e validação automatizada para redigir e revisar contratos da indústria musical com rastreabilidade — sem inventar regra jurídica.</p>
-        <div class="actions">
-          <a class="btn primary" href="https://github.com/uaigoiano-max/indie-label-legal-kit#quick-start" data-i18n="ctaStart">Começar</a>
-          <a class="btn" href="https://github.com/uaigoiano-max/indie-label-legal-kit/blob/main/README.md" data-i18n="ctaDocs">Ler README</a>
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow" data-i18n="eyebrow">Open source · PT/EN · Música independente</div>
+          <h1 data-i18n="h1">Contratos de música, <em>sem achismo jurídico.</em></h1>
+          <p class="lead" data-i18n="lead">Um kit bilíngue para redigir, revisar e negociar contratos da indústria musical. Cada regra relevante aponta para fonte verificada — ou fica marcada como <code>[pending]</code>.</p>
+          <div class="hero-actions">
+            <a class="btn primary" href="https://github.com/uaigoiano-max/indie-label-legal-kit" data-i18n="cta1">Ver no GitHub</a>
+            <a class="btn" href="https://uaigoiano-max.github.io/indie-label-legal-kit/../README.md" onclick="this.href='https://github.com/uaigoiano-max/indie-label-legal-kit/blob/main/README.md'" data-i18n="cta2">Ler documentação</a>
+          </div>
+          <div class="proof">
+            <div><strong>18</strong><span data-i18n="p1">templates PT/EN</span></div>
+            <div><strong>25</strong><span data-i18n="p2">jurisdições verificadas</span></div>
+            <div><strong>0</strong><span data-i18n="p3">pending / blocked</span></div>
+            <div><strong>CI</strong><span data-i18n="p4">validação automática</span></div>
+          </div>
         </div>
-        <div class="notice" data-i18n="notice">⚠️ Ponto de partida técnico-jurídico. Não é aconselhamento jurídico e não substitui advogado licenciado. Use apenas placeholders.</div>
-      </div>
-      <div class="card">
-        <div style="color:var(--muted);font-size:.9rem;margin-bottom:10px" data-i18n="statsTitle">Status do projeto</div>
-        <div class="stats">
-          <div class="stat"><b>18</b><small data-i18n="s1">templates PT/EN</small></div>
-          <div class="stat"><b>25</b><small data-i18n="s2">jurisdições verified</small></div>
-          <div class="stat"><b>0</b><small data-i18n="s3">pending/blocked</small></div>
-        </div>
-        <div style="margin-top:14px">
-          <pre><code>$ node scripts/kit_cli.mjs check-sources
-Source status:
-- verified: 25
-All sources verified.</code></pre>
+        <div class="reveal">
+          <div class="signal">
+            <h3 data-i18n="sigTitle">Registro de verificação</h3>
+            <div class="signal-row"><span data-i18n="sr1">Manifesto de fontes</span><b class="ok">25 verified</b></div>
+            <div class="signal-row"><span data-i18n="sr2">Cobertura bilíngue</span><b>PT-BR / EN</b></div>
+            <div class="signal-row"><span data-i18n="sr3">Regra anti-alucinação</span><b class="ok" data-i18n="sr3b">Ativa</b></div>
+            <div class="signal-row"><span data-i18n="sr4">Dados pessoais reais</span><b data-i18n="sr4b">Nunca</b></div>
+            <div class="signal-row"><span data-i18n="sr5">Revisão jurídica</span><b data-i18n="sr5b">Obrigatória antes de assinar</b></div>
+          </div>
+          <div class="cli" aria-label="Demo do CLI">
+            <img src="assets/cli-demo.gif" alt="Demonstração do CLI: check-sources, list e validate" width="980" height="420" loading="lazy">
+          </div>
         </div>
       </div>
     </section>
 
-    <h2 data-i18n="whatTitle">O que você encontra</h2>
-    <div class="grid">
-      <div class="card"><h3 data-i18n="c1t">Templates prontos</h3><p data-i18n="c1d">Artista, fonograma, publishing, distribuição, sync, NDA, split sheet, beatmaker, featuring, sample, merch, show ao vivo, work for hire.</p></div>
-      <div class="card"><h3 data-i18n="c2t">Base legal verificável</h3><p data-i18n="c2d">Manifesto com status por fonte, textos brutos locais e sínteses citáveis. Afirmação sem fonte verificada vira <code>[pending]</code>.</p></div>
-      <div class="card"><h3 data-i18n="c3t">Validação e automação</h3><p data-i18n="c3d">Validador Python, testes, CI e CLI MVP para listar templates, validar o kit e checar fontes.</p></div>
-    </div>
+    <section>
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="kicker" data-i18n="k1">Por que existe</div>
+          <h2 data-i18n="h2">Rigor jurídico, <em>sem burocracia desnecessária.</em></h2>
+        </div>
+        <div class="cards reveal">
+          <div class="card">
+            <span class="n">01 / BASE</span>
+            <h3 data-i18n="c1t">Fonte antes de cláusula</h3>
+            <p data-i18n="c1d">Textos brutos em <code>raw_sources/</code>, status no <code>sources_manifest.json</code> e sínteses citáveis em <code>public_official/</code>. Se não está verificado, vira <code>[pending]</code>.</p>
+          </div>
+          <div class="card">
+            <span class="n">02 / KIT</span>
+            <h3 data-i18n="c2t">Templates que cobrem o ciclo real</h3>
+            <p data-i18n="c2d">Do beat ao show ao vivo: artista, publishing, distribuição, sync, NDA, split, sample, merch, featuring e work for hire — em PT e EN.</p>
+          </div>
+          <div class="card">
+            <span class="n">03 / AUTOMAÇÃO</span>
+            <h3 data-i18n="c3t">Validação antes de confiar</h3>
+            <p data-i18n="c3d">Validador Python, testes, CI e CLI MVP. O kit não “parece certo”: ele falha quando estrutura, versão ou base legal ficam inconsistentes.</p>
+          </div>
+        </div>
+      </div>
+    </section>
 
-    <h2 data-i18n="useTitle">Como usar</h2>
-    <div class="grid">
-      <div class="card"><h3>1. Plugin / Skill</h3><pre><code>/plugin marketplace add uaigoiano-max/indie-label-legal-kit
-/plugin install indie-label-legal-kit@indie-label-legal-kit</code></pre></div>
-      <div class="card"><h3>2. Templates</h3><p data-i18n="use2">Copie um template PT/EN, preencha placeholders e revise com advogado licenciado antes de assinar.</p></div>
-      <div class="card"><h3>3. CLI / CI</h3><pre><code>python scripts/validate_plugin.py
-node scripts/kit_cli.mjs list
-node scripts/kit_cli.mjs check-sources</code></pre></div>
-    </div>
+    <section class="band">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="kicker" data-i18n="k2">Cobertura</div>
+          <h2 data-i18n="h3">18 templates, <em>prontos para adaptar.</em></h2>
+        </div>
+        <div class="template-grid reveal">
+          <div class="tmpl"><div>Artist / Recording</div><span>PT · EN</span></div>
+          <div class="tmpl"><div>Phonogram</div><span>PT · EN</span></div>
+          <div class="tmpl"><div>Music Publishing</div><span>PT · EN</span></div>
+          <div class="tmpl"><div>Digital Distribution</div><span>PT · EN</span></div>
+          <div class="tmpl"><div>Sync License</div><span>PT · EN</span></div>
+          <div class="tmpl"><div>NDA</div><span>PT · EN</span></div>
+          <div class="tmpl"><div>Split Sheet</div><span>PT · EN</span></div>
+          <div class="tmpl"><div>Rights Administration</div><span>PT · EN</span></div>
+          <div class="tmpl"><div>Beatmaker / Producer</div><span>PT · EN</span></div>
+          <div class="tmpl"><div>Featuring / Collaboration</div><span>PT · EN</span></div>
+          <div class="tmpl"><div>Sample Clearance</div><span>PT · EN</span></div>
+          <div class="tmpl"><div>Merchandising License</div><span>PT · EN</span></div>
+          <div class="tmpl"><div>Live Performance / Tour</div><span>PT · EN</span></div>
+          <div class="tmpl"><div>Work for Hire / Session</div><span>PT · EN</span></div>
+        </div>
+        <div class="notice reveal" data-i18n="notice2"><strong>Importante:</strong> templates e cláusulas são ponto de partida. Revisão por advogado licenciado na jurisdição aplicável é obrigatória antes de assinar.</div>
+      </div>
+    </section>
 
-    <div class="footer">
-      <div>© Indie Label Legal Kit · MIT · <span data-i18n="credits">Criação original: Monkey In Space Music Group · Manutenção: uaigoiano-max</span></div>
-      <div><a href="https://github.com/uaigoiano-max/indie-label-legal-kit" data-i18n="repo">Repositório</a> · <a href="https://github.com/uaigoiano-max/indie-label-legal-kit/blob/main/docs/ROADMAP.md">Roadmap</a></div>
-    </div>
+    <section>
+      <div class="wrap split">
+        <div class="reveal">
+          <div class="kicker" data-i18n="k3">Como usar</div>
+          <h2 style="margin:10px 0 24px" data-i18n="h4">Do pedido ao <em>rascunho verificável.</em></h2>
+          <ol class="steps">
+            <li><strong data-i18n="st1t">Escolha o template</strong><span data-i18n="st1d">Selecione o contrato PT ou EN e defina parte, jurisdição e postura.</span></li>
+            <li><strong data-i18n="st2t">Preencha placeholders</strong><span data-i18n="st2d">Sem dados pessoais reais. O kit foi feito para trabalhar com placeholders.</span></li>
+            <li><strong data-i18n="st3t">Valide e revise</strong><span data-i18n="st3d">Rode o validador/CLI, confira as fontes citadas e passe por revisão jurídica.</span></li>
+          </ol>
+        </div>
+        <div class="reveal">
+          <div class="codeblock"><pre><code><span class="cm"># Instalar como plugin (Claude Code)</span>
+<span class="cmd">/plugin</span> marketplace add uaigoiano-max/indie-label-legal-kit
+<span class="cmd">/plugin</span> install indie-label-legal-kit@indie-label-legal-kit
+
+<span class="cm"># Validar localmente</span>
+<span class="cmd">python</span> scripts/validate_plugin.py
+<span class="cmd">node</span> scripts/kit_cli.mjs check-sources
+
+<span class="ok">VALIDATION OK</span>
+<span class="ok">All sources verified.</span></code></pre></div>
+          <p style="margin:16px 0 0;color:var(--muted);font-size:.9rem" data-i18n="repoNote">O repositório também funciona sem plugin: você pode usar os templates, a base legal e os scripts diretamente.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="wrap reveal">
+        <div class="kicker" style="justify-content:center;display:flex" data-i18n="k4">Open source</div>
+        <h2 data-i18n="h5">Contratos de música com <em>mais confiança.</em></h2>
+        <p data-i18n="ctaLead">Feito para a comunidade da música independente. Use, adapte, valide e contribua — com responsabilidade jurídica.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="https://github.com/uaigoiano-max/indie-label-legal-kit" data-i18n="cta3">Abrir repositório</a>
+          <a class="btn" href="https://github.com/uaigoiano-max/indie-label-legal-kit/releases/tag/v2.3.0">Release v2.3.0</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="wrap">
+    <footer>
+      <div>MIT License · <span data-i18n="foot">Criação: Monkey In Space Music Group · Manutenção: uaigoiano-max</span></div>
+      <div><a href="https://github.com/uaigoiano-max/indie-label-legal-kit">GitHub</a> · <a href="https://github.com/uaigoiano-max/indie-label-legal-kit/blob/main/docs/ROADMAP.md">Roadmap</a> · <a href="https://github.com/uaigoiano-max/indie-label-legal-kit/blob/main/CHANGELOG.md">Changelog</a></div>
+    </footer>
   </div>
 
   <script>
-    const i18n = {
+    const t = {
       en: {
-        ctaRelease: 'View release v2.3.0', heroTitle:'Bilingual legal kit', heroSub:'for independent music',
-        lead:'Templates, clauses, verified legal base, and automated validation to draft and review music contracts with traceability — without inventing legal rules.',
-        ctaStart:'Get started', ctaDocs:'Read README',
-        notice:'⚠️ Technical-legal starting point. Not legal advice and not a substitute for a licensed attorney. Use placeholders only.',
-        statsTitle:'Project status', s1:'PT/EN templates', s2:'verified jurisdictions', s3:'pending/blocked',
-        whatTitle:'What you get', c1t:'Ready templates', c1d:'Artist, phonogram, publishing, distribution, sync, NDA, split sheet, beatmaker, featuring, sample, merch, live, work for hire.',
-        c2t:'Verifiable legal base', c2d:'Source manifest with status, local raw texts, and citable summaries. Unverified claims become <code>[pending]</code>.',
-        c3t:'Validation & automation', c3d:'Python validator, tests, CI, and CLI MVP to list templates, validate the kit, and check sources.',
-        useTitle:'How to use', use2:'Copy a PT/EN template, fill placeholders, and review with a licensed lawyer before signing.',
-        credits:'Original creation: Monkey In Space Music Group · Maintenance: uaigoiano-max', repo:'Repository'
+        navRepo:'Repository', navStart:'Get started', eyebrow:'Open source · PT/EN · Independent music',
+        h1:'Music contracts, <em>without legal guesswork.</em>',
+        lead:'A bilingual kit to draft, review, and negotiate music contracts. Every relevant rule points to a verified source — or gets marked as <code>[pending]</code>.',
+        cta1:'View on GitHub', cta2:'Read docs', p1:'PT/EN templates', p2:'verified jurisdictions', p3:'pending / blocked', p4:'automated validation',
+        sigTitle:'Verification record', sr1:'Source manifest', sr2:'Bilingual coverage', sr3:'Anti-hallucination rule', sr3b:'Active', sr4:'Real personal data', sr4b:'Never', sr5:'Legal review', sr5b:'Required before signing',
+        k1:'Why it exists', h2:'Legal rigor, <em>without unnecessary friction.</em>',
+        c1t:'Source before clause', c1d:'Raw texts in <code>raw_sources/</code>, status in <code>sources_manifest.json</code>, and citable summaries in <code>public_official/</code>. If not verified, it becomes <code>[pending]</code>.',
+        c2t:'Templates for the real cycle', c2d:'From beat to live show: artist, publishing, distribution, sync, NDA, split, sample, merch, featuring, and work for hire — in PT and EN.',
+        c3t:'Validation before trust', c3d:'Python validator, tests, CI, and CLI MVP. The kit does not “look right”: it fails when structure, version, or legal base drift.',
+        k2:'Coverage', h3:'18 templates, <em>ready to adapt.</em>',
+        notice2:'<strong>Important:</strong> templates and clauses are a starting point. Review by a licensed attorney in the applicable jurisdiction is required before signing.',
+        k3:'How to use', h4:'From request to <em>a verifiable draft.</em>',
+        st1t:'Pick a template', st1d:'Choose the PT or EN contract and define party, jurisdiction, and posture.',
+        st2t:'Fill placeholders', st2d:'No real personal data. The kit is designed to work with placeholders.',
+        st3t:'Validate and review', st3d:'Run the validator/CLI, check cited sources, and get legal review.',
+        repoNote:'The repository also works without the plugin: you can use templates, legal base, and scripts directly.',
+        k4:'Open source', h5:'Music contracts with <em>more confidence.</em>', ctaLead:'Built for the independent music community. Use, adapt, validate, and contribute — with legal responsibility.',
+        cta3:'Open repository', foot:'Created by: Monkey In Space Music Group · Maintained by: uaigoiano-max'
       },
-      pt: {
-        ctaRelease:'Ver release v2.3.0', heroTitle:'Kit jurídico bilíngue', heroSub:'para a música independente',
-        lead:'Templates, cláusulas, base legal verificada e validação automatizada para redigir e revisar contratos da indústria musical com rastreabilidade — sem inventar regra jurídica.',
-        ctaStart:'Começar', ctaDocs:'Ler README',
-        notice:'⚠️ Ponto de partida técnico-jurídico. Não é aconselhamento jurídico e não substitui advogado licenciado. Use apenas placeholders.',
-        statsTitle:'Status do projeto', s1:'templates PT/EN', s2:'jurisdições verified', s3:'pending/blocked',
-        whatTitle:'O que você encontra', c1t:'Templates prontos', c1d:'Artista, fonograma, publishing, distribuição, sync, NDA, split sheet, beatmaker, featuring, sample, merch, show ao vivo, work for hire.',
-        c2t:'Base legal verificável', c2d:'Manifesto com status por fonte, textos brutos locais e sínteses citáveis. Afirmação sem fonte verificada vira <code>[pending]</code>.',
-        c3t:'Validação e automação', c3d:'Validador Python, testes, CI e CLI MVP para listar templates, validar o kit e checar fontes.',
-        useTitle:'Como usar', use2:'Copie um template PT/EN, preencha placeholders e revise com advogado licenciado antes de assinar.',
-        credits:'Criação original: Monkey In Space Music Group · Manutenção: uaigoiano-max', repo:'Repositório'
-      }
+      pt: {}
     };
-    let lang = 'pt';
-    const btn = document.getElementById('langBtn');
-    btn.addEventListener('click', () => {
-      lang = lang === 'pt' ? 'en' : 'pt';
-      document.documentElement.lang = lang === 'pt' ? 'pt-BR' : 'en';
-      btn.textContent = lang === 'pt' ? 'EN' : 'PT';
-      document.querySelectorAll('[data-i18n]').forEach(el => {
-        const k = el.getAttribute('data-i18n');
-        if (i18n[lang][k]) el.innerHTML = i18n[lang][k];
-      });
+    // capture PT defaults
+    document.querySelectorAll('[data-i18n]').forEach(el=>{ t.pt[el.dataset.i18n]=el.innerHTML; });
+    let lang='pt';
+    const btn=document.getElementById('langBtn');
+    btn.addEventListener('click',()=>{
+      lang=lang==='pt'?'en':'pt';
+      document.documentElement.lang=lang==='pt'?'pt-BR':'en';
+      btn.textContent=lang==='pt'?'EN':'PT';
+      document.querySelectorAll('[data-i18n]').forEach(el=>{ const k=el.dataset.i18n; if(t[lang][k]) el.innerHTML=t[lang][k]; });
     });
+    const obs=new IntersectionObserver((entries)=>{entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');obs.unobserve(e.target);}})},{threshold:.12});
+    document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
   </script>
 </body>
 </html>
