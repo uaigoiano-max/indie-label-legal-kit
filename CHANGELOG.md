@@ -9,14 +9,14 @@ O formato segue [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e o 
 ### Added
 - GitHub Pages: landing page bilíngue redesenhada em `docs/index.html` (habilitada via `/docs`), com visual institucional/produto, métricas, status do kit, tabela de templates, seção antes/depois, painel Monkey In Space, demo CLI, OG image e favicon.
 - Catálogo/busca estática de templates e documentos no site (`docs/index.html`).
-- Painel MVP estático para rascunho contratual com placeholders (`docs/panel/index.html`).
+- Painel MVP avançado (estático) em `docs/panel/index.html`: 18 templates, validação básica, exportação .md/.json e trilha local de auditoria (localStorage).
 - Exemplos antes/depois: `examples/before_after_nda.md`, `examples/before_after_beatmaker.md`, `examples/before_after_sync_license.md`, `examples/before_after_distribution.md`.
 - Demo visual do CLI em GIF (`docs/assets/cli-demo.gif`) e badge de release nos READMEs.
 - Matriz cláusula/jurisdição v1.1 (`docs/CLAUSE_JURISDICTION_MATRIX.md`) com status por cláusula e observações por jurisdição.
 - CLI TypeScript/npm em `cli/` (`package.json`, `tsconfig.json`, `src/index.ts`, `dist/index.js`) com `--json` e `--strict`.
 
 ### Changed
-- Aprofundamento das 6 jurisdições recém-verificadas: MX (Art. 131), KR (Art. 10/39/45/46/64, nota KLRI/law.go.kr), CO (Art. 168/180), NG (s.20/28/30/63), ZA (s.12/20/22), IN (s.18/19/30) confirmados no texto bruto; manifest, sínteses e matriz atualizados.
+- Aprofundamento das 6 jurisdições recém-verificadas: MX (Art. 131/148), KR (Art. 10/39/45/46/64 + WIPO Lex KR348 KO consolidado baixado, artigos-chave 제10/11/12/13/14/39/45/46/64 confirmados por grep), CO (Art. 32/168/180), NG (s.20/28/30/63), ZA (s.12/20/22), IN (s.18/19/30/52) confirmados no texto bruto; manifest, sínteses e matriz atualizados.
 - Topics do repositório atualizados para descoberta (contracts, legal-tech, open-source, indie-music, etc.).
 - READMEs com CLI TS/npm, novos exemplos, painel, catálogo e matriz v1.1.
 - Referências de repositório preparadas para transferência para `monkeyinspace-tech/indie-label-legal-kit` (READMEs, docs/site, CITATION, schema, changelog).

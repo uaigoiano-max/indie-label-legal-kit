@@ -3,105 +3,207 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Painel MVP — Indie Label Legal Kit</title>
+  <title>Painel — Indie Label Legal Kit</title>
   <style>
-    :root{--bg:#F5F4EF;--card:#FCFCFA;--ink:#151515;--muted:#5A5952;--line:#DDDCD4;--blue:#1849D6;--blue-soft:#E8EEFF;--ok:#1A7A4C;--warn:#B45309;--mono:ui-monospace,Consolas,monospace;--sans:system-ui,-apple-system,Segoe UI,sans-serif}
+    :root{--bg:#F5F4EF;--card:#FCFCFA;--ink:#151515;--muted:#5A5952;--line:#DDDCD4;--blue:#1849D6;--blue-soft:#E8EEFF;--ok:#1A7A4C;--ok-soft:#E8F5EE;--warn:#B45309;--warn-soft:#FFF6E8;--bad:#9A3412;--mono:ui-monospace,Consolas,monospace;--sans:system-ui,-apple-system,Segoe UI,sans-serif}
     *{box-sizing:border-box} body{margin:0;font-family:var(--sans);background:var(--bg);color:var(--ink);line-height:1.5}
-    .w{max-width:1100px;margin:0 auto;padding:24px} header{border-bottom:1px solid var(--line);background:#fff8}
-    h1{font-size:clamp(1.8rem,4vw,3rem);line-height:1.05;margin:.2em 0} p{color:var(--muted)}
-    .grid{display:grid;grid-template-columns:360px 1fr;gap:20px;align-items:start}
-    .card{background:var(--card);border:1px solid var(--line);padding:20px}
-    label{display:block;font-size:.85rem;font-weight:600;margin:12px 0 6px}
-    input,select,textarea{width:100%;padding:10px 12px;border:1px solid var(--line);background:#fff;font:inherit}
-    textarea{min-height:90px;resize:vertical}
-    .btn{display:inline-flex;gap:8px;align-items:center;padding:10px 14px;border:1px solid var(--blue);background:var(--blue);color:#fff;font:inherit;cursor:pointer}
+    .w{max-width:1200px;margin:0 auto;padding:24px} header{border-bottom:1px solid var(--line);background:#fff8;position:sticky;top:0;backdrop-filter:blur(8px);z-index:10}
+    h1{font-size:clamp(1.6rem,4vw,2.6rem);line-height:1.1;margin:.2em 0} h2{font-size:1rem;margin:0 0 12px}
+    p{color:var(--muted)} .grid{display:grid;grid-template-columns:380px 1fr;gap:20px;align-items:start}
+    .card{background:var(--card);border:1px solid var(--line);padding:18px}
+    label{display:block;font-size:.82rem;font-weight:600;margin:10px 0 5px}
+    input,select,textarea{width:100%;padding:9px 11px;border:1px solid var(--line);background:#fff;font:inherit;font-size:.92rem}
+    textarea{min-height:72px;resize:vertical}
+    .btn{display:inline-flex;gap:8px;align-items:center;padding:9px 12px;border:1px solid var(--blue);background:var(--blue);color:#fff;font:inherit;font-size:.88rem;cursor:pointer}
     .btn.secondary{background:transparent;color:var(--ink);border-color:var(--line)}
-    .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
-    pre{white-space:pre-wrap;word-break:break-word;background:#171717;color:#F2F2F2;padding:16px;font-family:var(--mono);font-size:.82rem;line-height:1.7;min-height:420px;margin:0}
-    .badge{display:inline-block;font-family:var(--mono);font-size:.72rem;padding:4px 8px;background:var(--blue-soft);color:var(--blue)}
-    .warn{background:#FFF6E8;color:var(--warn);padding:12px;border:1px solid #F0D9B5;font-size:.9rem;margin-bottom:14px}
-    .muted{font-size:.85rem;color:var(--muted)}
-    a{color:var(--blue)}
-    @media(max-width:900px){.grid{grid-template-columns:1fr}}
+    .btn.ghost{background:transparent;color:var(--muted);border-color:transparent;padding:9px 6px}
+    .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+    pre{white-space:pre-wrap;word-break:break-word;background:#171717;color:#F2F2F2;padding:16px;font-family:var(--mono);font-size:.78rem;line-height:1.65;min-height:360px;margin:0;max-height:60vh;overflow:auto}
+    .badge{display:inline-block;font-family:var(--mono);font-size:.7rem;padding:3px 8px;background:var(--blue-soft);color:var(--blue)}
+    .warn{background:var(--warn-soft);color:#7A3A00;padding:10px 12px;border:1px solid #F0D9B5;font-size:.88rem;margin-bottom:14px}
+    .ok{background:var(--ok-soft);color:var(--ok);padding:10px 12px;border:1px solid #CDE6D8;font-size:.88rem;margin-bottom:14px}
+    .muted{font-size:.82rem;color:var(--muted)} a{color:var(--blue)}
+    .status{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+    .pill{font-family:var(--mono);font-size:.68rem;padding:3px 7px;border:1px solid var(--line);background:#fff;color:var(--muted)}
+    .pill.good{color:var(--ok);border-color:#CDE6D8;background:var(--ok-soft)}
+    .pill.bad{color:var(--bad);border-color:#F2C9B8;background:#FFF3ED}
+    .list{margin:0;padding-left:18px;font-size:.85rem;color:var(--muted)} .list li{margin:4px 0}
+    .audit{max-height:220px;overflow:auto;border:1px solid var(--line);background:#fff}
+    .audit table{width:100%;border-collapse:collapse;font-size:.78rem}
+    .audit th,.audit td{padding:8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+    .audit th{font-family:var(--mono);font-size:.68rem;color:var(--muted);text-transform:uppercase;background:#fafaf8;position:sticky;top:0}
+    .split{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    @media(max-width:980px){.grid{grid-template-columns:1fr}.split{grid-template-columns:1fr}}
   </style>
 </head>
 <body>
-  <header><div class="w"><span class="badge">Fase 3 · MVP estático</span><h1>Painel de rascunho contratual</h1><p>Protótipo local/estático para gerar rascunhos com placeholders. <strong>Não é aconselhamento jurídico.</strong> Revisão por advogado licenciado é obrigatória antes de assinar.</p></div></header>
+  <header><div class="w"><span class="badge">Fase 3 · MVP avançado (estático)</span><h1>Painel de rascunho contratual</h1><p>Gera rascunhos com placeholders, valida campos, exporta Markdown/JSON e mantém trilha local. <strong>Não é aconselhamento jurídico.</strong></p></div></header>
   <main class="w">
-    <div class="warn">⚠️ Este painel gera apenas rascunho com placeholders. Não insira dados pessoais reais. Regras não verificadas devem permanecer como <code>[pending]</code>.</div>
+    <div class="warn">⚠️ Não insira dados pessoais reais. Regras não verificadas devem permanecer como <code>[pending]</code>. Revisão por advogado licenciado é obrigatória antes da assinatura.</div>
     <div class="grid">
       <section class="card">
+        <h2>1. Dados do rascunho</h2>
         <label for="tpl">Template</label>
-        <select id="tpl">
-          <option value="nda">NDA / Confidencialidade</option>
-          <option value="beatmaker_agreement">Beatmaker / Producer</option>
-          <option value="sync_license">Licença de Sincronização</option>
-          <option value="music_distribution_agreement">Distribuição Digital</option>
-          <option value="sample_clearance">Sample Clearance</option>
-          <option value="featuring_agreement">Featuring / Colaboração</option>
-        </select>
-        <label for="jur">Jurisdição</label>
-        <input id="jur" value="BRASIL" />
-        <label for="partyA">Parte A</label>
-        <input id="partyA" value="[PARTE_A]" />
-        <label for="partyB">Parte B</label>
-        <input id="partyB" value="[PARTE_B]" />
-        <label for="subject">Objeto / Obra</label>
+        <select id="tpl"></select>
+        <div class="split">
+          <div><label for="jur">Jurisdição</label><input id="jur" value="BRASIL" /></div>
+          <div><label for="term">Prazo</label><input id="term" value="[12 meses]" /></div>
+        </div>
+        <div class="split">
+          <div><label for="partyA">Parte A</label><input id="partyA" value="[PARTE_A]" /></div>
+          <div><label for="partyB">Parte B</label><input id="partyB" value="[PARTE_B]" /></div>
+        </div>
+        <label for="subject">Objeto / Obra / Projeto</label>
         <input id="subject" value="[OBRA_OU_PROJETO]" />
-        <label for="term">Prazo</label>
-        <input id="term" value="[12 meses]" />
         <label for="scope">Escopo / Território / Mídia</label>
         <textarea id="scope">Território: [MUNDO/BRASIL]. Mídia: [DIGITAL]. Uso: [DEFINIR].</textarea>
-        <label for="notes">Observações</label>
+        <label for="comp">Remuneração / Split</label>
+        <input id="comp" value="Fee R$[VALOR] / Split [A%/B%] / [PENDING]" />
+        <label for="notes">Observações / cláusulas específicas</label>
         <textarea id="notes">Vedado uso para treino de IA sem autorização específica, escrita, remunerada e revogável. [pending — confirmar base local quando aplicável]</textarea>
         <div class="row">
-          <button class="btn" id="gen" type="button">Gerar rascunho</button>
-          <button class="btn secondary" id="copy" type="button">Copiar</button>
+          <button class="btn" id="gen" type="button">Gerar / Validar</button>
+          <button class="btn secondary" id="md" type="button">Exportar .md</button>
+          <button class="btn secondary" id="json" type="button">Exportar .json</button>
         </div>
-        <p class="muted" style="margin-top:14px">Próximos passos do painel: autenticação, formulários completos por template, validação automática, assinatura, trilha de auditoria e revisão humana.</p>
+        <div class="row">
+          <button class="btn ghost" id="clearAudit" type="button">Limpar trilha local</button>
+        </div>
+        <p class="muted" style="margin-top:10px">Próximo: autenticação, formulários completos por template com schema, assinatura eletrônica, trilha de auditoria server-side e revisão humana.</p>
       </section>
+
       <section class="card">
-        <div style="display:flex;justify-content:space-between;gap:12px;align-items:center;margin-bottom:10px"><strong>Rascunho gerado</strong><span class="muted" id="meta"></span></div>
+        <h2>2. Validação e saída</h2>
+        <div id="validationBox" class="warn">Preencha os campos e clique em “Gerar / Validar”.</div>
+        <div class="status" id="statusPills"></div>
         <pre id="out"></pre>
+        <h2 style="margin-top:16px">3. Trilha local (auditoria)</h2>
+        <p class="muted">Armazenada apenas no seu navegador (localStorage). Não envia dados para servidor.</p>
+        <div class="audit"><table><thead><tr><th>Quando</th><th>Template</th><th>Jurisdição</th><th>Hash</th></tr></thead><tbody id="auditBody"></tbody></table></div>
       </section>
     </div>
     <p class="muted" style="margin-top:20px"><a href="../index.html">← Voltar ao site</a> · <a href="https://github.com/monkeyinspace-tech/indie-label-legal-kit/blob/main/docs/PRODUCT_VISION.md">Visão de produto</a></p>
   </main>
   <script>
-    const templates = {
-      nda: {title:'ACORDO DE CONFIDENCIALIDADE (NDA)', clauses:['Objeto: proteger informações confidenciais relativas a [OBRA_OU_PROJETO].','Obrigação: não divulgar, não usar fora do propósito autorizado, adotar cuidado razoável.','Exceções: informação pública, já conhecida, recebida licitamente de terceiro, ou exigida por lei/ordem.','Prazo de confidencialidade: [PRAZO_CONFIDENCIALIDADE].','Retorno/destruição de materiais mediante solicitação.']},
-      beatmaker_agreement: {title:'CONTRATO DE BEATMAKER / PRODUÇÃO MUSICAL', clauses:['Licença/cessão: [DEFINIR TIPO] sobre o beat "[OBRA_OU_PROJETO]".','Escopo: [ESCOPO]. Qualquer uso adicional exige aditivo escrito.','Remuneração: fee R$[VALOR] + split [A%/B%], com base e prazo de repasse definidos.','Garantias: beat original/samples liberados; informar loops/samples de terceiros.','Créditos, IA e dados pessoais conforme cláusulas aplicáveis. [pending — confirmar base local]']},
-      sync_license: {title:'LICENÇA DE SINCRONIZAÇÃO', clauses:['Licença não exclusiva para sincronizar composição/master "[OBRA_OU_PROJETO]" em "[PRODUÇÃO]".','Escopo: [ESCOPO]. Sem cessão de titularidade.','Prazo: [PRAZO]. Território/mídia conforme escopo; novo uso exige novo fee.','Aprovação prévia para edições que alterem sentido/letra/contexto.','IA vedada sem autorização específica, escrita, remunerada e revogável.']},
-      music_distribution_agreement: {title:'CONTRATO DE DISTRIBUIÇÃO DIGITAL', clauses:['Licença [EXCLUSIVA/NÃO EXCLUSIVA] para distribuir fonogramas listados no Anexo I.','Prazo: [PRAZO]. Sem renovação automática salvo aditivo escrito.','Comissão [X%] sobre receita líquida efetivamente recebida; repasse em [D+X] com relatório.','Deduções apenas taxas comprovadas/impostos aprovados por escrito.','Takedown, garantias e cláusula de IA aplicáveis.']},
-      sample_clearance: {title:'AUTORIZAÇÃO DE SAMPLE / CLEARANCE', clauses:['Identificação do sample: [TRECHO/TEMPO] da obra/fonograma original.','Direitos licenciados: master e/ou composição, conforme titularidade confirmada.','Escopo: [ESCOPO]. Uso fora do escopo proibido.','Remuneração: fee/split/royalty [DEFINIR].','Garantias de titularidade e indenização limitada conforme negociação. [pending — revisar]']},
-      featuring_agreement: {title:'ACORDO DE FEATURING / COLABORAÇÃO', clauses:['Participação de [PARTE_B] na faixa "[OBRA_OU_PROJETO]".','Split de master/publishing: [DEFINIR].','Créditos, aprovação de uso de nome/imagem/voz e janelas de lançamento.','Entregáveis, prazos e responsabilidade por samples.','IA/voz sintética vedada sem autorização específica.']},
-    };
-    function gen(){
-      const t = templates[document.getElementById('tpl').value];
-      const v = id => document.getElementById(id).value.trim();
+    const TEMPLATES = [
+      {id:'nda',name:'NDA / Confidencialidade',clauses:['Objeto: proteger informações confidenciais relativas a [SUBJECT].','Obrigação: não divulgar, não usar fora do propósito autorizado, adotar cuidado razoável.','Exceções: informação pública, já conhecida, recebida licitamente de terceiro, ou exigida por lei/ordem.','Prazo de confidencialidade: [TERM].','Retorno/destruição de materiais mediante solicitação.']},
+      {id:'artist_agreement',name:'Artist / Recording Agreement',clauses:['Concessão/licença de direitos sobre gravações de [SUBJECT] conforme escopo. [pending — confirmar base local]','Escopo: [SCOPE].','Remuneração/splits: [COMP].','Créditos, aprovações e prestação de contas periódica.','IA/voz/imagem: vedado uso para treino/geração sem autorização específica escrita, remunerada e revogável.']},
+      {id:'music_publishing',name:'Music Publishing Agreement',clauses:['Administração/cessão de direitos de publishing sobre [SUBJECT], conforme tipo definido.','Escopo territorial e prazo: [SCOPE] / [TERM].','Split e repasse: [COMP].','Sync/licenciamento sujeito a aprovação quando aplicável.','Prestação de contas e auditoria conforme contrato. [pending — confirmar base local]']},
+      {id:'beatmaker_agreement',name:'Beatmaker / Producer Agreement',clauses:['Licença/cessão: [DEFINIR TIPO] sobre o beat "[SUBJECT]".','Escopo: [SCOPE]. Qualquer uso adicional exige aditivo escrito.','Remuneração: [COMP].','Garantias: beat original/samples liberados; informar loops/samples de terceiros.','Créditos, IA e dados pessoais conforme cláusulas aplicáveis. [pending — confirmar base local]']},
+      {id:'featuring_agreement',name:'Featuring / Collaboration Agreement',clauses:['Participação de [PARTY_B] na faixa "[SUBJECT]".','Split de master/publishing: [COMP].','Créditos, aprovação de uso de nome/imagem/voz e janelas de lançamento.','Entregáveis, prazos e responsabilidade por samples.','IA/voz sintética vedada sem autorização específica.']},
+      {id:'sync_license',name:'Sync License',clauses:['Licença não exclusiva para sincronizar composição/master "[SUBJECT]" em "[PRODUÇÃO]".','Escopo: [SCOPE]. Sem cessão de titularidade.','Prazo: [TERM]. Território/mídia conforme escopo; novo uso exige novo fee.','Aprovação prévia para edições que alterem sentido/letra/contexto.','IA vedada sem autorização específica, escrita, remunerada e revogável.']},
+      {id:'music_distribution_agreement',name:'Music Distribution Agreement',clauses:['Licença [EXCLUSIVA/NÃO EXCLUSIVA] para distribuir fonogramas listados no Anexo I.','Prazo: [TERM]. Sem renovação automática salvo aditivo escrito.','Comissão/repasse: [COMP]; relatório detalhado.','Deduções apenas taxas comprovadas/impostos aprovados por escrito.','Takedown, garantias e cláusula de IA aplicáveis.']},
+      {id:'sample_clearance',name:'Sample Clearance',clauses:['Identificação do sample: [TRECHO/TEMPO] da obra/fonograma original.','Direitos licenciados: master e/ou composição, conforme titularidade confirmada.','Escopo: [SCOPE]. Uso fora do escopo proibido.','Remuneração: [COMP].','Garantias de titularidade e indenização limitada conforme negociação. [pending — revisar]']},
+      {id:'merch_licensing',name:'Merch Licensing',clauses:['Licença de uso de marca/arte/nome "[SUBJECT]" em produtos de merchandise.','Escopo, canais e território: [SCOPE]. Prazo: [TERM].','Royalties/adiantamento/mínimos: [COMP].','Controle de qualidade e aprovação prévia de materiais.','Rescisão por violação e prestação de contas. [pending — confirmar base local]']},
+      {id:'live_performance_agreement',name:'Live Performance / Tour Agreement',clauses:['Apresentação/performance de [PARTY_B] no evento "[SUBJECT]".','Data/local/cachê/rider técnico: [SCOPE].','Remuneração e condições de pagamento: [COMP].','Cancelamento, força maior e responsabilidades.','Permissões de gravação/transmissão apenas se autorizadas por escrito. [pending — confirmar base local]']},
+      {id:'work_for_hire_agreement',name:'Work for Hire / Session Musician',clauses:['Serviços de sessão/músico contratado para [SUBJECT].','Entregáveis, prazo e aceite: [SCOPE] / [TERM].','Remuneração: [COMP].','Cessão/licença de resultados conforme lei local aplicável. [pending — confirmar base local]','Créditos, confidencialidade e IA/voz conforme negociação.']},
+      {id:'release_authorization',name:'Release Authorization',clauses:['Autorização de uso de imagem/voz/interpretação em [SUBJECT].','Escopo, mídia e território: [SCOPE]. Prazo: [TERM].','Remuneração (se houver): [COMP].','Revogação/limites conforme lei aplicável. [pending — confirmar base local]','Vedado uso para IA/voz sintética sem autorização específica.']},
+      {id:'music_license',name:'Music License',clauses:['Licença [EXCLUSIVA/NÃO EXCLUSIVA] para uso de [SUBJECT].','Escopo: [SCOPE]. Prazo: [TERM].','Remuneração: [COMP].','Restrições, crédito e sublicenciamento (se houver) definidos por escrito.','Lei aplicável e foro: [JURISDICTION].']},
+      {id:'artwork_commission',name:'Artwork Commission',clauses:['Comissionamento de arte para [SUBJECT].','Entregáveis, revisões e cronograma: [SCOPE] / [TERM].','Remuneração: [COMP].','Cessão/licença de direitos autorais conforme acordo escrito. [pending — confirmar base local]','Créditos e vedação de uso em IA sem autorização específica.']},
+      {id:'band_partnership',name:'Band Partnership Agreement',clauses:['Regras de sociedade/banda para [SUBJECT].','Divisão de receitas/despesas e splits: [COMP].','Tomada de decisão, saída/entrada de membros e marca.','Direitos sobre nome, catálogo e redes. [pending — confirmar base local]','Resolução de disputas e lei aplicável: [JURISDICTION].']},
+      {id:'producer_agreement',name:'Producer Agreement',clauses:['Produção de [SUBJECT] por [PARTY_B].','Entregáveis, sessões e cronograma: [SCOPE] / [TERM].','Fee, royalties e recoup: [COMP].','Créditos, aprovações e entregas técnicas.','Garantias sobre samples e autoria. [pending — confirmar base local]']},
+      {id:'trademark_license',name:'Trademark License',clauses:['Licença de marca "[SUBJECT]" para uso definido em contrato.','Escopo, território e canais: [SCOPE]. Prazo: [TERM].','Royalties/mínimos: [COMP].','Controle de qualidade e uso correto da marca.','Rescisão e efeitos pós-término. [pending — confirmar base local]']},
+      {id:'copyright_assignment',name:'Copyright Assignment',clauses:['Cessão de direitos sobre [SUBJECT], conforme lei aplicável.','Direitos cedidos, território e prazo: [SCOPE] / [TERM].','Contraprestação: [COMP].','Formalidades de escrita/assinatura conforme jurisdição. [pending — confirmar base local]','Ressalvas morais/inalienáveis quando aplicáveis.']}
+    ];
+
+    const tplSel = document.getElementById('tpl');
+    TEMPLATES.forEach(t => { const o=document.createElement('option'); o.value=t.id; o.textContent=t.name; tplSel.appendChild(o); });
+
+    const $ = id => document.getElementById(id);
+    const fields = ['jur','term','partyA','partyB','subject','scope','comp','notes'];
+
+    function getData() {
+      const t = TEMPLATES.find(x => x.id === tplSel.value);
+      const d = { templateId: t.id, templateName: t.name, jurisdiction: $('jur').value.trim(), term: $('term').value.trim(), partyA: $('partyA').value.trim(), partyB: $('partyB').value.trim(), subject: $('subject').value.trim(), scope: $('scope').value.trim(), comp: $('comp').value.trim(), notes: $('notes').value.trim(), generatedAt: new Date().toISOString() };
+      return d;
+    }
+
+    function validate(d) {
+      const issues = [];
+      for (const k of ['jurisdiction','term','partyA','partyB','subject','scope']) if (!d[k] || d[k].includes('[DEFINIR]')) issues.push(`Campo incompleto: ${k}`);
+      const allText = Object.values(d).join(' ');
+      const hasPending = /\[pending/i.test(allText);
+      const hasPlaceholders = /\[[A-Z0-9_\/\-\s]+\]/.test(allText);
+      const possiblePersonal = /@|CPF|CNPJ|\b\d{3}\.\d{3}\.\d{3}-\d{2}\b|\b\d{2}\.\d{3}\.\d{3}\/\d{4}-\d{2}\b/i.test(allText);
+      if (possiblePersonal) issues.push('Possível dado pessoal detectado (email/CPF/CNPJ) — remova antes de compartilhar.');
+      return { issues, hasPending, hasPlaceholders, possiblePersonal };
+    }
+
+    function renderDraft(d) {
+      const t = TEMPLATES.find(x => x.id === d.templateId);
       const lines = [];
-      lines.push(t.title);
-      lines.push('='.repeat(t.title.length));
+      lines.push(t.name.toUpperCase());
+      lines.push('='.repeat(Math.min(t.name.length, 60)));
       lines.push('');
-      lines.push(`Partes: ${v('partyA')} ("Parte A") e ${v('partyB')} ("Parte B")`);
-      lines.push(`Jurisdição: ${v('jur')}  |  Prazo: ${v('term')}`);
-      lines.push(`Objeto: ${v('subject')}`);
+      lines.push(`Partes: ${d.partyA} ("Parte A") e ${d.partyB} ("Parte B")`);
+      lines.push(`Jurisdição: ${d.jurisdiction}  |  Prazo: ${d.term}`);
+      lines.push(`Objeto: ${d.subject}`);
+      lines.push(`Escopo: ${d.scope}`);
+      lines.push(`Remuneração/Split: ${d.comp}`);
       lines.push('');
-      t.clauses.forEach((c,i)=>{ lines.push(`${i+1}. ${c.replace('[OBRA_OU_PROJETO]', v('subject')).replace('[ESCOPO]', v('scope')).replace('[PRAZO]', v('term'))}`); });
+      t.clauses.forEach((c,i)=>{
+        const txt = c.replaceAll('[SUBJECT]', d.subject).replaceAll('[SCOPE]', d.scope).replaceAll('[TERM]', d.term).replaceAll('[COMP]', d.comp).replaceAll('[PARTY_B]', d.partyB).replaceAll('[JURISDICTION]', d.jurisdiction);
+        lines.push(`${i+1}. ${txt}`);
+      });
       lines.push('');
       lines.push('Observações:');
-      lines.push(v('notes'));
+      lines.push(d.notes || '[N/A]');
       lines.push('');
       lines.push('Avisos:');
       lines.push('- Rascunho com placeholders. Não inserir dados pessoais reais.');
       lines.push('- Confirmar dispositivos no texto bruto antes de citar regra jurídica; usar [pending] quando não verificado.');
       lines.push('- Revisão por advogado licenciado é obrigatória antes da assinatura.');
-      document.getElementById('out').textContent = lines.join('\n');
-      document.getElementById('meta').textContent = new Date().toLocaleString('pt-BR');
+      return lines.join('\n');
     }
-    document.getElementById('gen').addEventListener('click', gen);
-    document.getElementById('copy').addEventListener('click', async ()=>{ await navigator.clipboard.writeText(document.getElementById('out').textContent); document.getElementById('copy').textContent='Copiado'; setTimeout(()=>document.getElementById('copy').textContent='Copiar',1200); });
-    gen();
+
+    async function hashText(text) {
+      const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(text));
+      return Array.from(new Uint8Array(buf)).slice(0,8).map(b=>b.toString(16).padStart(2,'0')).join('');
+    }
+
+    function loadAudit() { try { return JSON.parse(localStorage.getItem('illk_audit')||'[]'); } catch { return []; } }
+    function saveAudit(items) { localStorage.setItem('illk_audit', JSON.stringify(items.slice(0,50))); }
+    function renderAudit() {
+      const items = loadAudit();
+      $('auditBody').innerHTML = items.map(i=>`<tr><td>${new Date(i.at).toLocaleString('pt-BR')}</td><td>${i.template}</td><td>${i.jurisdiction}</td><td><code>${i.hash}</code></td></tr>`).join('') || '<tr><td colspan="4" class="muted">Sem registros locais.</td></tr>';
+    }
+
+    function setStatus(v, pills) {
+      $('validationBox').className = v.issues.length ? 'warn' : 'ok';
+      $('validationBox').innerHTML = v.issues.length ? `<strong>Pendências:</strong><ul class="list">${v.issues.map(i=>`<li>${i}</li>`).join('')}</ul>` : '<strong>Validação básica OK.</strong> Revise placeholders, confirme base jurídica e faça revisão por advogado.';
+      $('statusPills').innerHTML = pills.map(p=>`<span class="pill ${p.cls||''}">${p.label}</span>`).join('');
+    }
+
+    async function generate() {
+      const d = getData();
+      const v = validate(d);
+      const text = renderDraft(d);
+      $('out').textContent = text;
+      const h = await hashText(text);
+      setStatus(v, [
+        {label: v.issues.length ? 'Validação: pendências' : 'Validação: OK', cls: v.issues.length ? 'bad' : 'good'},
+        {label: v.hasPlaceholders ? 'Placeholders: sim' : 'Placeholders: não', cls: v.hasPlaceholders ? '' : 'good'},
+        {label: v.hasPending ? 'Contém [pending]' : 'Sem [pending]', cls: v.hasPending ? '' : 'good'},
+        {label: 'Hash: '+h}
+      ]);
+      const items = loadAudit();
+      items.unshift({at:d.generatedAt, template:d.templateName, jurisdiction:d.jurisdiction, hash:h});
+      saveAudit(items); renderAudit();
+      return {d,v,text,hash:h};
+    }
+
+    function download(name, content, type) {
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(new Blob([content], {type}));
+      a.download = name; a.click(); URL.revokeObjectURL(a.href);
+    }
+
+    $('gen').addEventListener('click', generate);
+    $('md').addEventListener('click', async ()=>{ const {d,text}=await generate(); download(`${d.templateId}-draft.md`, text, 'text/markdown;charset=utf-8'); });
+    $('json').addEventListener('click', async ()=>{ const {d,v,text,hash}=await generate(); download(`${d.templateId}-draft.json`, JSON.stringify({meta:{...d,hash,validation:v}, draft:text}, null, 2), 'application/json;charset=utf-8'); });
+    $('clearAudit').addEventListener('click', ()=>{ localStorage.removeItem('illk_audit'); renderAudit(); });
+    renderAudit();
+    generate();
   </script>
 </body>
 </html>

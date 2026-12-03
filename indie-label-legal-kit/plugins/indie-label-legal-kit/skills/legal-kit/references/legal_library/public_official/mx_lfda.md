@@ -38,5 +38,6 @@
 ## 4. Lacunas / Gaps
 
 - Direitos conexos: produtores de fonogramas têm direito de autorizar/proibir reprodução direta ou indireta, total ou parcial, de seus fonogramas e outros atos previstos em lei. `[LFDA, Art. 131, confirmado no texto bruto; escopo completo pending]`.
-- Obras por encomenda, remuneração, gestão coletiva, exceções/limitações: `[pending — leitura detalhada do texto bruto necessária]`.
+- Limitações/exceções: obras literárias e artísticas já divulgadas podem ser utilizadas sem autorização/remuneração em casos específicos, sem afetar exploração normal, citando fonte e sem alterar a obra (ex.: cita de textos). `[LFDA, Art. 148, confirmado no texto bruto; escopo completo pending]`.
+- Obras por encomenda, remuneração, gestão coletiva: `[pending — leitura detalhada do texto bruto necessária]`.
 - Atualizações/reformas posteriores à versão baixada: `[pending — confirmar consolidação vigente]`.

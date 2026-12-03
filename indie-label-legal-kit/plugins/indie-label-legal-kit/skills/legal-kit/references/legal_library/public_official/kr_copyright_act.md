@@ -37,4 +37,4 @@
 
 - Neighboring rights: `Art. 64` confirms protected categories (performances/phonograms/broadcasts); detailed rights, terms and remuneration `[pending — detailed reading required]`.
 - Exceptions/limitations, infringement remedies, collective management: `[pending — detailed reading of raw text required]`.
-- Consolidated Korean text: KLRI/law.go.kr checked on 2026-12-03; KLRI English page is JS-rendered and WIPO Lex indicates current English text unavailable (earlier 2024 reference). KCC English translation remains the verified raw source; confirm Korean consolidated text for legal effect. `[pending — confirm on law.go.kr/KLRI consolidated Korean text]`.
+- Consolidated Korean text: WIPO Lex KR348 Korean consolidated PDF (Act No. 21336, amended up to 2026-02-10, enforcement 2026-08-11) downloaded and extracted to `raw_sources/kr_copyright_act_ko_wipo_2026.md`; key articles 제10/11/12/13/14/39/45/46/64 confirmed present by grep. KCC English translation remains the readable verified source. Full Korean legal reading/confirmation still `[pending — Korean consolidated legal reading]`.
