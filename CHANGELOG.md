@@ -2,7 +2,11 @@
 
 Todas as mudanças relevantes deste projeto serão documentadas aqui.
 
+O formato segue [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e o projeto adota [Semantic Versioning](https://semver.org/lang/pt-BR/).
+
 ## [Unreleased]
+
+## [2.1.0] - 2026-12-03
 
 ### Added
 - GitHub Sponsors funding (`.github/FUNDING.yml`) and sponsor badges in READMEs.
@@ -11,6 +15,11 @@ Todas as mudanças relevantes deste projeto serão documentadas aqui.
 - Validator warnings for possible legal assertions without citation/`[pending]` and `--strict` mode.
 - Unit tests for `scripts/validate_plugin.py` (`tests/test_validate_plugin.py`).
 - `docs/ROADMAP.md`, `docs/USE_CASES.md`, additional anonymized example (`examples/sync_license_example.md`), and Mermaid flow in READMEs.
+- Release discipline: `docs/RELEASE.md`, tag-based release workflow, and GitHub Releases process.
+
+### Changed
+- Validator now checks local Markdown links and PT/EN template parity.
+- READMEs expanded with quick start prompts, coverage matrix, jurisdiction status, FAQ, limitations, and docs links.
 
 ## [2.0.0] - 2026-12-03
 
@@ -31,3 +40,7 @@ Todas as mudanças relevantes deste projeto serão documentadas aqui.
 - Proibição de citar regra jurídica sem fonte verificada; usar `[pending]` quando faltar base.
 - Proibição de dados pessoais reais em templates/exemplos.
 - Guardrails para direitos morais, IA/imagem/voz e LGPD.
+
+[Unreleased]: https://github.com/uaigoiano-max/indie-label-legal-kit/compare/v2.1.0...HEAD
+[2.1.0]: https://github.com/uaigoiano-max/indie-label-legal-kit/compare/v2.0.0...v2.1.0
+[2.0.0]: https://github.com/uaigoiano-max/indie-label-legal-kit/releases/tag/v2.0.0

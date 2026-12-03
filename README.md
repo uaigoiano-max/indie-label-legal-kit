@@ -7,7 +7,7 @@
 Contratos • Cláusulas • Agentes de IA • Base legal verificada • Validação automatizada
 
 [![Validate Plugin](https://github.com/uaigoiano-max/indie-label-legal-kit/actions/workflows/validate-plugin.yml/badge.svg)](https://github.com/uaigoiano-max/indie-label-legal-kit/actions/workflows/validate-plugin.yml)
-![Version](https://img.shields.io/badge/version-2.0.0-111827)
+![Version](https://img.shields.io/badge/version-2.1.0-111827)
 ![PT-BR](https://img.shields.io/badge/idioma-PT--BR-009c3b)
 ![EN](https://img.shields.io/badge/lang-EN-0A7EA4)
 ![License](https://img.shields.io/badge/license-MIT-2E7D32)
