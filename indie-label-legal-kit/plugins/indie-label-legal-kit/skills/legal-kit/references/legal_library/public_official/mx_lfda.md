@@ -36,5 +36,6 @@
 
 ## 4. Lacunas / Gaps
 
-- Obras por encomenda, direitos conexos, remuneração, gestão coletiva, exceções: `[pending — leitura detalhada do texto bruto necessária]`.
+- Direitos conexos: produtores de fonogramas têm direitos previstos na LFDA (ex.: `Art. 131` confirmado no texto bruto); escopo completo `[pending — leitura detalhada]`.
+- Obras por encomenda, remuneração, gestão coletiva, exceções/limitações: `[pending — leitura detalhada do texto bruto necessária]`.
 - Atualizações/reformas posteriores à versão baixada: `[pending — confirmar consolidação vigente]`.

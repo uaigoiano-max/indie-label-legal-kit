@@ -34,5 +34,6 @@
 
 ## 4. Gaps
 
-- Exact term calculations, exceptions/limitations, neighboring rights details, remuneration, infringement remedies: `[pending — detailed reading of raw text required]`.
+- Neighboring rights: protected performances/phonograms/broadcasts are provided (e.g., `Art. 64` confirmed in raw text); full scope `[pending — detailed reading required]`.
+- Exact term calculations, exceptions/limitations, remuneration, infringement remedies: `[pending — detailed reading of raw text required]`.
 - Confirmation against current consolidated Korean text and latest amendments: `[pending — confirm on law.go.kr/KLRI]`.

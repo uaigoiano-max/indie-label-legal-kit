@@ -12,11 +12,12 @@
 - [x] Aprofundamento inicial das 6 jurisdições recém-verificadas nas sínteses/matriz (com `[pending]` para detalhes ainda não conferidos)
 - [x] CLI MVP Node.js sem dependências (`scripts/kit_cli.mjs`: `list`, `validate`, `check-sources`)
 - [x] GitHub Pages com landing page bilíngue (`docs/index.html`)
+- [x] Matriz cláusula/jurisdição v1.0 (`docs/CLAUSE_JURISDICTION_MATRIX.md`)
 
 ## Next
-- [ ] Detalhamento jurídico aprofundado das 6 jurisdições recém-verificadas (exceções, conexos, cessão detalhada, consolidações/emendas vigentes)
+- [ ] Aprofundar detalhamento jurídico das 6 jurisdições recém-verificadas (exceções, conexos, cessão detalhada, consolidações/emendas vigentes)
 - [ ] Confirmar texto coreano consolidado da KR (law.go.kr/KLRI) além da tradução KCC
-- [ ] Matriz de jurisdição por cláusula (o que pode ser afirmado por país/fonte)
+- [ ] Refinar matriz por cláusula com mais dispositivos confirmados por jurisdição
 - [ ] Mais exemplos anonimizados por cenário e por público
 - [ ] Evoluir CLI para TypeScript (pacote npm): `validate`, `list`, `check-sources`, saída JSON
 - [ ] Evoluir site para catálogo/busca de docs (Fase 2 da visão de produto)

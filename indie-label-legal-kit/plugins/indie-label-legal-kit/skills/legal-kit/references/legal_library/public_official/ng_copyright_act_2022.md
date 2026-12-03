@@ -35,4 +35,5 @@
 
 ## 4. Gaps
 
-- Assignment/licensing formalities, ownership, infringement remedies, collective management, exceptions details: `[pending — detailed reading of raw text required]`.
+- Assignment/licence and exceptions: sections present in raw text (e.g., `s. 30`, `s. 20`); full scope/formalities `[pending — detailed reading required]`.
+- Ownership, infringement remedies, collective management, neighbouring rights details: `[pending — detailed reading of raw text required]`.

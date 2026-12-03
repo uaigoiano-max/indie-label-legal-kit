@@ -33,5 +33,6 @@
 
 ## 4. Gaps
 
-- Licensing formalities (s. 19/30), performer/producer rights, collective management, digital/IT interface: `[pending — detailed reading of raw text required]`.
+- Licences/assignments: `s. 18, 19, 30` present in raw text; full scope and formalities `[pending — detailed reading required]`.
+- Performer/producer rights, collective management, digital/IT interface, exceptions details: `[pending — detailed reading of raw text required]`.
 - Current consolidated amendments: `[pending — confirm on India Code]`.

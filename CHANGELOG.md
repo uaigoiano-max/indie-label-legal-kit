@@ -10,8 +10,10 @@ O formato segue [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e o 
 - GitHub Pages: landing page bilíngue redesenhada em `docs/index.html` (habilitada via `/docs`), com visual institucional/produto, métricas, status do kit, tabela de templates, seção antes/depois, painel Monkey In Space, demo CLI, OG image e favicon.
 - Exemplos antes/depois: `examples/before_after_nda.md` e `examples/before_after_beatmaker.md`.
 - Demo visual do CLI em GIF (`docs/assets/cli-demo.gif`) e badge de release nos READMEs.
+- Matriz cláusula/jurisdição v1.0 (`docs/CLAUSE_JURISDICTION_MATRIX.md`) com status por cláusula e observações por jurisdição.
 
 ### Changed
+- Aprofundamento inicial adicional das 6 jurisdições recém-verificadas: MX (Art. 131 fonogramas), KR (Art. 64 neighboring rights), NG (s.20/s.30), IN (s.30) confirmados como presentes no texto bruto; manifest e sínteses atualizados.
 - Topics do repositório atualizados para descoberta (contracts, legal-tech, open-source, indie-music, etc.).
 - READMEs com links para Site, exemplos antes/depois e demo visual.
 - Referências de repositório preparadas para transferência para `monkeyinspace-tech/indie-label-legal-kit` (READMEs, docs/site, CITATION, schema, changelog).
