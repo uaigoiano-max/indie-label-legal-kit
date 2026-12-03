@@ -27,3 +27,7 @@ indie-label-legal-kit/plugins/indie-label-legal-kit/skills/legal-kit/references/
 # Fontes brutas de legislacao (arquivos grandes, nao versionados)
 indie-label-legal-kit/plugins/indie-label-legal-kit/skills/legal-kit/references/legal_library/raw_sources/*
 !indie-label-legal-kit/plugins/indie-label-legal-kit/skills/legal-kit/references/legal_library/raw_sources/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
