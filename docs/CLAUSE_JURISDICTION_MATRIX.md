@@ -24,7 +24,7 @@
 | Prazo patrimonial / Economic term | ✅ vida+70 Art. 41 | ✅ vida+70 §302 | ✅ vida+100 Art. 29 | ✅ vida+80 Art. 21 | ✅ vida+70 Art. 39 | ⚠️ s.19 (confirmar) | ⚠️ confirmar | ✅ vida+60 s.22 |
 | Direitos conexos / Related rights | ✅ Art. 90 | ⚠️ §114 limitado | ⚠️ Art. 131 (fonogramas) | ⚠️ Art. 168/180 | ⚠️ Art. 64 | ⚠️ s.63 (performers) | ⚠️ confirmar | ⚠️ confirmar |
 | Exceções/limitações / Exceptions/limitations | ✅ Art. 46 | ✅ §107 fair use | ⚠️ Art. 148 (limitações, citar fonte) | ⚠️ Art. 32 (ensino/ilustração) | ⚠️ confirmar | ✅ s.20 (fair dealing) | ⚠️ s.12 (fair dealing, OCR) | ⚠️ s.52 (fair dealing) |
-| Obra por encomenda / Work made for hire | ⚠️ cuidado (sem equivalente automático) | ✅ §101/201(b) | ⚠️ confirmar | ⚠️ confirmar | ⚠️ confirmar | ⚠️ confirmar | ⚠️ confirmar | ⚠️ s.17 exceções |
+| Obra por encomenda / Work made for hire | ⚠️ cuidado (sem equivalente automático) | ✅ §101/201(b) | ⚠️ Art. 83 (comitente, salvo pacto) | ⚠️ confirmar | ⚠️ confirmar | ⚠️ confirmar | ⚠️ confirmar | ⚠️ s.17 exceções |
 | IA/voz/imagem / AI/voice/likeness | ⚠️ base Art. 4/5/27, sem lei específica | ⚠️ sem regra federal específica | `[pending]` | `[pending]` | `[pending]` | `[pending]` | `[pending]` | `[pending]` |
 | Remuneração/splits / Compensation/splits | Contratual | Contratual | Contratual | Contratual | Contratual | Contratual | Contratual | Contratual |
 | Dados pessoais / Personal data | ✅ LGPD | ⚠️ estadual/federal setorial | `[pending]` | `[pending]` | `[pending]` | `[pending]` | `[pending]` | `[pending]` |
@@ -44,8 +44,8 @@
 ### KR — Copyright Act (KCC English + WIPO Lex KO)
 - ✅ Confirmados: Art. 10 (criação sem formalidade; moral+economic rights), 11-14 (moral rights - presença), 16-22 (economic rights - presença), 39 (vida+70; coautoria último sobrevivente), 45 (cessão total/parcial; programa: derivado presumido), 46 (autorização; sem sublicessão sem consentimento), 64 (performances/phonograms/broadcasts protegidos - categorias confirmadas).
 - ✅ Evidência adicional: WIPO Lex KR348 PDF coreano consolidado (Act 21336, emendado até 2026-02-10, vigência 2026-08-11) baixado e extraído; artigos-chave 제10/11/12/13/14/39/45/46/64 confirmados por grep.
-- ⚠️ Pendentes: leitura jurídica completa do texto coreano consolidado, exceções detalhadas, escopo completo de conexos, remuneração.
-- Fontes: `raw_sources/kr_copyright_act.md`, `raw_sources/kr_copyright_act_ko_wipo_2026.md`.
+- ⚠️ Pendentes: leitura jurídica completa do texto coreano consolidado (mapeamento artigo-a-artigo criado com cruzamento KCC EN + KR348 KO grep + WIPO EN 2024 ref, mas não substitui leitura jurídica em coreano), exceções detalhadas, escopo completo de conexos, remuneração.
+- Fontes: `raw_sources/kr_copyright_act.md`, `raw_sources/kr_copyright_act_ko_wipo_2026.md`, `kr340en` (ref. WIPO EN 2024).
 
 ### NG — Copyright Act 2022
 - ✅ Confirmados: s.2, s.5, s.9-s.12, s.14, s.19, s.20 (fair dealing: private use, parody/satire/pastiche/caricature, research/private study, criticism/review/reporting; fatores de fair dealing), s.28 (first ownership no autor; exceções contrato/emprego), s.30 (copyright como bem móvel; cessão/testamento/operação de lei; limitação por atos), s.63 (performers: controle de fixação/reprodução, com condições).

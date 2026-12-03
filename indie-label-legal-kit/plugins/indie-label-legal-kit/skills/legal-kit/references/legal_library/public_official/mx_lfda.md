@@ -26,8 +26,10 @@
 | Direitos morais (faculdades) | `Art. 21` | Faculdades morais, incluindo divulgação/inedição e respeito à obra. `[confirmar enumeração completa no texto bruto]` |
 | Direitos patrimoniais | `Art. 27` | Titulares podem autorizar ou proibir usos patrimoniais (reprodução, distribuição, etc.). `[confirmar enumeração completa no texto bruto]` |
 | Vigência patrimonial | `Art. 29` | Regra geral: vida do autor e, a partir de sua morte, cem anos. Em coautoria, conta-se a partir da morte do último coautor. `[confirmado no texto bruto]` |
-| Transferência/licença | `Art. 30` | Titular patrimonial pode transferir direitos ou outorgar licenças conforme a lei. |
+| Transferência/licença | `Art. 30` | Titular patrimonial pode transferir livremente, conforme lei, direitos patrimoniais ou outorgar licenças exclusivas/não exclusivas; toda transmissão é onerosa e temporal. `[confirmado no texto bruto; redação completa pending]` |
 | Prazo supletivo de transmissão | `Art. 33` | Na falta de estipulação expressa, transmissão patrimonial considerada por 5 anos; excepcionalmente pode ser pactuada por mais de 15 anos quando a natureza da obra/investimento o justifique. `[confirmado no texto bruto]` |
+| Obra por encomenda/comissão | `Art. 83` | Salvo pacto em contrário, quem comissione/produza obra com colaboração remunerada goza da titularidade dos direitos patrimoniais e faculdades relativas à divulgação, integridade e coleção, conforme lei. `[confirmado no texto bruto; escopo completo pending]` |
+| Limitações/exceções | `Art. 148` | Obras literárias e artísticas já divulgadas podem ser utilizadas sem autorização/remuneração em casos específicos, sem afetar exploração normal, citando fonte e sem alterar (ex.: citação de textos). `[confirmado no texto bruto; escopo completo pending]` |
 | Direitos conexos — produtores de fonogramas | `Art. 131` | Produtores de fonogramas têm direito de autorizar/proibir reprodução direta ou indireta, total ou parcial, importação de cópias não autorizadas e distribuição pública do original/exemplares, entre outros atos. `[confirmado no texto bruto; enumeração completa pending]` |
 
 ## 3. Uso prudente em contratos / Safe contract use
@@ -37,7 +39,8 @@
 
 ## 4. Lacunas / Gaps
 
-- Direitos conexos: produtores de fonogramas têm direito de autorizar/proibir reprodução direta ou indireta, total ou parcial, de seus fonogramas e outros atos previstos em lei. `[LFDA, Art. 131, confirmado no texto bruto; escopo completo pending]`.
-- Limitações/exceções: obras literárias e artísticas já divulgadas podem ser utilizadas sem autorização/remuneração em casos específicos, sem afetar exploração normal, citando fonte e sem alterar a obra (ex.: cita de textos). `[LFDA, Art. 148, confirmado no texto bruto; escopo completo pending]`.
-- Obras por encomenda, remuneração, gestão coletiva: `[pending — leitura detalhada do texto bruto necessária]`.
+- Direitos conexos: `Art. 131` confirmado em parte (reprodução, importação não autorizada, distribuição pública); enumeração completa `[pending]`.
+- Limitações/exceções: `Art. 148` confirmado em parte (citação, condições gerais); demais hipóteses e escopo completo `[pending]`.
+- Obra por encomenda/comissão: `Art. 83` confirmado (titularidade patrimonial ao comitente, salvo pacto em contrário); alcance completo `[pending]`.
+- Remuneração, gestão coletiva, intérpretes/executantes: `[pending — leitura detalhada do texto bruto necessária]`.
 - Atualizações/reformas posteriores à versão baixada: `[pending — confirmar consolidação vigente]`.

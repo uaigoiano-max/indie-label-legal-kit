@@ -14,16 +14,16 @@
 - [x] CLI TypeScript/npm (`cli/`, `npm run build`, `--json`, `--strict`)
 - [x] GitHub Pages com landing page bilíngue, catálogo/busca e Painel MVP (`docs/index.html`, `docs/panel/index.html`)
 - [x] Matriz cláusula/jurisdição v1.1 (`docs/CLAUSE_JURISDICTION_MATRIX.md`)
-- [x] KR: WIPO Lex KR348 PDF coreano consolidado (Act 21336, 2026-02-10) baixado e extraído; artigos-chave 제10/11/12/13/14/39/45/46/64 confirmados por grep; leitura jurídica completa em coreano ainda `[pending]`
-- [x] Painel MVP avançado (estático): 18 templates, validação básica, exportação .md/.json, trilha local de auditoria (localStorage)
+- [x] KR: WIPO Lex KR348 PDF coreano consolidado (Act 21336, 2026-02-10) baixado e extraído; artigos-chave confirmados por grep; mapeamento artigo-a-artigo (KCC EN + KR348 KO + WIPO EN 2024 ref) criado na síntese; leitura jurídica completa em coreano ainda `[pending]`
+- [x] Painel schema-driven (estático, integration-ready): 18 templates com campos dinâmicos, validação, export .md/.json, fluxo draft/review/approved/signed-placeholder, trilha local exportável, adapters stub (Auth/Signature/Audit)
 
 ## Next
 - [ ] Consolidar leitura jurídica profunda por dispositivo nas 6 jurisdições (exceções completas, conexos, cessão formal, gestão coletiva, emendas/consolidações vigentes)
-- [ ] Leitura jurídica completa do texto coreano consolidado KR (KR348) e mapeamento artigo-a-artigo com a síntese EN
-- [ ] Refinar matriz por cláusula com mais dispositivos confirmados por jurisdição
+- [ ] Leitura jurídica completa do texto coreano consolidado KR (KR348) por revisor fluente em coreano; validar/refinar mapeamento artigo-a-artigo existente
+- [ ] Refinar matriz por cláusula com mais dispositivos confirmados por jurisdição (leitura exaustiva dos raws restantes)
 - [ ] Mais exemplos anonimizados por cenário e por público
 - [ ] Catálogo/busca com metadados gerados a partir de frontmatter/manifest
-- [ ] Evoluir painel para formulários completos por template com schema, autenticação, assinatura e trilha server-side
+- [ ] Integrar painel com backend real: auth OIDC/OAuth, assinatura (DocuSign/Clicksign/provider-agnostic), auditoria server-side append-only, persistência e permissões
 
 ## Later
 - [ ] Cobertura adicional de jurisdições com fontes oficiais verificadas
