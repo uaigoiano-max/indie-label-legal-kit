@@ -8,11 +8,10 @@
 - [x] Exemplos anonimizados e governança do projeto
 - [x] Release discipline: SemVer, CHANGELOG, tag/release workflow, docs/RELEASE.md
 - [x] Novos templates: beatmaker/produtor e featuring/colaboração (PT/EN)
-- [x] Desbloqueio parcial de jurisdições: MX, CO, NG, ZA, IN movidas para `verified` com texto bruto e 5 dispositivos-chave conferidos
+- [x] Jurisdições desbloqueadas: MX, CO, KR, NG, ZA, IN movidas para `verified` com texto bruto e 5 dispositivos-chave conferidos (25 verified / 0 pending / 0 blocked)
 
 ## Next
-- [ ] Desbloquear Coreia do Sul (KR): baixar texto consolidado oficial e conferir 5 dispositivos-chave
-- [ ] Detalhamento jurídico das 5 jurisdições recém-verificadas (prazo, cessão, moral rights, conexos, exceções)
+- [ ] Detalhamento jurídico das 6 jurisdições recém-verificadas (prazo, cessão, moral rights, conexos, exceções)
 - [ ] Adicionar templates: sample clearance, merch/licensing, live/tour, work-for-hire/músico de sessão
 - [ ] Matriz de jurisdição por cláusula (o que pode ser afirmado por país/fonte)
 - [ ] Mais exemplos anonimizados por cenário e por público

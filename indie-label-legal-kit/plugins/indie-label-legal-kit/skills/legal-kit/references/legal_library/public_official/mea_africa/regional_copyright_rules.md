@@ -1,17 +1,16 @@
 # Regras Regionais de Direito Autoral — Oriente Médio, África e Sul da Ásia
 # Regional Copyright Rules — Middle East, Africa and South Asia
 
-**Versão / Version:** 1.1
-**Data / Date:** 2026-12-02
-**Cobertura / Coverage:** Nigéria e África do Sul `[blocked]`; Índia `[blocked]`
+**Versão / Version:** 1.2
+**Data / Date:** 2026-12-03
+**Cobertura / Coverage:** Nigéria, África do Sul e Índia `[verified]`; Oriente Médio `[pending]`
 **Idioma / Language:** Bilíngue PT/EN
 
-> **Aviso obrigatório / Mandatory notice:** nenhuma das jurisdições desta ficha teve o texto oficial
-> baixado até 2026-12-02. **Nenhuma regra jurídica é afirmada aqui.** O conteúdo abaixo é um plano de
-> coleta e um conjunto de advertências, não uma síntese normativa.
+> **Regra / Rule:** NG, ZA e IN têm texto oficial baixado e 5 dispositivos-chave conferidos no manifest.
+> Cite o dispositivo exato no texto bruto; detalhes não conferidos permanecem `[pending — confirmar no texto bruto]`.
 >
-> None of the jurisdictions in this sheet had its official text downloaded by 2026-12-02. **No legal rule
-> is stated here.** The content below is a collection plan and a set of warnings, not a normative summary.
+> NG, ZA and IN have official texts downloaded and 5 key provisions verified in the manifest.
+> Cite the exact provision in the raw text; unconfirmed details remain `[pending — confirm in raw text]`.
 
 ---
 
@@ -23,27 +22,25 @@ correta é registrar a lacuna e impedir o uso da jurisdição em contratos.
 The project rule forbids citing an article, term or tax from memory. Without the official text, the only
 correct conduct is to record the gap and block the jurisdiction from contract use.
 
-| Jurisdição | Fonte oficial planejada | Falha registrada | Status |
+| Jurisdição | Fonte oficial | Arquivo bruto | Status |
 |---|---|---|---|
-| Nigéria | `https://plac.gov.ng/laws/Copyright%20Act%202022.pdf` | DNS não resolveu | `[blocked]` |
-| África do Sul | `https://www.gov.za/sites/default/files/gcis_document/201409/act98of1978.pdf` | 404 / página removida | `[blocked]` |
-| Índia | `http://copyright.gov.in/Documents/CopyrightAct1957.pdf` | 403 e timeout | `[blocked]` |
+| Nigéria | `https://copyright.gov.ng/CopyrightAct` | `raw_sources/ng_copyright_act_2022.md` | `[verified]` |
+| África do Sul | `https://www.gov.za/sites/default/files/gcis_document/201504/act-98-1978.pdf` | `raw_sources/za_copyright_act_1978.md` | `[verified]` |
+| Índia | `https://www.indiacode.nic.in/bitstream/123456789/15356/1/the_copyright_act%2C_1957.pdf` | `raw_sources/in_copyright_act_1957.md` | `[verified]` |
 
 ---
 
-## 2. Nigéria / Nigeria `[blocked]`
+## 2. Nigéria / Nigeria `[verified]`
 
-**Lei aplicável / Applicable statute:** Copyright Act 2022 (substitui o Copyright Act de 1988).
-**Arquivo local / Local file:** `raw_sources/ng_copyright_act_2022.md` — **não existe**.
+**Lei aplicável / Applicable statute:** Copyright Act 2022.
+**Arquivo local / Local file:** `raw_sources/ng_copyright_act_2022.md` `[verified]`
+**Síntese / Summary:** `public_official/ng_copyright_act_2022.md`
 
-### 2.1 O que precisa ser verificado antes de qualquer uso / What must be verified before any use
+### 2.1 Dispositivos conferidos / Verified provisions
 
-1. Prazo de proteção de obras literárias e musicais.
-2. Prazo e regime dos direitos conexos (intérpretes e produtores de fonogramas).
-3. Titularidade em obra feita por empregado ou por encomenda.
-4. Direitos morais: conteúdo, duração e possibilidade de renúncia.
-5. Forma exigida para cessão e licença.
-6. Regime de gestão coletiva e entidades aprovadas.
+- **PT/EN:** Obras elegíveis `[s. 2]`; nacionalidade/residência habitual `[s. 5]`; natureza do copyright em obras literárias/musicais `[s. 9]`; fonogramas `[s. 12]`; duração `[s. 19]`.
+- **PT:** Prazo exato, cessão, moral rights detalhados e gestão coletiva exigem confirmação no texto bruto. `[pending — confirmar no texto bruto]`
+- **EN:** Exact term, assignment, detailed moral rights and collective management require confirmation in the raw text. `[pending — confirm in raw text]`
 7. Exceções e limitações (fair dealing e uso privado).
 8. Regras de execução pública e radiodifusão.
 
@@ -58,50 +55,38 @@ correct conduct is to record the gap and block the jurisdiction from contract us
 
 ---
 
-## 3. África do Sul / South Africa `[blocked]`
+## 3. África do Sul / South Africa `[verified]`
 
-**Lei aplicável / Applicable statute:** Copyright Act 98 of 1978, com emendas.
-**Arquivo local / Local file:** `raw_sources/za_copyright_act_1978.md` — **não existe**.
+**Lei aplicável / Applicable statute:** Copyright Act 98 of 1978.
+**Arquivo local / Local file:** `raw_sources/za_copyright_act_1978.md` `[verified]`
+**Síntese / Summary:** `public_official/za_copyright_act_1978.md`
 
-### 3.1 O que precisa ser verificado / What must be verified
+### 3.1 Dispositivos conferidos / Verified provisions
 
-1. Prazo geral e prazo de obras publicadas postumamente.
-2. Direitos morais: a lei sul-africana é frequentemente descrita como de proteção mais limitada; confirmar dispositivo por dispositivo.
-3. Titularidade em obras feitas sob encomenda e no curso de emprego.
-4. Regime de cessão e licenças.
-5. Direitos conexos de intérpretes e produtores de fonogramas.
-6. Gestão coletiva e entidades reconhecidas.
-7. Status do Copyright Amendment Bill e sua eventual vigência.
+- **PT/EN:** Copyright em obras literárias/musicais `[s. 6]`; natureza em obras artísticas `[s. 7]`; exceções gerais `[s. 12]`; infração `[s. 23]`; aplicação a obras anteriores `[s. 43]`.
+- **PT:** Prazo, cessão, moral rights detalhados e status de emendas/Bill exigem confirmação no texto bruto. `[pending — confirmar no texto bruto]`
+- **EN:** Term, assignment, detailed moral rights and amendment/Bill status require confirmation in the raw text. `[pending — confirm in raw text]`
 
 > **Ponto crítico / Critical point:** o Copyright Amendment Bill teve tramitação longa e contestada. Não
 > afirmar que está em vigor nem que foi vetado sem consultar o Parlamento e o Government Gazette.
->
-> The Copyright Amendment Bill had a long and contested passage. Do not state that it is in force or was
-> vetoed without checking Parliament and the Government Gazette.
 
 ---
 
-## 4. Índia / India `[blocked]`
+## 4. Índia / India `[verified]`
 
-**Lei aplicável / Applicable statute:** Copyright Act, 1957, com emendas de 2012 e posteriores.
-**Arquivo local / Local file:** `raw_sources/in_copyright_act_1957.md` — **não existe**.
+**Lei aplicável / Applicable statute:** Copyright Act, 1957.
+**Arquivo local / Local file:** `raw_sources/in_copyright_act_1957.md` `[verified]`
+**Síntese / Summary:** `public_official/in_copyright_act_1957.md`
 
-### 4.1 O que precisa ser verificado / What must be verified
+### 4.1 Dispositivos conferidos / Verified provisions
 
-1. Prazo de vida + 60 anos (alegação comum) — **confirmar no texto**, não assumir.
-2. Direitos morais e seu caráter perpétuo.
-3. Titularidade em obras feitas no curso de emprego.
-4. Cessão e licenciamento: forma e limites.
-5. Direitos conexos de intérpretes, produtores de fonogramas e organismos de radiodifusão.
-6. Fair dealing e exceções educacionais.
-7. Gestão coletiva e entidades registradas.
-8. Regras de cópia privada e armazenamento eletrônico.
+- **PT/EN:** Significado de copyright `[s. 14]`; primeiro titular `[s. 17]`; prazo `[s. 22]`; direitos especiais do autor `[s. 57]`; infração penal `[s. 63]`.
+- **PT:** Prazo exato, cessão/licença, conexos e exceções exigem confirmação no texto bruto e emendas vigentes. `[pending — confirmar no texto bruto]`
+- **EN:** Exact term, assignment/licensing, related rights and exceptions require confirmation in the raw text and current amendments. `[pending — confirm in raw text]`
 
-> **Não citar / Do not cite:** o prazo indiano de memória. A diferença entre 60 e 70 anos muda o
-> cálculo de domínio público e o valor de catálogo.
+> **Não citar / Do not cite:** o prazo indiano de memória. Confirmar sempre no texto bruto/India Code.
 >
-> Do not cite the Indian term from memory. The difference between 60 and 70 years changes the public
-> domain calculation and catalogue value.
+> Do not cite the Indian term from memory. Always confirm in the raw text/India Code.
 
 ---
 
@@ -155,8 +140,8 @@ the agent must:
 
 ## 8. Itens não verificados / Unverified items
 
-- Nigéria: todo o conteúdo. `[blocked]`
-- África do Sul: todo o conteúdo. `[blocked]`
-- Índia: todo o conteúdo. `[blocked]`
+- Nigéria: prazo exato, cessão, moral rights detalhados, gestão coletiva. `[pending — confirmar no texto bruto]`
+- África do Sul: prazo, cessão, moral rights detalhados, status de emendas/Bill. `[pending — confirmar no texto bruto]`
+- Índia: prazo exato, cessão/licença, conexos, exceções, emendas consolidadas. `[pending — confirmar no texto bruto]`
 - Oriente Médio: todo o conteúdo. `[pending]`
 - Jurisprudência: toda. `[pending]` — proibido citar sem decisão baixada.

@@ -7,7 +7,7 @@
 Contratos • Cláusulas • Agentes de IA • Base legal verificada • Validação automatizada
 
 [![Validate Plugin](https://github.com/uaigoiano-max/indie-label-legal-kit/actions/workflows/validate-plugin.yml/badge.svg)](https://github.com/uaigoiano-max/indie-label-legal-kit/actions/workflows/validate-plugin.yml)
-![Version](https://img.shields.io/badge/version-2.2.0-111827)
+![Version](https://img.shields.io/badge/version-2.2.1-111827)
 ![PT-BR](https://img.shields.io/badge/idioma-PT--BR-009c3b)
 ![EN](https://img.shields.io/badge/lang-EN-0A7EA4)
 ![License](https://img.shields.io/badge/license-MIT-2E7D32)
@@ -102,11 +102,11 @@ python scripts/validate_plugin.py
 
 | Status | Quantidade | Jurisdições/fontes |
 |---|---:|---|
-| **Verified** | 24 | Brasil (Lei 9.610, 9.609, LGPD), EUA, Reino Unido, UE (2001/29, 2019/790), Berna, Roma, WCT, WPPT, TRIPS, Canadá, Alemanha, França, Espanha, Suécia, Japão, Austrália, México (LFDA), Colômbia (Ley 23/1982), Nigéria (Copyright Act 2022), África do Sul (Copyright Act 1978), Índia (Copyright Act 1957) |
-| **Pending** | 1 | Coreia do Sul (fonte oficial identificada; texto bruto ainda não verificado com 5 dispositivos-chave) |
+| **Verified** | 25 | Brasil (Lei 9.610, 9.609, LGPD), EUA, Reino Unido, UE (2001/29, 2019/790), Berna, Roma, WCT, WPPT, TRIPS, Canadá, Alemanha, França, Espanha, Suécia, Japão, Austrália, México (LFDA), Colômbia (Ley 23/1982), Coreia do Sul (Copyright Act), Nigéria (Copyright Act 2022), África do Sul (Copyright Act 1978), Índia (Copyright Act 1957) |
+| **Pending** | 0 | — |
 | **Blocked** | 0 | — |
 
-> Fonte completa: [`sources_manifest.json`](indie-label-legal-kit/plugins/indie-label-legal-kit/skills/legal-kit/references/legal_library/sources_manifest.json). Regras de jurisdição `pending` devem ser marcadas `[pending]` até verificação no texto bruto.
+> Fonte completa: [`sources_manifest.json`](indie-label-legal-kit/plugins/indie-label-legal-kit/skills/legal-kit/references/legal_library/sources_manifest.json). Toda regra citada deve apontar para fonte verificada no texto bruto; detalhes não conferidos permanecem `[pending]`.
 
 ## O que o kit não faz
 

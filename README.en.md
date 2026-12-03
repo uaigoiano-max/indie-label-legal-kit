@@ -7,7 +7,7 @@
 Contracts • Clauses • AI Agents • Verified legal knowledge base • Automated validation
 
 [![Validate Plugin](https://github.com/uaigoiano-max/indie-label-legal-kit/actions/workflows/validate-plugin.yml/badge.svg)](https://github.com/uaigoiano-max/indie-label-legal-kit/actions/workflows/validate-plugin.yml)
-![Version](https://img.shields.io/badge/version-2.2.0-111827)
+![Version](https://img.shields.io/badge/version-2.2.1-111827)
 ![PT-BR](https://img.shields.io/badge/lang-PT--BR-009c3b)
 ![EN](https://img.shields.io/badge/language-EN-0A7EA4)
 ![License](https://img.shields.io/badge/license-MIT-2E7D32)
@@ -102,11 +102,11 @@ python scripts/validate_plugin.py
 
 | Status | Count | Jurisdictions/sources |
 |---|---:|---|
-| **Verified** | 24 | Brazil (Law 9.610, 9.609, LGPD), US, UK, EU (2001/29, 2019/790), Berne, Rome, WCT, WPPT, TRIPS, Canada, Germany, France, Spain, Sweden, Japan, Australia, Mexico (LFDA), Colombia (Law 23/1982), Nigeria (Copyright Act 2022), South Africa (Copyright Act 1978), India (Copyright Act 1957) |
-| **Pending** | 1 | South Korea (official source identified; raw text not yet verified with 5 key provisions) |
+| **Verified** | 25 | Brazil (Law 9.610, 9.609, LGPD), US, UK, EU (2001/29, 2019/790), Berne, Rome, WCT, WPPT, TRIPS, Canada, Germany, France, Spain, Sweden, Japan, Australia, Mexico (LFDA), Colombia (Law 23/1982), South Korea (Copyright Act), Nigeria (Copyright Act 2022), South Africa (Copyright Act 1978), India (Copyright Act 1957) |
+| **Pending** | 0 | — |
 | **Blocked** | 0 | — |
 
-> Full source: [`sources_manifest.json`](indie-label-legal-kit/plugins/indie-label-legal-kit/skills/legal-kit/references/legal_library/sources_manifest.json). Rules from `pending` jurisdictions must be marked `[pending]` until verified against the raw text.
+> Full source: [`sources_manifest.json`](indie-label-legal-kit/plugins/indie-label-legal-kit/skills/legal-kit/references/legal_library/sources_manifest.json). Every cited rule must point to a verified raw source; unverified details remain `[pending]`.
 
 ## What the kit does not do
 

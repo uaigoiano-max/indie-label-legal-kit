@@ -1,9 +1,9 @@
 # Regras Regionais de Direito Autoral — Américas
 # Regional Copyright Rules — Americas
 
-**Versão / Version:** 1.1
-**Data / Date:** 2026-12-02
-**Cobertura / Coverage:** Brasil, Estados Unidos, Canadá `[verified]`; México, Colômbia `[pending]`
+**Versão / Version:** 1.2
+**Data / Date:** 2026-12-03
+**Cobertura / Coverage:** Brasil, Estados Unidos, Canadá, México, Colômbia `[verified]`
 **Idioma / Language:** Bilíngue PT/EN
 
 > **Regra / Rule:** cada afirmação cita o dispositivo. Itens `[pending]` não podem ser usados em contrato.
@@ -162,37 +162,43 @@
 
 ---
 
-## 4. México `[pending]`
+## 4. México `[verified]`
 
-**Fonte prevista / Planned source:** Ley Federal del Derecho de Autor — `https://www.diputados.gob.mx/LeyesBiblio/pdf/LFDA.pdf`
-**Status:** `[blocked]` — o domínio `diputados.gob.mx` não respondeu (timeout) nas tentativas de 2026-12-02.
+**Fonte / Source:** Ley Federal del Derecho de Autor (LFDA) — `https://www.diputados.gob.mx/LeyesBiblio/pdf/LFDA.pdf`
+**Arquivo / File:** `raw_sources/mx_ley_federal_derecho_autor.md` `[verified]`
+**Síntese / Summary:** `public_official/mx_lfda.md`
 
-- **PT:** Nenhuma regra mexicana é afirmada nesta versão. A ficha será completada após o download do texto oficial.
-- **EN:** No Mexican rule is stated in this version. The sheet will be completed after the official text is downloaded.
-- **PT:** Não usar cláusulas com prazo, cessão ou direitos morais do México sem verificação.
-- **EN:** Do not use Mexican term, assignment or moral-rights clauses without verification.
+- **PT:** Direitos morais previstos e exercíveis conforme LFDA. `[LFDA, Arts. 18, 21]`
+- **EN:** Moral rights are provided under the LFDA. `[LFDA, Arts. 18, 21]`
+- **PT:** Direitos patrimoniais incluem autorizar/proibir usos previstos em lei. `[LFDA, Art. 27]`
+- **EN:** Economic rights include authorizing/prohibiting statutory uses. `[LFDA, Art. 27]`
+- **PT:** Vigência patrimonial e demais detalhes (cessão, obra por encomenda, conexos) requerem confirmação no texto bruto. `[pending — confirmar Art. 29 e dispositivos correlatos no texto bruto]`
+- **EN:** Economic term and other details (assignment, commissioned work, related rights) require confirmation in the raw text. `[pending — confirm Art. 29 and related provisions in raw text]`
 
 ---
 
-## 5. Colômbia `[pending]`
+## 5. Colômbia `[verified]`
 
-**Fonte prevista / Planned source:** Ley 23 de 1982 — `https://www.mincit.gov.co/servicios/derecho-de-autor/normatividad/ley-23-de-1982`
-**Status:** `[pending]` — texto ainda não baixado.
+**Fonte / Source:** Ley 23 de 1982 — `https://derechodeautor.gov.co/sites/default/files/2024-02/LEY%2023%20DEL%2028%20DE%20ENERO%20DE%201982%20%20LEY%20DE%20DERECHOS%20DE%20AUTOR.pdf`
+**Arquivo / File:** `raw_sources/co_ley_23_1982.md` `[verified]`
+**Síntese / Summary:** `public_official/co_ley_23_1982.md`
 
-- **PT:** Nenhuma regra colombiana é afirmada nesta versão.
-- **EN:** No Colombian rule is stated in this version.
+- **PT:** Proteção a autores de obras literárias, científicas e artísticas. `[Ley 23/1982, Art. 1]`
+- **EN:** Protection for authors of literary, scientific and artistic works. `[Law 23/1982, Art. 1]`
+- **PT:** Direitos morais e outros dispositivos conferidos no texto bruto; detalhes de prazo/cessão/conexos exigem confirmação. `[Ley 23/1982, Arts. 30, 23, 28; pending — confirmar redação e consolidação]`
+- **EN:** Moral rights and other provisions confirmed in raw text; term/assignment/related-rights details require confirmation. `[Law 23/1982, Arts. 30, 23, 28; pending — confirm wording and consolidation]`
 
 ---
 
 ## 6. Quadro-resumo das Américas / Americas summary table
 
-| Tema | Brasil | EUA | Canadá |
-|---|---|---|---|
-| Titular inicial | Autor pessoa física `[Art. 11]` | Autor; empregador em work for hire `[§ 201(b)]` | Autor; empregador no emprego `[s. 13(3)]` |
-| Direitos morais | Inalienáveis `[Art. 27]` | Só artes visuais `[§ 106A]` | Paternidade e integridade `[s. 14.1]` |
-| Cessão | Escrita para total/definitiva; sem escrito, 5 anos `[Art. 49]` | Instrumento escrito assinado `[§ 204(a)]` | Verificar forma exigida |
-| Prazo | vida + 70 `[Art. 41]` | vida + 70 `[§ 302(a)]` | vida + 70 `[s. 6]` |
-| Fonograma | Produtor protegido `[Art. 93]` | Direitos limitados `[§ 114]` | Produtor protegido `[s. 18]` |
+| Tema | Brasil | EUA | Canadá | México | Colômbia |
+|---|---|---|---|---|---|
+| Titular inicial | Autor pessoa física `[Art. 11]` | Autor; empregador em work for hire `[§ 201(b)]` | Autor; empregador no emprego `[s. 13(3)]` | `[pending — confirmar]` | `[pending — confirmar]` |
+| Direitos morais | Inalienáveis `[Art. 27]` | Só artes visuais `[§ 106A]` | Paternidade e integridade `[s. 14.1]` | Previstos `[LFDA, Arts. 18, 21]` | Previstos `[Ley 23/1982, Art. 30]` |
+| Cessão | Escrita para total/definitiva; sem escrito, 5 anos `[Art. 49]` | Instrumento escrito assinado `[§ 204(a)]` | Verificar forma exigida | `[pending — confirmar]` | `[pending — confirmar]` |
+| Prazo | vida + 70 `[Art. 41]` | vida + 70 `[§ 302(a)]` | vida + 70 `[s. 6]` | `[pending — confirmar Art. 29]` | `[pending — confirmar]` |
+| Fonograma | Produtor protegido `[Art. 93]` | Direitos limitados `[§ 114]` | Produtor protegido `[s. 18]` | `[pending — confirmar]` | `[pending — confirmar]` |
 
 ---
 
@@ -213,7 +219,7 @@
 
 ## 8. Itens não verificados / Unverified items
 
-- México: todo o conteúdo. `[pending]`
-- Colômbia: todo o conteúdo. `[pending]`
+- México: prazo exato, cessão, obra por encomenda, direitos conexos e regulamentos. `[pending — confirmar no texto bruto]`
+- Colômbia: consolidação com leis complementares, prazo, cessão e gestão coletiva. `[pending — confirmar no texto bruto]`
 - Regulamentos de gestão coletiva (ECAD, SOCAN, Re:Sound, MLC, SoundExchange). `[pending]`
 - Jurisprudência de qualquer dos países. `[pending]` — proibido citar sem decisão baixada.

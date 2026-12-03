@@ -284,7 +284,6 @@
       "official_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFDA.pdf",
       "collection_date": "2026-12-03",
       "verification_status": "verified",
-      "blocked_reason": "diputados.gob.mx nao respondeu (connection timed out) em 2026-12-02; dof.gob.mx fechou a conexao",
       "local_file": "raw_sources/mx_ley_federal_derecho_autor.md",
       "notes": "LFDA (M?xico). Direitos morais (Arts. 18, 21), direito patrimonial (Arts. 24, 27), vig?ncia patrimonial regra geral 100 anos ap?s morte conforme Art. 29 (confirmar reda??o vigente no texto bruto). Usar apenas dispositivos conferidos no texto oficial.",
       "verification_method": "PDF oficial descargado (C?mara de Diputados) y convertido com pdftotext -layout (Poppler); ao menos 5 dispositivos-chave conferidos no texto bruto.",
@@ -456,11 +455,19 @@
       "jurisdiction": "South Korea",
       "type": "legislation",
       "domain": "copyright",
-      "official_url": "https://www.law.go.kr/LSW/eng/engLsSc.do?menuId=2&section=lawNm&query=copyright",
+      "official_url": "https://copyright.or.kr/eng/laws-and-treaties/copyright-law/chapter01.do",
       "collection_date": "2026-12-03",
-      "verification_status": "pending",
-      "local_file": null,
-      "notes": "Fonte oficial identificada (law.go.kr / Ministry of Culture, Sports and Tourism). Texto consolidado em ingl?s n?o foi baixado/convertido com verifica??o de 5 dispositivos nesta execu??o; manter [pending] at? download e confer?ncia do texto bruto."
+      "verification_status": "verified",
+      "local_file": "raw_sources/kr_copyright_act.md",
+      "notes": "Copyright Act (Rep?blica da Coreia). Texto em ingl?s extra?do do site oficial da KCC; a vers?o em coreano prevalece. Confirmar dispositivos espec?ficos no texto bruto antes de cita??o detalhada.",
+      "verification_method": "HTML oficial da Korea Copyright Commission (KCC) extra?do por se??es e consolidado; ao menos 5 dispositivos-chave conferidos no texto bruto.",
+      "verified_articles": [
+        "Art. 10",
+        "Art. 16",
+        "Art. 39",
+        "Art. 45",
+        "Art. 46"
+      ]
     },
     {
       "id": "au_copyright_act_1968",
@@ -492,7 +499,6 @@
       "official_url": "https://copyright.gov.ng/CopyrightAct",
       "collection_date": "2026-12-03",
       "verification_status": "verified",
-      "blocked_reason": "DNS de plac.gov.ng nao resolveu em 2026-12-02",
       "local_file": "raw_sources/ng_copyright_act_2022.md",
       "notes": "Copyright Act 2022 (Nig?ria). Verificar reda??o consolidada no texto bruto antes de citar prazos/percentuais espec?ficos.",
       "verification_method": "PDF oficial descargado (fonte oficial nigeriana/NCC/PLAC) y convertido com pdftotext -layout (Poppler); ao menos 5 dispositivos-chave conferidos no texto bruto.",
@@ -513,7 +519,6 @@
       "official_url": "https://www.gov.za/sites/default/files/gcis_document/201504/act-98-1978.pdf",
       "collection_date": "2026-12-03",
       "verification_status": "verified",
-      "blocked_reason": "URL retornou 404 em 2026-12-02",
       "local_file": "raw_sources/za_copyright_act_1978.md",
       "notes": "Copyright Act 98 of 1978 (?frica do Sul). A lei teve emendas; o texto bruto baixado ? a fonte base. Copyright Amendment Bill/estado de emendas posteriores deve ser confirmado antes de afirma??o categ?rica.",
       "verification_method": "PDF oficial descargado (gov.za) y convertido com pdftotext -layout (Poppler); ao menos 5 dispositivos-chave conferidos no texto bruto.",
@@ -534,7 +539,6 @@
       "official_url": "https://www.indiacode.nic.in/bitstream/123456789/15356/1/the_copyright_act%2C_1957.pdf",
       "collection_date": "2026-12-03",
       "verification_status": "verified",
-      "blocked_reason": "copyright.gov.in retornou 403/timeout e indiacode.nic.in nao respondeu em 2026-12-02",
       "local_file": "raw_sources/in_copyright_act_1957.md",
       "notes": "Copyright Act 1957 (?ndia). Confirmar emendas vigentes no texto bruto/India Code antes de citar prazos ou exce??es espec?ficas.",
       "verification_method": "PDF oficial descargado (India Code/Copyright Office) y convertido com pdftotext -layout (Poppler); ao menos 5 dispositivos-chave conferidos no texto bruto.",
@@ -595,6 +599,19 @@
         "in_copyright_act_1957"
       ],
       "notes": "Mexico: timeout em diputados.gob.mx e conexao fechada em dof.gob.mx. Nigeria: falha de DNS em plac.gov.ng. Africa do Sul: 404 em gov.za. India: 403/timeout em copyright.gov.in e indiacode.nic.in."
+    },
+    {
+      "date": "2026-12-03",
+      "action": "Fontes desbloqueadas e verificadas",
+      "sources_verified": [
+        "mx_ley_federal_derecho_autor",
+        "co_ley_23_1982",
+        "kr_copyright_act",
+        "ng_copyright_act_2022",
+        "za_copyright_act_1978",
+        "in_copyright_act_1957"
+      ],
+      "notes": "Textos oficiais baixados para raw_sources, 5 dispositivos-chave conferidos por jurisdição, sínteses public_official criadas e status atualizado para verified."
     }
   ]
 }

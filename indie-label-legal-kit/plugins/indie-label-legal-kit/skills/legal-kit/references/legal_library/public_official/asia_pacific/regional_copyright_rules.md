@@ -1,9 +1,9 @@
 # Regras Regionais de Direito Autoral — Ásia-Pacífico
 # Regional Copyright Rules — Asia-Pacific
 
-**Versão / Version:** 1.1
-**Data / Date:** 2026-12-02
-**Cobertura / Coverage:** Japão e Austrália `[verified]`; Coreia do Sul `[pending]`; Índia registrada em `mea_africa/regional_copyright_rules.md` `[blocked]`
+**Versão / Version:** 1.2
+**Data / Date:** 2026-12-03
+**Cobertura / Coverage:** Japão, Austrália e Coreia do Sul `[verified]`; Índia `[verified]` (ficha detalhada em `mea_africa/regional_copyright_rules.md`)
 **Idioma / Language:** Bilíngue PT/EN
 
 > **Regra / Rule:** cada afirmação cita o dispositivo. Itens `[pending]` não podem ser usados em contrato.
@@ -65,15 +65,18 @@
 
 ---
 
-## 2. Coreia do Sul / South Korea `[pending]`
+## 2. Coreia do Sul / South Korea `[verified]`
 
-**Fonte prevista / Planned source:** Copyright Act — `https://elaw.klri.re.kr/eng_mobile/viewer.do?hseq=54430`
-**Status:** `[pending]` — texto não baixado.
+**Fonte / Source:** Copyright Act (KCC English translation) — `https://copyright.or.kr/eng/laws-and-treaties/copyright-law/chapter01.do`
+**Arquivo / File:** `raw_sources/kr_copyright_act.md` `[verified]`
+**Síntese / Summary:** `public_official/kr_copyright_act.md`
 
-- **PT:** Nenhuma regra sul-coreana é afirmada nesta versão. A ficha será completada após o download e a verificação do texto oficial.
-- **EN:** No South Korean rule is stated in this version. The sheet will be completed after the official text is downloaded and verified.
-- **PT:** Não usar cláusulas de prazo, cessão, direitos morais ou gestão coletiva da Coreia do Sul sem verificação.
-- **EN:** Do not use South Korean term, assignment, moral-rights or collective-management clauses without verification.
+- **PT:** Direito moral de tornar a obra pública. `[Copyright Act, Art. 10]`
+- **EN:** Moral right to make the work public. `[Copyright Act, Art. 10]`
+- **PT:** Direito econômico de reprodução. `[Copyright Act, Art. 16]`
+- **EN:** Economic right of reproduction. `[Copyright Act, Art. 16]`
+- **PT:** Prazo de proteção e transferência/autorização previstos na lei; confirmar detalhes exatos no texto bruto (tradução KCC; texto coreano prevalece). `[Copyright Act, Arts. 39, 45, 46; pending — confirmar redação/termo]`
+- **EN:** Protection term and transfer/authorization are provided; confirm exact details in the raw text (KCC translation; Korean text prevails). `[Copyright Act, Arts. 39, 45, 46; pending — confirm wording/term]`
 
 ---
 
@@ -113,14 +116,14 @@
 
 ## 4. Índia / India — registro em outra ficha / recorded elsewhere
 
-**Status:** `[blocked]`. A coleta indiana é acompanhada em `mea_africa/regional_copyright_rules.md`, seção 4,
+**Status:** `[verified]`. A coleta indiana é acompanhada em `mea_africa/regional_copyright_rules.md`, seção 4,
 para não manter duas fichas divergentes sobre a mesma jurisdição.
 
-**Status:** `[blocked]`. The Indian collection is tracked in `mea_africa/regional_copyright_rules.md`, section 4,
+**Status:** `[verified]`. The Indian collection is tracked in `mea_africa/regional_copyright_rules.md`, section 4,
 to avoid two diverging sheets for the same jurisdiction.
 
-- **PT:** Nenhuma regra indiana é afirmada nesta ficha. `[blocked]`
-- **EN:** No Indian rule is stated in this sheet. `[blocked]`
+- **PT:** Regras indianas devem ser citadas a partir de `raw_sources/in_copyright_act_1957.md` e da ficha MEA. `[verified]`
+- **EN:** Indian rules should be cited from `raw_sources/in_copyright_act_1957.md` and the MEA sheet. `[verified]`
 
 ---
 
@@ -128,10 +131,10 @@ to avoid two diverging sheets for the same jurisdiction.
 
 | Tema | Japão | Austrália | Coreia do Sul | Índia |
 |---|---|---|---|---|
-| Titular inicial | Autor `[Art. 17]` | Autor `[s. 35(2)]` | `[pending]` | `[pending]` |
-| Direitos morais | Divulgação, paternidade, integridade `[Arts. 18 a 20]` | Parte IX `[s. 195AK]` | `[pending]` | `[pending]` |
-| Cessão | Transmissão do direito `[Art. 61]` | Verificar forma exigida | `[pending]` | `[pending]` |
-| Prazo | vida + 70 `[Art. 51(2)]` | vida + 70 `[s. 33]` | `[pending]` | `[pending]` |
+| Titular inicial | Autor `[Art. 17]` | Autor `[s. 35(2)]` | `[pending — confirmar]` | Autor, com exceções `[s. 17]` |
+| Direitos morais | Divulgação, paternidade, integridade `[Arts. 18 a 20]` | Parte IX `[s. 195AK]` | Direito de tornar público `[Art. 10]` | Direitos especiais `[s. 57]` |
+| Cessão | Transmissão do direito `[Art. 61]` | Verificar forma exigida | Transferência/autorização `[Arts. 45, 46]` | `[pending — confirmar]` |
+| Prazo | vida + 70 `[Art. 51(2)]` | vida + 70 `[s. 33]` | `[pending — confirmar Art. 39]` | `[pending — confirmar s. 22]` |
 
 ---
 
@@ -143,14 +146,14 @@ to avoid two diverging sheets for the same jurisdiction.
    **EN:** The making-available right in Japan sits in Art. 23(1), not in a standalone "making available" article. `[Copyright Act, Art. 23(1)]`
 3. **PT:** Na Austrália, o prazo de 70 anos conta do fim do ano civil da morte, não da publicação. `[Copyright Act 1968, s. 33]`
    **EN:** In Australia, the 70-year term runs from the end of the calendar year of death, not of publication. `[Copyright Act 1968, s. 33]`
-4. **PT:** Não usar a Coreia do Sul nem a Índia como base de cláusula antes da coleta. `[pending]`
-   **EN:** Do not base a clause on South Korea or India before collection. `[pending]`
+4. **PT:** Coreia do Sul e Índia têm texto oficial verificado; detalhes não conferidos devem permanecer `[pending — confirmar no texto bruto]`.
+   **EN:** South Korea and India have verified official texts; unconfirmed details must remain `[pending — confirm in raw text]`.
 
 ---
 
 ## 7. Itens não verificados / Unverified items
 
-- Coreia do Sul: todo o conteúdo. `[pending]`
-- Índia: todo o conteúdo. `[blocked]`
+- Coreia do Sul: prazo exato, moral rights completos, exceções e conexos. `[pending — confirmar no texto bruto]`
+- Índia: prazo exato, cessão, exceções e conexos (detalhes na ficha MEA). `[pending — confirmar no texto bruto]`
 - Regulamentos de gestão coletiva (JASRAC, NexTone, APRA AMCOS, PPCA, KOMCA, IPRS, PPL). `[pending]`
 - Jurisprudência de qualquer dos países. `[pending]` — proibido citar sem decisão baixada.

@@ -1,10 +1,10 @@
 # Matriz de Sistemas Jurídicos Aplicados à Música
 # Legal Systems Matrix Applied to Music
 
-**Versão / Version:** 1.2
+**Versão / Version:** 1.3
 **Data / Date:** 2026-12-03
 **Idioma / Language:** Bilíngue PT/EN
-**Escopo / Scope:** 24 jurisdições com texto oficial baixado; 1 marcada como pendente (KR)
+**Escopo / Scope:** 25 jurisdições com texto oficial baixado; 0 pendentes
 
 > **Regra / Rule:** cada célula com afirmação jurídica cita o dispositivo. Célula com `[pending]` significa
 > que o texto oficial não foi baixado e **não deve ser usado em contrato** sem verificação.
@@ -80,7 +80,7 @@
 | Jurisdição | Família | Titularidade inicial | Direitos morais | Forma de cessão | Prazo | Status |
 |---|---|---|---|---|---|---|
 | Japão | Civil law | Autor `[Copyright Act, Art. 17]` | Paternidade e integridade `[Arts. 18 a 20]` | Transmissão do direito de autor `[Art. 61]` | Vida + 70 anos `[Art. 51(2)]` | `[verified]` |
-| Coreia do Sul | Civil law | — | — | — | — | `[pending]` |
+| Coreia do Sul | Civil law | `[pending — confirmar no texto bruto]` | Direitos morais previstos `[Copyright Act, Art. 10]` | Autorização/transferência `[Arts. 45, 46]` | `[pending — confirmar Art. 39 no texto bruto]` | `[verified]` |
 | Austrália | Common law | Autor `[Copyright Act 1968, s. 35(2)]` | Direitos morais na Parte IX | Verificar exigência de escrito na lei | Vida + 70 anos `[s. 33]` | `[verified]` |
 | Índia | Common law | Autor como primeiro titular, com exceções `[Copyright Act 1957, s. 17]` | Direitos especiais do autor `[s. 57]` | `[pending — confirmar no texto bruto]` | `[pending — confirmar s. 22 no texto bruto]` | `[verified]` |
 
@@ -91,13 +91,11 @@
 | Nigéria | Common law | `[pending — confirmar no texto bruto]` | `[pending — confirmar no texto bruto]` | `[pending — confirmar no texto bruto]` | `[pending — confirmar s. 19 no texto bruto]` | `[verified]` |
 | África do Sul | Common law | `[pending — confirmar no texto bruto]` | `[pending — confirmar no texto bruto]` | `[pending — confirmar no texto bruto]` | `[pending — confirmar no texto bruto]` | `[verified]` |
 
-> Coreia do Sul permanece como **pendente** até download/conferência do texto bruto com 5 dispositivos-chave.
-> Nigéria, África do Sul, Índia, México e Colômbia têm texto oficial baixado e dispositivos-chave conferidos;
-> detalhes não conferidos devem permanecer `[pending — confirmar no texto bruto]`.
+> Todas as jurisdições listadas têm texto oficial baixado e ao menos 5 dispositivos-chave conferidos no manifest.
+> Detalhes não conferidos devem permanecer `[pending — confirmar no texto bruto]`.
 >
-> South Korea remains **pending** until raw text download and 5-key-provision verification.
-> Nigeria, South Africa, India, Mexico, and Colombia have official texts downloaded and key provisions verified;
-> unverified details must remain `[pending — confirmar no texto bruto]`.
+> All listed jurisdictions have official text downloaded and at least 5 key provisions verified in the manifest.
+> Unverified details must remain `[pending — confirmar no texto bruto]`.
 
 ---
 
@@ -205,7 +203,7 @@
 
 | Lacuna / Gap | Ação / Action | Status |
 |---|---|---|
-| Coreia do Sul (Copyright Act) | Baixar texto consolidado em inglês/oficial e conferir 5 dispositivos-chave | `[pending]` — fonte identificada, texto bruto não verificado nesta execução |
+| Coreia do Sul (Copyright Act) — detalhes | Confirmar texto coreano consolidado e detalhar prazo/moral rights/exceções | `[pending — detalhamento]` |
 | México (LFDA) — detalhes | Leitura detalhada para prazo, cessão, direitos conexos e remuneração | `[pending — detalhamento]` |
 | Colômbia (Ley 23/1982) — detalhes | Confirmar consolidação com leis complementares e detalhar prazo/cessão | `[pending — detalhamento]` |
 | Nigéria (Copyright Act 2022) — detalhes | Leitura detalhada para titularidade, cessão, prazo e exceções | `[pending — detalhamento]` |
