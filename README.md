@@ -8,11 +8,12 @@ Templates • Cláusulas • Base legal verificada • Validação • Agente de
 
 [![Validate Plugin](https://github.com/uaigoiano-max/indie-label-legal-kit/actions/workflows/validate-plugin.yml/badge.svg)](https://github.com/uaigoiano-max/indie-label-legal-kit/actions/workflows/validate-plugin.yml)
 ![Version](https://img.shields.io/badge/version-2.3.0-111827)
+![Release](https://img.shields.io/github/v/release/uaigoiano-max/indie-label-legal-kit?display_name=tag)
 ![Templates](https://img.shields.io/badge/templates-18_PT%2FEN-0A7EA4)
 ![Jurisdictions](https://img.shields.io/badge/jurisdições-25_verified-2E7D32)
 ![License](https://img.shields.io/badge/license-MIT-2E7D32)
 
-**[Português](#visão-geral)** · **[English](README.en.md)** · **[Changelog](CHANGELOG.md)** · **[Roadmap](docs/ROADMAP.md)**
+**[Português](#visão-geral)** · **[English](README.en.md)** · **[Site](https://uaigoiano-max.github.io/indie-label-legal-kit/)** · **[Changelog](CHANGELOG.md)** · **[Roadmap](docs/ROADMAP.md)**
 
 </div>
 
@@ -127,6 +128,16 @@ flowchart LR
         ├── public_official/  # sínteses citáveis
         └── raw_sources/      # prova local (gitignored)
 ```
+
+## Exemplos
+
+- **Antes/depois (NDA)**: [`examples/before_after_nda.md`](examples/before_after_nda.md) — cláusula vaga transformada em NDA com escopo, finalidade, exceções e LGPD.
+- **Antes/depois (Beatmaker)**: [`examples/before_after_beatmaker.md`](examples/before_after_beatmaker.md) — “venda de beat” ambígua transformada em licença com escopo, splits, crédito e IA.
+- Mais exemplos: [`examples/`](examples/) e [`docs/USE_CASES.md`](docs/USE_CASES.md).
+
+<div align="center">
+  <img src="docs/assets/cli-demo.svg" alt="Demonstração do CLI do Indie Label Legal Kit" width="820" />
+</div>
 
 ## Limites e segurança
 

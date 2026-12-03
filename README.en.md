@@ -8,11 +8,12 @@ Templates • Clauses • Verified legal base • Validation • AI agent
 
 [![Validate Plugin](https://github.com/uaigoiano-max/indie-label-legal-kit/actions/workflows/validate-plugin.yml/badge.svg)](https://github.com/uaigoiano-max/indie-label-legal-kit/actions/workflows/validate-plugin.yml)
 ![Version](https://img.shields.io/badge/version-2.3.0-111827)
+![Release](https://img.shields.io/github/v/release/uaigoiano-max/indie-label-legal-kit?display_name=tag)
 ![Templates](https://img.shields.io/badge/templates-18_PT%2FEN-0A7EA4)
 ![Jurisdictions](https://img.shields.io/badge/jurisdictions-25_verified-2E7D32)
 ![License](https://img.shields.io/badge/license-MIT-2E7D32)
 
-**[English](#overview)** · **[Português](README.md)** · **[Changelog](CHANGELOG.md)** · **[Roadmap](docs/ROADMAP.md)**
+**[English](#overview)** · **[Português](README.md)** · **[Site](https://uaigoiano-max.github.io/indie-label-legal-kit/)** · **[Changelog](CHANGELOG.md)** · **[Roadmap](docs/ROADMAP.md)**
 
 </div>
 
@@ -127,6 +128,16 @@ flowchart LR
         ├── public_official/  # citable summaries
         └── raw_sources/      # local proof (gitignored)
 ```
+
+## Examples
+
+- **Before/after (NDA)**: [`examples/before_after_nda.md`](examples/before_after_nda.md) — vague clause turned into an NDA with scope, purpose, exceptions, and LGPD.
+- **Before/after (Beatmaker)**: [`examples/before_after_beatmaker.md`](examples/before_after_beatmaker.md) — ambiguous “beat sale” turned into a license with scope, splits, credit, and AI.
+- More examples: [`examples/`](examples/) and [`docs/USE_CASES.md`](docs/USE_CASES.md).
+
+<div align="center">
+  <img src="docs/assets/cli-demo.svg" alt="Indie Label Legal Kit CLI demo" width="820" />
+</div>
 
 ## Limits and safety
 

@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Indie Label Legal Kit</title>
+  <meta name="description" content="Kit jurídico bilíngue open-source para a indústria musical: templates, cláusulas, base legal verificada e validação automatizada." />
+  <style>
+    :root { --bg:#0b1020; --card:#121a30; --text:#e8edf7; --muted:#aab6cf; --accent:#5eead4; --accent2:#60a5fa; --border:#22304f; }
+    *{box-sizing:border-box} body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:linear-gradient(180deg,#0b1020,#0e1630 50%,#0b1020);color:var(--text);line-height:1.55}
+    a{color:var(--accent2);text-decoration:none} a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    .nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:8px 0 24px}
+    .brand{font-weight:700;letter-spacing:.2px} .brand span{color:var(--accent)}
+    .btn{display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border-radius:10px;border:1px solid var(--border);background:#18233f;color:var(--text);font-weight:600}
+    .btn.primary{background:linear-gradient(135deg,#1d4ed8,#0f766e);border-color:transparent}
+    .btn:hover{text-decoration:none;filter:brightness(1.06)}
+    .hero{padding:40px 0 28px;display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:center}
+    h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.1;margin:0 0 14px} h1 .grad{background:linear-gradient(135deg,#93c5fd,#5eead4);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .lead{font-size:1.1rem;color:var(--muted);max-width:62ch}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+    .card{background:rgba(18,26,48,.85);border:1px solid var(--border);border-radius:16px;padding:20px;backdrop-filter:blur(4px)}
+    .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px}
+    .stat{padding:14px;border:1px solid var(--border);border-radius:12px;background:#101935;text-align:center}
+    .stat b{display:block;font-size:1.5rem;color:var(--accent)} .stat small{color:var(--muted)}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:26px 0}
+    h2{font-size:1.6rem;margin:34px 0 10px} p,li{color:var(--muted)}
+    .tag{display:inline-block;padding:2px 8px;border-radius:999px;background:#132043;border:1px solid var(--border);font-size:.78rem;color:#c7d7f5;margin-right:6px}
+    pre{margin:0;padding:14px;background:#0a1226;border:1px solid var(--border);border-radius:12px;overflow:auto;color:#dbeafe;font-size:.9rem}
+    .list{margin:0;padding-left:18px} .list li{margin:6px 0}
+    .footer{margin:40px 0 16px;padding-top:20px;border-top:1px solid var(--border);color:var(--muted);font-size:.92rem;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    .notice{font-size:.92rem;color:#fde68a;background:#2a2410;border:1px solid #5a4a1a;padding:12px 14px;border-radius:12px;margin:18px 0}
+    .lang{cursor:pointer}
+    @media (max-width:900px){.hero{grid-template-columns:1fr}.grid,.stats{grid-template-columns:1fr 1fr}}
+    @media (max-width:560px){.grid,.stats{grid-template-columns:1fr}.nav{flex-direction:column;align-items:flex-start}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="nav">
+      <div class="brand">Indie Label <span>Legal Kit</span></div>
+      <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap">
+        <button class="btn lang" id="langBtn" type="button">EN</button>
+        <a class="btn" href="https://github.com/uaigoiano-max/indie-label-legal-kit">GitHub</a>
+        <a class="btn primary" href="https://github.com/uaigoiano-max/indie-label-legal-kit/releases/tag/v2.3.0" data-i18n="ctaRelease">Ver release v2.3.0</a>
+      </div>
+    </div>
+
+    <section class="hero">
+      <div>
+        <div><span class="tag">Open Source</span><span class="tag">PT/EN</span><span class="tag">MIT</span></div>
+        <h1><span class="grad" data-i18n="heroTitle">Kit jurídico bilíngue</span><br/><span data-i18n="heroSub">para a música independente</span></h1>
+        <p class="lead" data-i18n="lead">Templates, cláusulas, base legal verificada e validação automatizada para redigir e revisar contratos da indústria musical com rastreabilidade — sem inventar regra jurídica.</p>
+        <div class="actions">
+          <a class="btn primary" href="https://github.com/uaigoiano-max/indie-label-legal-kit#quick-start" data-i18n="ctaStart">Começar</a>
+          <a class="btn" href="https://github.com/uaigoiano-max/indie-label-legal-kit/blob/main/README.md" data-i18n="ctaDocs">Ler README</a>
+        </div>
+        <div class="notice" data-i18n="notice">⚠️ Ponto de partida técnico-jurídico. Não é aconselhamento jurídico e não substitui advogado licenciado. Use apenas placeholders.</div>
+      </div>
+      <div class="card">
+        <div style="color:var(--muted);font-size:.9rem;margin-bottom:10px" data-i18n="statsTitle">Status do projeto</div>
+        <div class="stats">
+          <div class="stat"><b>18</b><small data-i18n="s1">templates PT/EN</small></div>
+          <div class="stat"><b>25</b><small data-i18n="s2">jurisdições verified</small></div>
+          <div class="stat"><b>0</b><small data-i18n="s3">pending/blocked</small></div>
+        </div>
+        <div style="margin-top:14px">
+          <pre><code>$ node scripts/kit_cli.mjs check-sources
+Source status:
+- verified: 25
+All sources verified.</code></pre>
+        </div>
+      </div>
+    </section>
+
+    <h2 data-i18n="whatTitle">O que você encontra</h2>
+    <div class="grid">
+      <div class="card"><h3 data-i18n="c1t">Templates prontos</h3><p data-i18n="c1d">Artista, fonograma, publishing, distribuição, sync, NDA, split sheet, beatmaker, featuring, sample, merch, show ao vivo, work for hire.</p></div>
+      <div class="card"><h3 data-i18n="c2t">Base legal verificável</h3><p data-i18n="c2d">Manifesto com status por fonte, textos brutos locais e sínteses citáveis. Afirmação sem fonte verificada vira <code>[pending]</code>.</p></div>
+      <div class="card"><h3 data-i18n="c3t">Validação e automação</h3><p data-i18n="c3d">Validador Python, testes, CI e CLI MVP para listar templates, validar o kit e checar fontes.</p></div>
+    </div>
+
+    <h2 data-i18n="useTitle">Como usar</h2>
+    <div class="grid">
+      <div class="card"><h3>1. Plugin / Skill</h3><pre><code>/plugin marketplace add uaigoiano-max/indie-label-legal-kit
+/plugin install indie-label-legal-kit@indie-label-legal-kit</code></pre></div>
+      <div class="card"><h3>2. Templates</h3><p data-i18n="use2">Copie um template PT/EN, preencha placeholders e revise com advogado licenciado antes de assinar.</p></div>
+      <div class="card"><h3>3. CLI / CI</h3><pre><code>python scripts/validate_plugin.py
+node scripts/kit_cli.mjs list
+node scripts/kit_cli.mjs check-sources</code></pre></div>
+    </div>
+
+    <div class="footer">
+      <div>© Indie Label Legal Kit · MIT · <span data-i18n="credits">Criação original: Monkey In Space Music Group · Manutenção: uaigoiano-max</span></div>
+      <div><a href="https://github.com/uaigoiano-max/indie-label-legal-kit" data-i18n="repo">Repositório</a> · <a href="https://github.com/uaigoiano-max/indie-label-legal-kit/blob/main/docs/ROADMAP.md">Roadmap</a></div>
+    </div>
+  </div>
+
+  <script>
+    const i18n = {
+      en: {
+        ctaRelease: 'View release v2.3.0', heroTitle:'Bilingual legal kit', heroSub:'for independent music',
+        lead:'Templates, clauses, verified legal base, and automated validation to draft and review music contracts with traceability — without inventing legal rules.',
+        ctaStart:'Get started', ctaDocs:'Read README',
+        notice:'⚠️ Technical-legal starting point. Not legal advice and not a substitute for a licensed attorney. Use placeholders only.',
+        statsTitle:'Project status', s1:'PT/EN templates', s2:'verified jurisdictions', s3:'pending/blocked',
+        whatTitle:'What you get', c1t:'Ready templates', c1d:'Artist, phonogram, publishing, distribution, sync, NDA, split sheet, beatmaker, featuring, sample, merch, live, work for hire.',
+        c2t:'Verifiable legal base', c2d:'Source manifest with status, local raw texts, and citable summaries. Unverified claims become <code>[pending]</code>.',
+        c3t:'Validation & automation', c3d:'Python validator, tests, CI, and CLI MVP to list templates, validate the kit, and check sources.',
+        useTitle:'How to use', use2:'Copy a PT/EN template, fill placeholders, and review with a licensed lawyer before signing.',
+        credits:'Original creation: Monkey In Space Music Group · Maintenance: uaigoiano-max', repo:'Repository'
+      },
+      pt: {
+        ctaRelease:'Ver release v2.3.0', heroTitle:'Kit jurídico bilíngue', heroSub:'para a música independente',
+        lead:'Templates, cláusulas, base legal verificada e validação automatizada para redigir e revisar contratos da indústria musical com rastreabilidade — sem inventar regra jurídica.',
+        ctaStart:'Começar', ctaDocs:'Ler README',
+        notice:'⚠️ Ponto de partida técnico-jurídico. Não é aconselhamento jurídico e não substitui advogado licenciado. Use apenas placeholders.',
+        statsTitle:'Status do projeto', s1:'templates PT/EN', s2:'jurisdições verified', s3:'pending/blocked',
+        whatTitle:'O que você encontra', c1t:'Templates prontos', c1d:'Artista, fonograma, publishing, distribuição, sync, NDA, split sheet, beatmaker, featuring, sample, merch, show ao vivo, work for hire.',
+        c2t:'Base legal verificável', c2d:'Manifesto com status por fonte, textos brutos locais e sínteses citáveis. Afirmação sem fonte verificada vira <code>[pending]</code>.',
+        c3t:'Validação e automação', c3d:'Validador Python, testes, CI e CLI MVP para listar templates, validar o kit e checar fontes.',
+        useTitle:'Como usar', use2:'Copie um template PT/EN, preencha placeholders e revise com advogado licenciado antes de assinar.',
+        credits:'Criação original: Monkey In Space Music Group · Manutenção: uaigoiano-max', repo:'Repositório'
+      }
+    };
+    let lang = 'pt';
+    const btn = document.getElementById('langBtn');
+    btn.addEventListener('click', () => {
+      lang = lang === 'pt' ? 'en' : 'pt';
+      document.documentElement.lang = lang === 'pt' ? 'pt-BR' : 'en';
+      btn.textContent = lang === 'pt' ? 'EN' : 'PT';
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const k = el.getAttribute('data-i18n');
+        if (i18n[lang][k]) el.innerHTML = i18n[lang][k];
+      });
+    });
+  </script>
+</body>
+</html>

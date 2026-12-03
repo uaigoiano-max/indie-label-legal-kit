@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="360" viewBox="0 0 900 360" role="img" aria-label="Demonstração do CLI indie-label-legal-kit">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <style>
+      .mono { font: 14px 'Consolas', 'Monaco', 'Courier New', monospace; fill: #e5e7eb; }
+      .dim { fill: #94a3b8; }
+      .green { fill: #4ade80; }
+      .cyan { fill: #22d3ee; }
+      .yellow { fill: #facc15; }
+    </style>
+  </defs>
+  <rect width="900" height="360" rx="14" fill="url(#bg)"/>
+  <rect x="0" y="0" width="900" height="42" rx="14" fill="#1f2937"/>
+  <rect x="0" y="28" width="900" height="14" fill="#1f2937"/>
+  <circle cx="24" cy="21" r="6" fill="#ef4444"/>
+  <circle cx="44" cy="21" r="6" fill="#f59e0b"/>
+  <circle cx="64" cy="21" r="6" fill="#22c55e"/>
+  <text x="450" y="26" text-anchor="middle" class="mono dim">kit_cli.mjs — indie-label-legal-kit</text>
+
+  <text x="28" y="78" class="mono"><tspan class="cyan">$</tspan> node scripts/kit_cli.mjs check-sources</text>
+  <text x="28" y="108" class="mono dim">Source status:</text>
+  <text x="28" y="130" class="mono"><tspan class="green">- verified: 25</tspan></text>
+  <text x="28" y="156" class="mono green">All sources verified.</text>
+
+  <text x="28" y="196" class="mono"><tspan class="cyan">$</tspan> node scripts/kit_cli.mjs list</text>
+  <text x="28" y="226" class="mono dim">Templates (PT/EN):</text>
+  <text x="28" y="248" class="mono">- artist_agreement  [PT:ok, EN:ok]</text>
+  <text x="28" y="270" class="mono">- sample_clearance  [PT:ok, EN:ok]</text>
+  <text x="28" y="292" class="mono">- work_for_hire_agreement  [PT:ok, EN:ok]</text>
+  <text x="28" y="318" class="mono dim">... 18 templates PT</text>
+  <text x="28" y="342" class="mono"><tspan class="yellow">VALIDATION OK</tspan> <tspan class="dim">· python scripts/validate_plugin.py</tspan></text>
+</svg>
