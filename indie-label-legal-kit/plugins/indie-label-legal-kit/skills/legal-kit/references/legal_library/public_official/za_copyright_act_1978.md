@@ -32,5 +32,6 @@
 
 ## 4. Gaps
 
-- Ownership, assignments/licences, moral rights treatment, term/duration details, performers' protection: `[pending — detailed reading of raw text required]`.
+- Assignments/licences, general exceptions, residual rights: `s. 22`, `s. 12`, `s. 20` present in raw text (OCR quality varies); full scope `[pending — detailed reading required]`.
+- Moral rights treatment, exact term/duration details, performers' protection/sound recordings: `[pending — detailed reading of raw text required]`.
 - Amendment Bill/current consolidated effect: `[pending — confirm official status]`.

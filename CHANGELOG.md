@@ -13,7 +13,7 @@ O formato segue [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e o 
 - Matriz cláusula/jurisdição v1.0 (`docs/CLAUSE_JURISDICTION_MATRIX.md`) com status por cláusula e observações por jurisdição.
 
 ### Changed
-- Aprofundamento inicial adicional das 6 jurisdições recém-verificadas: MX (Art. 131 fonogramas), KR (Art. 64 neighboring rights), NG (s.20/s.30), IN (s.30) confirmados como presentes no texto bruto; manifest e sínteses atualizados.
+- Aprofundamento das 6 jurisdições recém-verificadas: MX (Art. 131), KR (Art. 64), CO (Art. 168/180), NG (s.20/s.28/s.30/s.63), ZA (s.12/s.20/s.22), IN (s.30) confirmados como presentes no texto bruto; manifest, sínteses e matriz atualizados.
 - Topics do repositório atualizados para descoberta (contracts, legal-tech, open-source, indie-music, etc.).
 - READMEs com links para Site, exemplos antes/depois e demo visual.
 - Referências de repositório preparadas para transferência para `monkeyinspace-tech/indie-label-legal-kit` (READMEs, docs/site, CITATION, schema, changelog).
