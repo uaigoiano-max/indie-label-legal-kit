@@ -153,7 +153,7 @@ flowchart LR
 
 ## Status and roadmap
 
-**Delivered (v2.3.0+):** 18 PT/EN templates, 25 verified jurisdictions, validator + CI + tests, MVP + TypeScript/npm CLI (`list/validate/check-sources --json`), GitHub Pages with catalog/search and [Panel MVP](docs/panel/index.html), [clause/jurisdiction matrix v1.1](docs/CLAUSE_JURISDICTION_MATRIX.md), before/after examples (NDA, beatmaker, sync, distribution), docs/governance.
+**Delivered (v2.3.0+):** 18 PT/EN templates, 25 verified jurisdictions, validator + CI + tests, MVP + TypeScript/npm CLI (`list/validate/check-sources --json`), GitHub Pages with catalog/search and [Panel MVP](docs/panel/index.html), [clause/jurisdiction matrix v1.1](docs/CLAUSE_JURISDICTION_MATRIX.md), before/after examples (NDA, beatmaker, sync, distribution), docs/governance, optional Phase A backend (`apps/api`).
 
 **Next:** consolidate deep legal reading by provision (exceptions/related rights/assignment/amendments), expand catalog/search with generated metadata, evolve panel into full per-template forms with validation and audit trail. See [docs/ROADMAP.md](docs/ROADMAP.md).
 
