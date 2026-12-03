@@ -2,218 +2,150 @@
 
 # Indie Label Legal Kit
 
-**A bilingual legal suite for the music industry**
+**Bilingual legal suite for the independent music industry**
 
-Contracts • Clauses • AI Agents • Verified legal knowledge base • Automated validation
+Templates • Clauses • Verified legal base • Validation • AI agent
 
 [![Validate Plugin](https://github.com/uaigoiano-max/indie-label-legal-kit/actions/workflows/validate-plugin.yml/badge.svg)](https://github.com/uaigoiano-max/indie-label-legal-kit/actions/workflows/validate-plugin.yml)
 ![Version](https://img.shields.io/badge/version-2.3.0-111827)
-![PT-BR](https://img.shields.io/badge/lang-PT--BR-009c3b)
-![EN](https://img.shields.io/badge/language-EN-0A7EA4)
+![Templates](https://img.shields.io/badge/templates-18_PT%2FEN-0A7EA4)
+![Jurisdictions](https://img.shields.io/badge/jurisdictions-25_verified-2E7D32)
 ![License](https://img.shields.io/badge/license-MIT-2E7D32)
-[![Sponsor](https://img.shields.io/badge/sponsor-GitHub%20Sponsors-ea4aaa?logo=github-sponsors)](https://github.com/sponsors/uaigoiano-max)
 
-<br/>
-
-**Read in:** [English](#overview) · [Português](README.md)
+**[English](#overview)** · **[Português](README.md)** · **[Changelog](CHANGELOG.md)** · **[Roadmap](docs/ROADMAP.md)**
 
 </div>
 
----
-
 > ⚠️ **Legal notice**  
-> This project is a technical/legal starting point. **It is not legal advice** and **does not replace review by a lawyer** licensed in the applicable jurisdiction. Use placeholders — never real personal data.
+> This project is a technical-legal starting point. **It is not legal advice** and does not replace review by a licensed attorney in the applicable jurisdiction. Use placeholders only — never real personal data.
 
 ## Overview
 
-**Indie Label Legal Kit** is an open-source toolkit for drafting, reviewing, and negotiating music-industry contracts with more clarity, safety, and consistency. It works as an **AI skill/agent** and as a structured base of templates, clauses, and verified references.
+**Indie Label Legal Kit** is an open-source kit for drafting, reviewing, and negotiating music contracts with more consistency and traceability. It includes:
 
-The core v2 rule is simple: **do not hallucinate legal rules**. Every relevant legal statement must point to a verified source or be marked as `[pending]`.
+- **18 bilingual PT/EN templates** with canonical frontmatter and modular clauses.
+- **Decoupled legal base**: `raw_sources/` (proof), `sources_manifest.json` (status), and `public_official/` (citable summaries).
+- **Anti-hallucination rule**: every relevant legal claim must cite a verified source or be marked `[pending]`.
+- **Automated validation** (Python + CI) and a **CLI MVP** for local use.
 
-## Kit flow
+## Who it's for
 
-```mermaid
-flowchart LR
-    A[User request] --> B[Identify party, jurisdiction, posture]
-    B --> C[Select template + clauses]
-    C --> D[Consult verified base / manifest]
-    D --> E{Verified source?}
-    E -->|Yes| F[Cite exact provision]
-    E -->|No| G[Mark pending]
-    F --> H[Generate contract / review]
-    G --> H
-    H --> I[Checklist + legal review notice]
-```
+| Audience | Primary use |
+|---|---|
+| **Labels & publishers** | Standardize contracts, splits, sync, payouts, and audits. |
+| **Artists & managers** | Spot risks before signing and negotiate with clarity. |
+| **Producers/beatmakers** | Beat licenses, featuring, splits, credits, samples, and AI. |
+| **Distributors** | Distribution scope, takedown, reporting, and deductions. |
+| **Devs & AI teams** | Integrate skill/agent, validate schema/frontmatter, automate flows. |
+
+## Template coverage
+
+| Template | PT | EN | Highlights |
+|---|:--:|:--:|---|
+| Artist / recording | ✅ | ✅ | royalties, recoup, moral rights, AI, LGPD |
+| Phonogram | ✅ | ✅ | scope, recoup, audit, termination |
+| Music publishing | ✅ | ✅ | assignment/admin, split, sync, payouts |
+| Digital distribution | ✅ | ✅ | term, takedown, deductions, reporting |
+| Synchronization (sync) | ✅ | ✅ | media, term, territory, approval |
+| NDA | ✅ | ✅ | confidentiality, exceptions, term, LGPD |
+| Split sheet | ✅ | ✅ | percentages, credits, signatures |
+| Rights administration | ✅ | ✅ | mandate, accounting, audit |
+| Beatmaker / producer | ✅ | ✅ | fee/splits, samples, AI, credits |
+| Featuring / collaboration | ✅ | ✅ | master/composition split, image/voice, approvals |
+| Sample clearance | ✅ | ✅ | master+composition, scope, fee/royalty, AI |
+| Merchandising license | ✅ | ✅ | assets, approval, royalties, audit, sell-off |
+| Live performance / tour | ✅ | ✅ | fee, rider, public performance, image/broadcast |
+| Work for hire / session musician | ✅ | ✅ | deliverables, assignment/licence, moral rights, AI |
+
+## Legal base
+
+- **25 verified jurisdictions** · **0 pending** · **0 blocked** (see [`sources_manifest.json`](indie-label-legal-kit/plugins/indie-label-legal-kit/skills/legal-kit/references/legal_library/sources_manifest.json)).
+- Verified coverage includes: BR (Law 9.610, 9.609, LGPD), US, UK, EU (2001/29, 2019/790), Berne, Rome, WCT, WPPT, TRIPS, CA, DE, FR, ES, SE, JP, AU, MX, CO, KR, NG, ZA, IN.
+- Details not confirmed in the raw text remain marked `[pending — confirm in raw text]`.
 
 ## Quick start
 
-### Install in Claude Code
+### 1) Use as a plugin (Claude Code)
 ```text
 /plugin marketplace add uaigoiano-max/indie-label-legal-kit
 /plugin install indie-label-legal-kit@indie-label-legal-kit
 ```
 
-### Ready-to-use prompts
+### 2) Use the templates
+Open files in `indie-label-legal-kit/plugins/indie-label-legal-kit/skills/legal-kit/templates/` (PT) or `templates/en/` (EN), fill placeholders, and review with a lawyer.
 
-```text
-Draft an artist/master licence agreement for an independent artist in Brazil, balanced posture, 24-month term, worldwide territory, streaming and download. Use placeholders and cite verified legal sources.
-```
-
-```text
-Review this mutual NDA for a negotiation between a label and a distributor. Identify risks, severity, problematic clauses, and suggest alternative wording.
-```
-
-```text
-Compare 3 publishing deal models: partial assignment, administration, and co-publishing. Show trade-offs for the party representing the artist.
-```
-
-### Validate locally / CLI MVP
+### 3) Validate locally
 ```bash
-# Full validation (Python)
 python scripts/validate_plugin.py
-
-# CLI MVP (Node.js, no dependencies)
 node scripts/kit_cli.mjs list
-node scripts/kit_cli.mjs validate
 node scripts/kit_cli.mjs check-sources
 ```
 
-## Who it's for
+<details>
+<summary>Example prompts</summary>
 
-| Audience | How the kit helps |
-|---|---|
-| **Indie labels** | Standardize contracts, reduce operational risk, and move faster. |
-| **Music publishers** | Organize assignment/administration, splits, sync, and payout obligations. |
-| **Artists & managers** | Spot risks before signing and negotiate with more confidence. |
-| **Producers & beatmakers** | License beats, separate composition/master, splits, credits, and usage permissions (`beatmaker_agreement`, `split_sheet`). |
-| **Distributors** | Define distribution scope, takedown, reporting, and deductions. |
-| **Developers & AI teams** | Integrate agents, validate frontmatter/schema, and automate workflows. |
+```text
+Draft a non-exclusive beatmaker agreement in Brazil, fee R$[X], split [Y%], worldwide territory, 24-month term. Use placeholders and cite verified sources.
+```
 
-## Coverage matrix
+```text
+Review this mutual NDA for a label-distributor negotiation. Identify risks, severity, and suggest alternative wording grounded in verified sources.
+```
 
-| Type | PT-BR | EN | Key clauses | Status |
-|---|---:|---:|---|---|
-| Artist / master | ✅ | ✅ | royalties, recoup, moral rights, AI, data protection | Canonical |
-| Phonogram | ✅ | ✅ | scope, recoup, audit, termination | Canonical |
-| Publishing | ✅ | ✅ | assignment/admin, split, sync, payouts | Canonical |
-| Digital distribution | ✅ | ✅ | term, takedown, deductions, reporting | Canonical |
-| Synchronisation | ✅ | ✅ | media scope, term, territory, approval | Canonical |
-| NDA | ✅ | ✅ | confidentiality, exceptions, term, data protection | Canonical |
-| Split sheet | ✅ | ✅ | percentages, credits, signatures | Canonical |
-| Rights management | ✅ | ✅ | mandate, accounting, audit | Canonical |
-| Beatmaker / Producer | ✅ | ✅ | scope, fee/splits, samples, AI, credits | Canonical |
-| Featuring / Collaboration | ✅ | ✅ | master/composition split, credit, image/voice, approvals | Canonical |
-| Sample clearance | ✅ | ✅ | master/composition, scope, fee/royalty, credit, AI | Canonical |
-| Merchandising license | ✅ | ✅ | assets, approval, royalties, audit, sell-off | Canonical |
-| Live performance / tour | ✅ | ✅ | fee, rider, public performance, image/broadcast | Canonical |
-| Work for hire / session musician | ✅ | ✅ | deliverables, assignment/licence, moral rights, AI | Canonical |
+</details>
 
-## Jurisdiction status (manifest summary)
+## How the kit works
 
-| Status | Count | Jurisdictions/sources |
-|---|---:|---|
-| **Verified** | 25 | Brazil (Law 9.610, 9.609, LGPD), US, UK, EU (2001/29, 2019/790), Berne, Rome, WCT, WPPT, TRIPS, Canada, Germany, France, Spain, Sweden, Japan, Australia, Mexico (LFDA), Colombia (Law 23/1982), South Korea (Copyright Act), Nigeria (Copyright Act 2022), South Africa (Copyright Act 1978), India (Copyright Act 1957) |
-| **Pending** | 0 | — |
-| **Blocked** | 0 | — |
-
-> Full source: [`sources_manifest.json`](indie-label-legal-kit/plugins/indie-label-legal-kit/skills/legal-kit/references/legal_library/sources_manifest.json). Every cited rule must point to a verified raw source; unverified details remain `[pending]`.
-
-## What the kit does not do
-
-- It does not replace a lawyer, accountant, or legal opinion.
-- It does not guarantee automatic compliance in every jurisdiction.
-- It does not invent case law, deadlines, percentages, taxes, or local rules without a verified source.
-- It should not be used with real personal data in public drafts or examples.
-
-## Examples and docs
-
-- [`examples/artist_contract_example.md`](examples/artist_contract_example.md) — fictional contract excerpt with placeholders.
-- [`examples/contract_review_example.md`](examples/contract_review_example.md) — fictional risk review with severity and fixes.
-- [`examples/sync_license_example.md`](examples/sync_license_example.md) — fictional sync licence with limited scope.
-- [`docs/USE_CASES.md`](docs/USE_CASES.md) — use cases by audience.
-- [`docs/ROADMAP.md`](docs/ROADMAP.md) — public roadmap.
+```mermaid
+flowchart LR
+    A[Request] --> B[Identify party, jurisdiction, posture]
+    B --> C[Select template + clauses]
+    C --> D[Consult manifest / verified source]
+    D --> E{Verified?}
+    E -->|Yes| F[Cite provision]
+    E -->|No| G[Mark pending]
+    F --> H[Generate contract/analysis + checklist]
+    G --> H
+```
 
 ## Project structure
 
 ```text
 .
-├── .claude/agents/music-legal.md
-├── .opencode/agents/music-legal.md
-├── .github/workflows/validate-plugin.yml
-├── schema/contract_schema.json
-├── scripts/validate_plugin.py
-├── scripts/kit_cli.mjs
-├── docs/
-├── examples/
-├── tests/
-├── CONTRIBUTING.md
-├── SECURITY.md
-├── CHANGELOG.md
-├── README.md
-├── README.en.md
-└── indie-label-legal-kit/
-    └── plugins/indie-label-legal-kit/
-        └── skills/legal-kit/
-            ├── SKILL.md
-            ├── agents/ · scripts/ · templates/ · templates/en/ · clauses/
-            └── references/legal_library/
+├── scripts/                  # validate_plugin.py, kit_cli.mjs (CLI MVP)
+├── schema/                   # contract_schema.json
+├── docs/                     # ROADMAP, PRODUCT_VISION, USE_CASES, RELEASE
+├── examples/                 # anonymized examples
+├── tests/                    # validator tests
+└── indie-label-legal-kit/plugins/indie-label-legal-kit/skills/legal-kit/
+    ├── SKILL.md
+    ├── templates/            # PT-BR (canonical)
+    ├── templates/en/         # EN (mirror)
+    ├── clauses/              # modular clauses
+    └── references/legal_library/
+        ├── sources_manifest.json
+        ├── public_official/  # citable summaries
+        └── raw_sources/      # local proof (gitignored)
 ```
 
-## FAQ
+## Limits and safety
 
-**Can I use it in production?**  
-As a starting point, yes. As a final document without legal review, no.
+- **Does not** replace a lawyer, accountant, or legal opinion.
+- **Does not** invent case law, terms, percentages, taxes, or local rules without a verified source.
+- **Does not** use real personal data in templates/examples.
+- User's real contracts should go in `references/legal_library/own_contracts/` (gitignored).
 
-**How do I add a new jurisdiction?**  
-Add the source to `sources_manifest.json`, download the official text into `raw_sources/`, create a synthesis in `public_official/`, and keep `[pending]` until verified.
+## Status and roadmap
 
-**Where do I put my real contracts?**  
-In `references/legal_library/own_contracts/` (gitignored by default). Anonymize before using as reference.
+**Delivered (v2.3.0):** 18 PT/EN templates, 25 verified jurisdictions, validator + CI + tests, CLI MVP (`list/validate/check-sources`), docs/examples/governance.
 
-**Can I use it for AI/voice/likeness?**  
-Yes, but the kit requires specific, written, remunerated, revocable authorization — never a generic clause.
+**Next steps:** deep legal detail for the 6 newly verified jurisdictions, clause-by-jurisdiction matrix, TypeScript/npm CLI, docs site, form panel with generation/validation/signature (LGPD/audit). Details in [`docs/ROADMAP.md`](docs/ROADMAP.md) and [`docs/PRODUCT_VISION.md`](docs/PRODUCT_VISION.md).
 
-## What exists / Next steps
+## Contributing and release
 
-**Exists now**
-- Decoupled base: `raw_sources/` (proof, gitignored), `sources_manifest.json` (status), `public_official/` (citable summaries).
-- 18 bilingual PT/EN templates with canonical frontmatter.
-- 25 verified jurisdictions (0 pending / 0 blocked) in manifest, with summaries and matrix.
-- Python validator + automated tests + CI.
-- Node.js dependency-free CLI MVP (`scripts/kit_cli.mjs`: `list`, `validate`, `check-sources`).
-- Documentation, examples, product vision, and adoption governance.
-
-**Next steps**
-- Deep legal detail for the 6 newly verified jurisdictions (exceptions, related rights, detailed assignment, consolidations/amendments).
-- Clause-by-jurisdiction matrix (what can be stated per country/source).
-- Evolve CLI to TypeScript with npm packaging/publishing.
-- Static docs site + search.
-- Form panel + generation/validation/signature with LGPD/audit (later phase).
-
-## Product vision
-
-The kit evolves in three layers, sharing the same canonical base (templates/clauses/schema/manifest):
-
-1. **Skill/agent + CLI MVP** — draft, review, validate, automate. *(CLI MVP delivered in `scripts/kit_cli.mjs`)*
-2. **Docs/site** — browsable catalog, search, previews.
-3. **Label panel** — form -> draft -> validation -> human review -> signature.
-
-Details: [`docs/PRODUCT_VISION.md`](docs/PRODUCT_VISION.md).
-
-## Contributing
-
-Read [`CONTRIBUTING.md`](CONTRIBUTING.md), [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md), and [`SECURITY.md`](SECURITY.md). Before opening a PR:
-
-```bash
-python scripts/validate_plugin.py
-python -m unittest discover -s tests -v
-```
-
-## Release
-
-- SemVer + Keep a Changelog.
-- `vX.Y.Z` tags trigger the GitHub Actions release workflow.
-- Full process: [`docs/RELEASE.md`](docs/RELEASE.md).
+- Read [`CONTRIBUTING.md`](CONTRIBUTING.md), [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md), [`SECURITY.md`](SECURITY.md).
+- Before PR: `python scripts/validate_plugin.py` and `python -m unittest discover -s tests -v`.
+- Release: SemVer + [Keep a Changelog](CHANGELOG.md), `vX.Y.Z` tags trigger GitHub Actions. Process: [`docs/RELEASE.md`](docs/RELEASE.md).
 
 ## Credits
 
