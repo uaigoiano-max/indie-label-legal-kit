@@ -22,7 +22,9 @@
 | Meaning of copyright | `s. 14` | Defines "copyright" as exclusive rights to do/authorize specified acts, subject to Act provisions. `[confirm full enumeration in raw text]` |
 | First owner | `s. 17` | Author is first owner, subject to statutory exceptions (e.g., employment/commission scenarios). `[confirm exceptions in raw text]` |
 | Assignment | `s. 18` | Owner/prospective owner may assign copyright; assignment details must be confirmed in raw text. `[confirm form/limits in raw text]` |
+| Assignment mode | `s. 19` | Assignment shall be in writing signed by assignor or duly authorised agent; must identify work, rights, duration, territorial extent, royalty/consideration; limits on default duration/territory if not specified. `[confirmed in raw text; full scope pending]` |
 | Term | `s. 22` | Published literary, dramatic, musical and artistic works: during author's lifetime and until 60 years from the beginning of the calendar year next following the year in which the author dies (joint authorship: last surviving author). `[confirmed in raw text]` |
+| Licences | `s. 30` | Owner/prospective owner may grant interest in right by licence in writing signed by owner or duly authorised agent; licence for future work takes effect when work comes into existence. `[confirmed in raw text]` |
 | Author's special rights | `s. 57` | Moral/special rights of the author, independent of copyright and even after assignment. `[confirm scope in raw text]` |
 | Infringement offence | `s. 63` | Criminal offence for knowing infringement/abetment. `[confirm penalties in raw text]` |
 
@@ -33,6 +35,6 @@
 
 ## 4. Gaps
 
-- Licences/assignments: `s. 18, 19, 30` present in raw text; full scope and formalities `[pending — detailed reading required]`.
+- Assignment/licence details beyond core formalities: `s. 18, 19, 30` confirmed in part; full scope, exceptions, compulsory licences `[pending — detailed reading required]`.
 - Performer/producer rights, collective management, digital/IT interface, exceptions details: `[pending — detailed reading of raw text required]`.
 - Current consolidated amendments: `[pending — confirm on India Code]`.

@@ -27,6 +27,10 @@
 | Sound recordings | `s. 12` | Nature of copyright in sound recordings. `[confirm in raw text]` |
 | Author's moral rights | `s. 14` | Author’s moral rights provision present. `[confirm scope/waiver in raw text]` |
 | Duration | `s. 19` | Duration of copyright provision present. **Confirm exact terms in raw text**. |
+| General exceptions / fair dealing | `s. 20` | Fair dealing for private use, parody/satire/pastiche/caricature, non-commercial research/private study, criticism/review/reporting of current events (with acknowledgment conditions when public/practicable); factors include purpose/character, nature of work, amount/substantiality. `[confirmed in raw text]` |
+| First ownership | `s. 28` | Copyright initially vests in author, except as otherwise provided by agreement; special rule for contract for services/employment by government/agency in absence of contrary agreement. `[confirmed in raw text; full subsection pending]` |
+| Assignment/licence | `s. 30` | Copyright deemed movable property; transferable by assignment, testamentary disposition or operation of law; assignment may be limited to some acts. `[confirmed in raw text]` |
+| Performers' rights | `s. 63` | Performer has exclusive right to control fixation, reproduction, etc. of unfixed/performed performance subject to conditions. `[confirmed in raw text; full scope pending]` |
 
 ## 3. Safe contract use
 
@@ -35,6 +39,6 @@
 
 ## 4. Gaps
 
-- Assignment/licence and exceptions: `s. 30`, `s. 20` present in raw text; full scope/formalities `[pending — detailed reading required]`.
-- First ownership and neighbouring/performers' rights: `s. 28`, `s. 63` present in raw text; full scope `[pending — detailed reading required]`.
-- Infringement remedies, collective management, detailed duration: `[pending — detailed reading of raw text required]`.
+- Assignment/licence formalities, writing requirements, scope of licences: `s. 30` confirmed as movable property/transferable; detailed formalities `[pending — detailed reading required]`.
+- First ownership exceptions and performers' rights full scope: `s. 28`, `s. 63` confirmed in part; complete subsections/limitations `[pending — detailed reading required]`.
+- Exact duration terms, infringement remedies, collective management: `[pending — detailed reading of raw text required]`.

@@ -80,6 +80,9 @@ Open files in `indie-label-legal-kit/plugins/indie-label-legal-kit/skills/legal-
 python scripts/validate_plugin.py
 node scripts/kit_cli.mjs list
 node scripts/kit_cli.mjs check-sources
+# TypeScript/npm CLI
+npm run build
+node cli/dist/index.js list --json
 ```
 
 <details>
@@ -133,6 +136,8 @@ flowchart LR
 
 - **Before/after (NDA)**: [`examples/before_after_nda.md`](examples/before_after_nda.md) — vague clause turned into an NDA with scope, purpose, exceptions, and LGPD.
 - **Before/after (Beatmaker)**: [`examples/before_after_beatmaker.md`](examples/before_after_beatmaker.md) — ambiguous “beat sale” turned into a license with scope, splits, credit, and AI.
+- **Before/after (Sync)**: [`examples/before_after_sync_license.md`](examples/before_after_sync_license.md) — vague sync turned into scoped license with media, term and AI.
+- **Before/after (Distribution)**: [`examples/before_after_distribution.md`](examples/before_after_distribution.md) — unbalanced distribution turned into contract with reporting, deductions and takedown.
 - More examples: [`examples/`](examples/) and [`docs/USE_CASES.md`](docs/USE_CASES.md).
 
 <div align="center">
@@ -148,9 +153,9 @@ flowchart LR
 
 ## Status and roadmap
 
-**Delivered (v2.3.0+):** 18 PT/EN templates, 25 verified jurisdictions, validator + CI + tests, CLI MVP (`list/validate/check-sources`), GitHub Pages (landing page), [clause/jurisdiction matrix v1.0](docs/CLAUSE_JURISDICTION_MATRIX.md), docs/examples/governance.
+**Delivered (v2.3.0+):** 18 PT/EN templates, 25 verified jurisdictions, validator + CI + tests, MVP + TypeScript/npm CLI (`list/validate/check-sources --json`), GitHub Pages with catalog/search and [Panel MVP](docs/panel/index.html), [clause/jurisdiction matrix v1.1](docs/CLAUSE_JURISDICTION_MATRIX.md), before/after examples (NDA, beatmaker, sync, distribution), docs/governance.
 
-**Next steps:** deepen legal details for the 6 newly verified jurisdictions (exceptions, related rights, detailed assignment, amendments), refine clause matrix, TypeScript/npm CLI, docs catalog/search, form panel with generation/validation/signature (LGPD/audit). Details in [`docs/ROADMAP.md`](docs/ROADMAP.md) and [`docs/PRODUCT_VISION.md`](docs/PRODUCT_VISION.md).
+**Next:** consolidate deep legal reading by provision (exceptions/related rights/assignment/amendments), expand catalog/search with generated metadata, evolve panel into full per-template forms with validation and audit trail. See [docs/ROADMAP.md](docs/ROADMAP.md).
 
 ## Contributing and release
 

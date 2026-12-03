@@ -19,13 +19,14 @@
 
 | Topic | Provision | Verified note |
 |---|---|---|
-| Moral right of publication | `Art. 10` | Author's moral right related to making the work public. `[confirm exact wording in raw text]` |
+| Moral right of publication | `Art. 10` | Author holds author's moral rights (Arts. 11-13) and author's economic rights (Arts. 16-22). Copyright commences from creation and requires no formalities. `[confirmed in raw text]` |
 | Moral rights (attribution/integrity) | `Arts. 11-14` | Moral rights provisions present in raw text. `[confirm scope and waiver/limits in raw text]` |
 | Reproduction | `Art. 16` | Author has the right to reproduce the work. |
 | Public performance / transmission / exhibition / distribution / rental / derivative | `Arts. 17-22` | Economic rights categories present in raw text. `[confirm exact scope in raw text]` |
-| Protection period | `Art. 39` | Author's economic right subsists during lifetime and until 70 years after death (joint work: 70 years after last author's death), subject to subsection exceptions. `[confirmed in raw text]` |
-| Transfer | `Art. 45` | Economic rights may be transferred by assignment in whole or in part. |
-| Authorization | `Art. 46` | Holder may authorize use; user must stay within authorized manner/conditions. |
+| Protection period | `Art. 39` | Author's economic right subsists during lifetime and until 70 years after death; joint work: 70 years after death of last surviving co-author. `[confirmed in raw text]` |
+| Transfer | `Art. 45` | Economic rights may be transferred by assignment in whole or in part; for programs, derivative-work right presumed transferred unless otherwise stipulated. `[confirmed in raw text]` |
+| Authorization | `Art. 46` | Holder may grant authorization to use; user must exploit within authorized manner/conditions; exploitation right not assignable to third party without consent of holder. `[confirmed in raw text]` |
+| Neighboring rights (protected subjects) | `Art. 64` | Protected performances, phonograms and broadcasts include performances by nationals/Korean legal entities/principal offices in KR and those protected under treaties acceded/ratified by KR. `[confirmed in raw text; full scope pending]` |
 
 ## 3. Safe contract use
 
@@ -34,6 +35,6 @@
 
 ## 4. Gaps
 
-- Neighboring rights: protected performances/phonograms/broadcasts are provided (e.g., `Art. 64` confirmed in raw text); full scope `[pending — detailed reading required]`.
-- Exact term calculations, exceptions/limitations, remuneration, infringement remedies: `[pending — detailed reading of raw text required]`.
-- Confirmation against current consolidated Korean text and latest amendments: `[pending — confirm on law.go.kr/KLRI]`.
+- Neighboring rights: `Art. 64` confirms protected categories (performances/phonograms/broadcasts); detailed rights, terms and remuneration `[pending — detailed reading required]`.
+- Exceptions/limitations, infringement remedies, collective management: `[pending — detailed reading of raw text required]`.
+- Consolidated Korean text: KLRI/law.go.kr checked on 2026-12-03; KLRI English page is JS-rendered and WIPO Lex indicates current English text unavailable (earlier 2024 reference). KCC English translation remains the verified raw source; confirm Korean consolidated text for legal effect. `[pending — confirm on law.go.kr/KLRI consolidated Korean text]`.

@@ -3,7 +3,7 @@
 > **Regra:** só marque ✅ quando a regra estiver confirmada no texto bruto (`raw_sources/`) e refletida no `sources_manifest.json`. Detalhes não conferidos ficam `[pending — confirmar no texto bruto]`.  
 > **Rule:** only mark ✅ when the rule is confirmed in the raw text (`raw_sources/`) and reflected in `sources_manifest.json`. Unconfirmed details remain `[pending — confirm in raw text]`.
 
-**Versão:** 1.0  
+**Versão:** 1.1  
 **Data:** 2026-12-03  
 **Base:** `sources_manifest.json` (25 verified, 0 pending, 0 blocked)
 
@@ -18,12 +18,12 @@
 
 | Cláusula / Clause | BR | US | MX | CO | KR | NG | ZA | IN |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Titularidade inicial / Initial ownership | ✅ Art. 11 | ✅ §201(a) | ⚠️ confirmar | ⚠️ confirmar | ⚠️ confirmar | ⚠️ confirmar | ⚠️ confirmar | ✅ s.17 |
-| Direitos morais / Moral rights | ✅ Art. 24/27 | ⚠️ §106A (visual) | ✅ Art. 18/21 | ✅ Art. 30 | ✅ Art. 10-14 | ⚠️ s.14 (confirmar escopo) | ⚠️ confirmar | ✅ s.57 |
-| Cessão/transferência / Assignment/transfer | ✅ Art. 49 (escrito) | ✅ §204(a) | ⚠️ Art. 33 (5 anos default) | ⚠️ confirmar | ✅ Art. 45/46 | ⚠️ confirmar | ⚠️ confirmar | ⚠️ s.18/19 (escrito) |
+| Titularidade inicial / Initial ownership | ✅ Art. 11 | ✅ §201(a) | ⚠️ confirmar | ⚠️ confirmar | ⚠️ confirmar | ⚠️ s.28 (autor, com exceções contratuais/emprego) | ⚠️ confirmar | ✅ s.17 |
+| Direitos morais / Moral rights | ✅ Art. 24/27 | ⚠️ §106A (visual) | ✅ Art. 18/21 | ✅ Art. 30 | ✅ Art. 10-14 | ⚠️ s.14 (confirmar escopo) | ✅ s.20 (autoria/integridade) | ✅ s.57 |
+| Cessão/transferência / Assignment/transfer | ✅ Art. 49 (escrito) | ✅ §204(a) | ⚠️ Art. 33 (5 anos default) | ⚠️ confirmar | ✅ Art. 45/46 | ⚠️ s.30 (bem móvel, transferível) | ⚠️ s.22 (bem móvel, transferível) | ✅ s.18/19/30 (escrito) |
 | Prazo patrimonial / Economic term | ✅ vida+70 Art. 41 | ✅ vida+70 §302 | ✅ vida+100 Art. 29 | ✅ vida+80 Art. 21 | ✅ vida+70 Art. 39 | ⚠️ s.19 (confirmar) | ⚠️ confirmar | ✅ vida+60 s.22 |
 | Direitos conexos / Related rights | ✅ Art. 90 | ⚠️ §114 limitado | ⚠️ Art. 131 (fonogramas) | ⚠️ Art. 168/180 | ⚠️ Art. 64 | ⚠️ s.63 (performers) | ⚠️ confirmar | ⚠️ confirmar |
-| Exceções/limitações / Exceptions/limitations | ✅ Art. 46 | ✅ §107 fair use | ⚠️ confirmar | ⚠️ confirmar | ⚠️ confirmar | ⚠️ s.20 | ⚠️ s.12 | ⚠️ confirmar |
+| Exceções/limitações / Exceptions/limitations | ✅ Art. 46 | ✅ §107 fair use | ⚠️ confirmar | ⚠️ confirmar | ⚠️ confirmar | ✅ s.20 (fair dealing) | ⚠️ s.12 (fair dealing, OCR) | ⚠️ confirmar |
 | Obra por encomenda / Work made for hire | ⚠️ cuidado (sem equivalente automático) | ✅ §101/201(b) | ⚠️ confirmar | ⚠️ confirmar | ⚠️ confirmar | ⚠️ confirmar | ⚠️ confirmar | ⚠️ s.17 exceções |
 | IA/voz/imagem / AI/voice/likeness | ⚠️ base Art. 4/5/27, sem lei específica | ⚠️ sem regra federal específica | `[pending]` | `[pending]` | `[pending]` | `[pending]` | `[pending]` | `[pending]` |
 | Remuneração/splits / Compensation/splits | Contratual | Contratual | Contratual | Contratual | Contratual | Contratual | Contratual | Contratual |
@@ -32,32 +32,32 @@
 ## Observações por jurisdição (6 recém-verificadas)
 
 ### MX — Ley Federal del Derecho de Autor
-- ✅ Confirmados: Art. 11, 18, 21, 27, 29 (vida+100), 30, 33 (5 anos default; >15 excepcional), 131 (direitos de produtores de fonogramas - presença confirmada).
+- ✅ Confirmados: Art. 11, 18, 21, 27, 29 (vida+100), 30, 33 (5 anos default; >15 excepcional), 131 (produtores de fonogramas: autorizar/proibir reprodução direta/indireta, importação de cópias não autorizadas, distribuição pública - enumeração completa pending).
 - ⚠️ Pendentes: escopo completo de direitos conexos/intérpretes, exceções, obra por encomenda, gestão coletiva, reformas recentes.
 - Fonte: `raw_sources/mx_ley_federal_derecho_autor.md`.
 
 ### CO — Ley 23 de 1982
-- ✅ Confirmados: Art. 1, 6, 21 (vida+80), 30 (moral rights), 168 (intérpretes/executantes), 180 (fonogramas), 183.
+- ✅ Confirmados: Art. 1, 6, 21 (vida+80), 30 (moral rights), 168 (intérpretes/executantes em audiovisual: remuneração equitativa por comunicação pública/colocação à disposição/aluguel comercial), 180 (fonogramas: símbolo P, ano, identificação produtor/titular/intérpretes), 183.
 - ⚠️ Pendentes: consolidação com normas posteriores (Lei 44/1993, Decisão Andina 351), cessão formal, escopo completo de conexos/exceções, gestão coletiva.
 - Fonte: `raw_sources/co_ley_23_1982.md`.
 
 ### KR — Copyright Act (KCC English)
-- ✅ Confirmados: Art. 10, 11, 16, 39 (vida+70), 45, 46, 64 (performances/phonograms/broadcasts protegidos - presença confirmada).
-- ⚠️ Pendentes: texto coreano consolidado (law.go.kr/KLRI), exceções detalhadas, escopo completo de conexos, remuneração.
+- ✅ Confirmados: Art. 10 (criação sem formalidade; moral+economic rights), 11-14 (moral rights - presença), 16-22 (economic rights - presença), 39 (vida+70; coautoria último sobrevivente), 45 (cessão total/parcial; programa: derivado presumido), 46 (autorização; sem sublicessão sem consentimento), 64 (performances/phonograms/broadcasts protegidos - categorias confirmadas).
+- ⚠️ Pendentes: texto coreano consolidado (law.go.kr/KLRI verificado 2026-12-03; inglês JS/WIPO indisponível), exceções detalhadas, escopo completo de conexos, remuneração.
 - Fonte: `raw_sources/kr_copyright_act.md`.
 
 ### NG — Copyright Act 2022
-- ✅ Confirmados: s.2, s.5, s.9, s.10, s.11, s.12, s.14, s.19, s.20 (general exceptions - presença), s.28 (first ownership - presença), s.30 (assignment/licence - presença), s.63 (performers - presença).
-- ⚠️ Pendentes: duração exata por tipo de obra, formalidades completas de cessão/licença, escopo de exceções/conexos, gestão coletiva.
+- ✅ Confirmados: s.2, s.5, s.9-s.12, s.14, s.19, s.20 (fair dealing: private use, parody/satire/pastiche/caricature, research/private study, criticism/review/reporting; fatores de fair dealing), s.28 (first ownership no autor; exceções contrato/emprego), s.30 (copyright como bem móvel; cessão/testamento/operação de lei; limitação por atos), s.63 (performers: controle de fixação/reprodução, com condições).
+- ⚠️ Pendentes: duração exata por tipo de obra, formalidades completas de cessão/licença, escopo completo de exceções/conexos, gestão coletiva.
 - Fonte: `raw_sources/ng_copyright_act_2022.md`.
 
 ### ZA — Copyright Act 1978
-- ✅ Confirmados: s.6, s.7, s.12 (general exceptions - presença), s.20 (residual rights - presença), s.22 (assignments/licences - presença), s.23, s.43.
-- ⚠️ Pendentes: prazo exato por tipo de obra, moral rights, escopo de cessão/exceções, status de emendas/Copyright Amendment Bill.
+- ✅ Confirmados: s.6, s.7, s.12 (fair dealing: research/private study, criticism/review, reporting - OCR varia), s.20 (autoria e objeção a distorção/mutilação/modificação prejudicial à honra/reputação; limitações para filme/TV), s.22 (bem móvel; cessão/testamento/operação de lei; limitação por atos/parte do prazo), s.23, s.43.
+- ⚠️ Pendentes: prazo exato por tipo de obra, escopo completo de cessão/exceções, performers/sound recordings, status de emendas/Copyright Amendment Bill.
 - Fonte: `raw_sources/za_copyright_act_1978.md`.
 
 ### IN — Copyright Act 1957
-- ✅ Confirmados: s.14, s.17, s.18, s.19 (atribuição escrita), s.22 (vida+60), s.30 (licences - presença), s.57, s.63.
+- ✅ Confirmados: s.14, s.17, s.18, s.19 (atribuição escrita; identifica obra/direitos/prazo/território/royalty; limites default), s.22 (vida+60), s.30 (licença por escrito, assinada por dono/agente autorizado; licença de obra futura efetiva quando obra existir), s.57, s.63.
 - ⚠️ Pendentes: emendas consolidadas vigentes (India Code), exceções, conexos, licenças obrigatórias/gestão coletiva.
 - Fonte: `raw_sources/in_copyright_act_1957.md`.
 

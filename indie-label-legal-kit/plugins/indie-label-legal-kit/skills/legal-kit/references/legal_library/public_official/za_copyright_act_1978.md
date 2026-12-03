@@ -21,7 +21,9 @@
 |---|---|---|
 | Copyright in literary/musical works | `s. 6` | Copyright in literary or musical work and exclusive rights. `[confirm exact wording in raw text]` |
 | Nature of copyright in artistic works | `s. 7` | Nature/scope for artistic works. `[confirm in raw text]` |
-| General exceptions | `s. 12` | General exceptions from protection. `[confirm exact scope in raw text]` |
+| General exceptions / fair dealing | `s. 12` | Fair dealing-type exceptions including research/private study, criticism/review, reporting current events (with conditions). `[confirmed in raw text; OCR quality varies, exact scope pending]` |
+| Moral/residual rights | `s. 20` | Author retains right to claim authorship and to object to distortion/mutilation/modification prejudicial to honour or reputation, notwithstanding transfer; limitations for cinematograph film/TV broadcast technical/commercial modifications. `[confirmed in raw text]` |
+| Assignment/licences | `s. 22` | Copyright transmissible as movable property by assignment, testamentary disposition or operation of law; assignment may be limited to some acts or part of term. `[confirmed in raw text; OCR quality varies]` |
 | Infringement | `s. 23` | Infringement by unauthorized acts. `[confirm in raw text]` |
 | Application to prior works | `s. 43` | Application to works made before commencement. `[confirm in raw text]` |
 
@@ -32,6 +34,6 @@
 
 ## 4. Gaps
 
-- Assignments/licences, general exceptions, residual rights: `s. 22`, `s. 12`, `s. 20` present in raw text (OCR quality varies); full scope `[pending — detailed reading required]`.
-- Moral rights treatment, exact term/duration details, performers' protection/sound recordings: `[pending — detailed reading of raw text required]`.
+- Exact term/duration details, performers' protection/sound recordings, ownership details: `[pending — detailed reading of raw text required]`.
+- Assignment/licence formalities and exception scope: `s. 22` and `s. 12` confirmed in part; complete formalities/scope `[pending — detailed reading required]`.
 - Amendment Bill/current consolidated effect: `[pending — confirm official status]`.

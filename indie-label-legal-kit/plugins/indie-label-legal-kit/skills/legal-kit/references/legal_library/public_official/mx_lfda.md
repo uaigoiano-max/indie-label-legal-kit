@@ -28,6 +28,7 @@
 | Vigência patrimonial | `Art. 29` | Regra geral: vida do autor e, a partir de sua morte, cem anos. Em coautoria, conta-se a partir da morte do último coautor. `[confirmado no texto bruto]` |
 | Transferência/licença | `Art. 30` | Titular patrimonial pode transferir direitos ou outorgar licenças conforme a lei. |
 | Prazo supletivo de transmissão | `Art. 33` | Na falta de estipulação expressa, transmissão patrimonial considerada por 5 anos; excepcionalmente pode ser pactuada por mais de 15 anos quando a natureza da obra/investimento o justifique. `[confirmado no texto bruto]` |
+| Direitos conexos — produtores de fonogramas | `Art. 131` | Produtores de fonogramas têm direito de autorizar/proibir reprodução direta ou indireta, total ou parcial, importação de cópias não autorizadas e distribuição pública do original/exemplares, entre outros atos. `[confirmado no texto bruto; enumeração completa pending]` |
 
 ## 3. Uso prudente em contratos / Safe contract use
 
@@ -36,6 +37,6 @@
 
 ## 4. Lacunas / Gaps
 
-- Direitos conexos: produtores de fonogramas têm direitos previstos na LFDA (ex.: `Art. 131` confirmado no texto bruto); escopo completo `[pending — leitura detalhada]`.
+- Direitos conexos: produtores de fonogramas têm direito de autorizar/proibir reprodução direta ou indireta, total ou parcial, de seus fonogramas e outros atos previstos em lei. `[LFDA, Art. 131, confirmado no texto bruto; escopo completo pending]`.
 - Obras por encomenda, remuneração, gestão coletiva, exceções/limitações: `[pending — leitura detalhada do texto bruto necessária]`.
 - Atualizações/reformas posteriores à versão baixada: `[pending — confirmar consolidação vigente]`.

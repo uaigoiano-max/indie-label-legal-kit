@@ -1,0 +1,27 @@
+{
+  "name": "@monkeyinspace/indie-label-legal-kit-cli",
+  "version": "2.3.0",
+  "private": false,
+  "type": "module",
+  "description": "CLI for Indie Label Legal Kit: list templates, validate plugin, check legal sources.",
+  "license": "MIT",
+  "bin": {
+    "indie-legal-kit": "./cli/dist/index.js"
+  },
+  "files": [
+    "cli/dist",
+    "scripts/kit_cli.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p cli/tsconfig.json",
+    "cli": "node cli/dist/index.js",
+    "cli:dev": "node --experimental-strip-types cli/src/index.ts",
+    "validate": "python scripts/validate_plugin.py",
+    "test": "python -m unittest discover -s tests -v"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

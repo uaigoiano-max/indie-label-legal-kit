@@ -465,7 +465,7 @@
       "collection_date": "2026-12-03",
       "verification_status": "verified",
       "local_file": "raw_sources/kr_copyright_act.md",
-      "notes": "Copyright Act (Rep?blica da Coreia). Texto em ingl?s extra?do do site oficial da KCC; a vers?o em coreano prevalece. Confirmar dispositivos espec?ficos no texto bruto antes de cita??o detalhada.",
+      "notes": "Copyright Act (Rep?blica da Coreia). Texto em ingl?s extra?do do site oficial da KCC; a vers?o em coreano prevalece. KLRI/law.go.kr verificado em 2026-12-03: p?gina inglesa JS-rendered; WIPO Lex indica texto ingl?s atual indispon?vel (refer?ncia 2024). Manter KCC como raw verificado e confirmar texto consolidado coreano para efeito legal.",
       "verification_method": "HTML oficial da Korea Copyright Commission (KCC) extra?do por se??es e consolidado; ao menos 5 dispositivos-chave conferidos no texto bruto.",
       "verified_articles": [
         "Art. 10",

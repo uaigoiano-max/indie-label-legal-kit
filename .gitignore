@@ -19,6 +19,8 @@ Thumbs.db
 node_modules/
 dist/
 build/
+!cli/dist/
+!cli/dist/**
 
 # Contratos privados de quem estiver usando o kit (nunca devem ir para o repositório público)
 indie-label-legal-kit/plugins/indie-label-legal-kit/skills/legal-kit/references/legal_library/own_contracts/*

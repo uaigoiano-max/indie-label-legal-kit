@@ -27,7 +27,7 @@ O **Indie Label Legal Kit** é um kit open-source para redigir, revisar e negoci
 - **18 templates bilíngues PT/EN** com frontmatter canônico e cláusulas modulares.
 - **Base legal desacoplada**: `raw_sources/` (prova), `sources_manifest.json` (status) e `public_official/` (sínteses citáveis).
 - **Regra anti-alucinação**: toda afirmação jurídica relevante deve citar fonte verificada ou ficar marcada como `[pending]`.
-- **Validação automatizada** (Python + CI) e **CLI MVP** para uso local.
+- **Validação automatizada** (Python + CI) e **CLI TypeScript/npm** (`list/validate/check-sources`, saída `--json`).
 
 ## Para quem é
 
@@ -80,6 +80,9 @@ Abra os arquivos em `indie-label-legal-kit/plugins/indie-label-legal-kit/skills/
 python scripts/validate_plugin.py
 node scripts/kit_cli.mjs list
 node scripts/kit_cli.mjs check-sources
+# CLI TypeScript/npm
+npm run build
+node cli/dist/index.js list --json
 ```
 
 <details>
@@ -133,6 +136,8 @@ flowchart LR
 
 - **Antes/depois (NDA)**: [`examples/before_after_nda.md`](examples/before_after_nda.md) — cláusula vaga transformada em NDA com escopo, finalidade, exceções e LGPD.
 - **Antes/depois (Beatmaker)**: [`examples/before_after_beatmaker.md`](examples/before_after_beatmaker.md) — “venda de beat” ambígua transformada em licença com escopo, splits, crédito e IA.
+- **Antes/depois (Sync)**: [`examples/before_after_sync_license.md`](examples/before_after_sync_license.md) — sincronização vaga transformada em licença com escopo, mídia, prazo e IA.
+- **Antes/depois (Distribuição)**: [`examples/before_after_distribution.md`](examples/before_after_distribution.md) — distribuição desequilibrada transformada em contrato com repasse, deduções e takedown.
 - Mais exemplos: [`examples/`](examples/) e [`docs/USE_CASES.md`](docs/USE_CASES.md).
 
 <div align="center">
@@ -148,9 +153,9 @@ flowchart LR
 
 ## Status e roadmap
 
-**Entregue (v2.3.0+):** 18 templates PT/EN, 25 jurisdições verificadas, validador + CI + testes, CLI MVP (`list/validate/check-sources`), GitHub Pages (landing page), [matriz cláusula/jurisdição v1.0](docs/CLAUSE_JURISDICTION_MATRIX.md), docs/exemplos/governança.
+**Entregue (v2.3.0+):** 18 templates PT/EN, 25 jurisdições verificadas, validador + CI + testes, CLI MVP + CLI TypeScript/npm (`list/validate/check-sources --json`), GitHub Pages com catálogo/busca e [Painel MVP](docs/panel/index.html), [matriz cláusula/jurisdição v1.1](docs/CLAUSE_JURISDICTION_MATRIX.md), exemplos before/after (NDA, beatmaker, sync, distribuição), docs/governança.
 
-**Próximos passos:** aprofundar detalhes jurídicos das 6 jurisdições recém-verificadas (exceções, conexos, cessão detalhada, emendas), refinar matriz por cláusula, CLI TypeScript/npm, catálogo/busca de docs, painel com formulário/validação/assinatura (LGPD/auditoria). Detalhes em [`docs/ROADMAP.md`](docs/ROADMAP.md) e [`docs/PRODUCT_VISION.md`](docs/PRODUCT_VISION.md).
+**Próximo:** consolidar leitura jurídica profunda por dispositivo (exceções/conexos/cessão/emendas), ampliar catálogo/busca com metadados gerados, evoluir painel para formulários completos por template com validação e trilha de auditoria. Detalhes: [docs/ROADMAP.md](docs/ROADMAP.md).
 
 ## Contribuir e release
 

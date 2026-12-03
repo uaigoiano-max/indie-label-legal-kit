@@ -157,6 +157,18 @@
     .ti strong{display:block;font-size:.88rem;font-weight:700;margin-bottom:4px}
     .ti span{font-size:.84rem;color:var(--muted);line-height:1.6}
 
+    /* catalog */
+    .cat-tools{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+    .cat-tools input,.cat-tools select{font:inherit;font-size:.9rem;padding:10px 12px;border:1px solid var(--line-strong);background:var(--bg-alt);color:var(--ink);min-width:220px}
+    .cat-list{display:grid;grid-template-columns:repeat(2,1fr);border:1px solid var(--line);background:var(--line);gap:1px}
+    .cat-item{background:var(--bg-alt);padding:16px 18px;display:flex;justify-content:space-between;gap:12px;align-items:start}
+    .cat-item h4{font-size:.92rem;margin:0 0 4px;font-weight:700}
+    .cat-item p{margin:0;font-size:.82rem;color:var(--muted);line-height:1.5}
+    .cat-meta{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+    .pill{font-family:var(--mono);font-size:.66rem;padding:3px 7px;border:1px solid var(--line);color:var(--muted);background:var(--bg);white-space:nowrap}
+    .pill.ok{color:var(--green);background:var(--green-soft);border-color:#cde6d8}
+    .cat-empty{padding:20px;border:1px dashed var(--line-strong);color:var(--muted);font-size:.9rem}
+
     /* cta */
     .cta{padding:92px 0;text-align:center;border-bottom:0}
     .cta h2{max-width:13ch;margin:0 auto 18px}
@@ -174,6 +186,7 @@
       .hero-g,.intro,.demo,.ba-grid,.ms-panel{grid-template-columns:1fr}
       .intro p{justify-self:start}
       .grid3{grid-template-columns:1fr}
+      .cat-list{grid-template-columns:1fr}
       .ms-main{border-right:0;border-bottom:1px solid var(--line)}
       .proof-bar{grid-template-columns:repeat(2,1fr)}
       .proof:nth-child(2){border-right:0}
@@ -199,6 +212,7 @@
       <a class="logo" href="#"><span class="mark">IL</span> Indie Label Legal Kit</a>
       <div class="nav-r">
         <button class="btn ghost" id="langBtn" type="button">EN</button>
+        <a class="btn ghost hide-sm" href="panel/index.html" data-i18n="navPanel">Painel MVP</a>
         <a class="btn ghost hide-sm" href="https://github.com/monkeyinspace-tech/indie-label-legal-kit/blob/main/docs/ROADMAP.md">Roadmap</a>
         <a class="btn solid" href="https://github.com/monkeyinspace-tech/indie-label-legal-kit" data-i18n="navRepo">GitHub</a>
       </div>
@@ -331,6 +345,29 @@
         <div class="tr"><div class="tn">Work for Hire / Session</div><div class="td">Entregáveis, cessão/licença</div><div class="ck">✓</div><div class="ck">✓</div></div>
         <div class="tr"><div class="tn" data-i18n="moreTpl">+ 12 outros</div><div class="td" data-i18n="moreDesc">NDA, split, sync, merch, featuring, distribuição...</div><div class="ck">✓</div><div class="ck">✓</div></div>
       </div>
+    </div>
+  </section>
+
+  <section class="sec alt" id="catalogo">
+    <div class="w">
+      <div class="intro r">
+        <div>
+          <div class="kicker" data-i18n="kCat">Catálogo</div>
+          <h2 data-i18n="hCat">Busque templates <span class="soft">e documentos.</span></h2>
+        </div>
+        <p class="lead" data-i18n="pCat">Filtre por tipo e pesquise por nome. Todos os templates têm versão PT/EN e placeholders; revise com advogado antes de usar.</p>
+      </div>
+      <div class="cat-tools r">
+        <input id="catSearch" type="search" placeholder="Buscar template ou doc..." aria-label="Buscar" />
+        <select id="catType" aria-label="Tipo">
+          <option value="all">Todos</option>
+          <option value="template">Templates</option>
+          <option value="doc">Documentos</option>
+          <option value="example">Exemplos</option>
+        </select>
+      </div>
+      <div class="cat-list r" id="catList"></div>
+      <div class="cat-empty r" id="catEmpty" style="display:none">Nenhum item encontrado.</div>
     </div>
   </section>
 
@@ -467,7 +504,8 @@ escrita, remunerada e revogável. [Art. 4º]</pre></div>
   <script>
     const i18n = {
       en: {
-        navRepo:'GitHub', tagLive:'v2.3.0 released',
+        navRepo:'GitHub', navPanel:'Panel MVP', tagLive:'v2.3.0 released',
+        kCat:'Catalog', hCat:'Search templates <span class="soft">and docs.</span>', pCat:'Filter by type and search by name. All templates have PT/EN versions and placeholders; review with a licensed attorney before use.',
         h1:'Music contracts with <span class="blue">verified foundations.</span>',
         heroP:'A bilingual kit to draft, review, and negotiate music contracts. Every legal claim cites a verified source — or is marked as pending. No guesswork.',
         ctaStart:'Get started →', ctaDocs:'Read the docs',
@@ -529,6 +567,39 @@ escrita, remunerada e revogável. [Art. 4º]</pre></div>
       requestAnimationFrame(tick);
     })},{threshold:.6});
     counters.forEach(c=>cobs.observe(c));
+
+    // catalog
+    const catData = [
+      {t:'Artist / Recording',d:'Royalties, recoup, AI, LGPD',type:'template',tags:['PT','EN']},
+      {t:'Music Publishing',d:'Cessão/admin, split, sync',type:'template',tags:['PT','EN']},
+      {t:'Beatmaker / Producer',d:'Fee/splits, samples, créditos',type:'template',tags:['PT','EN']},
+      {t:'Sample Clearance',d:'Master + composição, escopo',type:'template',tags:['PT','EN']},
+      {t:'Live / Tour',d:'Cachê, rider, execução pública',type:'template',tags:['PT','EN']},
+      {t:'Work for Hire / Session',d:'Entregáveis, cessão/licença',type:'template',tags:['PT','EN']},
+      {t:'NDA / Confidencialidade',d:'Segredo, prazo, exceções',type:'template',tags:['PT','EN']},
+      {t:'Sync License',d:'Mídia, território, prazo',type:'template',tags:['PT','EN']},
+      {t:'Distribution Agreement',d:'Receita líquida, takedown, relatórios',type:'template',tags:['PT','EN']},
+      {t:'Featuring Agreement',d:'Splits, créditos, aprovação',type:'template',tags:['PT','EN']},
+      {t:'Merch Licensing',d:'Royalties, Q.C., território',type:'template',tags:['PT','EN']},
+      {t:'Matriz cláusula/jurisdição',d:'Dispositivos confirmados por jurisdição',type:'doc',tags:['DOC']},
+      {t:'Sources Manifest',d:'Status verified/pending/blocked',type:'doc',tags:['JSON']},
+      {t:'Product Vision / Roadmap',d:'Fases do produto e próximos passos',type:'doc',tags:['DOC']},
+      {t:'Before/After: NDA',d:'Exemplo anonimizado de melhoria',type:'example',tags:['PT']},
+      {t:'Before/After: Beatmaker',d:'Exemplo anonimizado de melhoria',type:'example',tags:['PT']},
+      {t:'Before/After: Sync',d:'Exemplo anonimizado de melhoria',type:'example',tags:['PT']},
+      {t:'Before/After: Distribution',d:'Exemplo anonimizado de melhoria',type:'example',tags:['PT']},
+      {t:'Painel MVP',d:'Protótipo estático de geração de rascunho',type:'doc',tags:['MVP']}
+    ];
+    const catList=document.getElementById('catList'), catEmpty=document.getElementById('catEmpty');
+    const catSearch=document.getElementById('catSearch'), catType=document.getElementById('catType');
+    function renderCat(){
+      const q=(catSearch.value||'').toLowerCase().trim();
+      const tp=catType.value;
+      const items=catData.filter(it=> (tp==='all'||it.type===tp) && (!q || (it.t+' '+it.d+' '+it.type).toLowerCase().includes(q)));
+      catList.innerHTML=items.map(it=>`<div class="cat-item"><div><h4>${it.t}</h4><p>${it.d}</p></div><div class="cat-meta"><span class="pill">${it.type}</span>${it.tags.map(t=>`<span class="pill ${t==='PT'||t==='EN'||t==='DOC'||t==='MVP'?'ok':''}">${t}</span>`).join('')}</div></div>`).join('');
+      catEmpty.style.display=items.length? 'none':'block';
+    }
+    if(catList){ catSearch.addEventListener('input',renderCat); catType.addEventListener('change',renderCat); renderCat(); }
   </script>
 </body>
 </html>
